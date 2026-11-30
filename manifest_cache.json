@@ -1,0 +1,2320 @@
+{
+  "items": {
+    "328747420": {
+      "name": "Stars Look Back",
+      "description": "Equip this weapon ornament to change the appearance of Orpheus Mark 6. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/147301c5ec7018dbc4294da8be11fce9.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1998413516": {
+      "name": "Spinneretted",
+      "description": "Equip this weapon ornament to change the appearance of Cull's Shadow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5dab2454033b7f1a667b03d47e301207.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1244242902": {
+      "name": "Moth-Gilded",
+      "description": "Equip this weapon ornament to change the appearance of Service of Luzaku. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1d1aaf17c0d2277f0e226d8c2bec34bb.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "167605063": {
+      "name": "Once More",
+      "description": "Equip this weapon ornament to change the appearance of Third Iteration. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5d0c95548c05abe4a50f12fb5b46c4cb.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "266631099": {
+      "name": "A Final Ace",
+      "description": "Equip this weapon ornament to change the appearance of Still Hunt. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7c2701a7c0ad30899b883788f4a34a8a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1056130093": {
+      "name": "Shearline",
+      "description": "Equip this weapon ornament to change the appearance of Tessellation. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/047f5db904732af15ea8de8b6232043e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1049881217": {
+      "name": "Vermes Augment",
+      "description": "Equip this weapon ornament to change the appearance of Parasite. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7e7bc7908066c1a4e0627f85409ab67c.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1657691139": {
+      "name": "Predecessor",
+      "description": "Equip this weapon ornament to change the appearance of Forerunner. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/79de167e4820e5d7fb793e3a4a50f6d1.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3584258155": {
+      "name": "Folding Geometry",
+      "description": "Equip this weapon ornament to change the appearance of Symmetry. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b165a7059068d3897bbf6ed031a301c6.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3568479471": {
+      "name": "Heels Down",
+      "description": "Equip this weapon ornament to change the appearance of Bad Juju. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/840f8fcbf2a2eec174cd289fe737af76.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "730568919": {
+      "name": "Rough Suspension",
+      "description": "Equip this weapon ornament to change the appearance of Wavesplitter. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/06d52a3302c0bb49edbf6e7f076008b1.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2493223474": {
+      "name": "The Long Tail",
+      "description": "Equip this weapon ornament to change the appearance of Two-Tailed Fox. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0319c9d9a5653fcfd0e9a1d69111703e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "27125004": {
+      "name": "Tetrodotoxin",
+      "description": "Equip this weapon ornament to change the appearance of Malfeasance. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d649d3f396c184a3a0cbf88afb1f714b.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2031459823": {
+      "name": "Leptonyx Treasure",
+      "description": "Equip this weapon ornament to change the appearance of Cerberus+1. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ed342c220a5c1c4921725e68a245a4c2.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2215010466": {
+      "name": "Braytech Verisimilitude",
+      "description": "Equip this weapon ornament to change the appearance of Sleeper Simulant. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/98037f8fd63458f8744e5b24c8accddf.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3015697469": {
+      "name": "Memento of Home",
+      "description": "Equip this weapon ornament to change the appearance of New Land Beyond. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5921849367898d2247a2cbe376923b59.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1197675940": {
+      "name": "Star's Scaffold",
+      "description": "Equip this weapon ornament to change the appearance of Lodestar. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1ffbeaa8a732a1f3f1c0cc34e5786305.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "508132168": {
+      "name": "Sawed-Off Bayonet",
+      "description": "Equip this weapon ornament to change the appearance of Final Warning. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/033092c67edd8b264392ba04d6daa55e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "141738604": {
+      "name": "Militiamember",
+      "description": "Equip this weapon ornament to change the appearance of Collective Obligation. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8a43e7e784fadcf6d1b8b67c9944f7bf.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3022822431": {
+      "name": "Knowledge Laid Bare",
+      "description": "Equip this weapon ornament to change the appearance of Truth. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7fa09c44a51842511df666dd21bcfdf8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2473969109": {
+      "name": "Lordly Armor",
+      "description": "Equip this weapon ornament to change the appearance of Lord of Wolves. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1bee6d8acfad7641f62a44ae32ad66b8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3127513084": {
+      "name": "Whirlwind-Scattered",
+      "description": "Equip this weapon ornament to change the appearance of the Queenbreaker. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/87210a181c7c966e07b9f61ae5a64479.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3694029530": {
+      "name": "Wartime Exigency",
+      "description": "Equip this weapon ornament to change the appearance of SUROS Regime. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2a802274e607f693c1d10c9e90daeb73.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1992979813": {
+      "name": "Gilded Birthright",
+      "description": "Equip this weapon ornament to change the appearance of Heirloom. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a4a5ab1ddf362598f3413856dd84d3f5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "202527151": {
+      "name": "Anointed",
+      "description": "Equip this weapon ornament to change the appearance of Necrochasm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e24b258562b73034fb65d90455d10f79.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3393068241": {
+      "name": "Korosec's Fear",
+      "description": "Equip this weapon ornament to change the appearance of Centrifuse. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ff603a6213e9ce08da1dfe62a9703ded.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1534363612": {
+      "name": "Nerium Oleander",
+      "description": "Equip this weapon ornament to change the appearance of Osteo Striga. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91b0081c8717b57762dbe8a8dea67455.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "806209283": {
+      "name": "Hawkesbury Devil",
+      "description": "Equip this weapon ornament to change the appearance of Tarrabah. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5780c445816752a3686ce993ed9a78d7.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3417548187": {
+      "name": "Executive Aide",
+      "description": "Equip this weapon ornament to change the appearance of D.A.R.C.I. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b27778946d4e65f27984c1a969dd2d59.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "67652813": {
+      "name": "Collapse Dynamic",
+      "description": "Equip this weapon ornament to change the appearance of Graviton Lance. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9222095abe58b27af3bba0fb121705f6.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2936056926": {
+      "name": "Skullsplitter",
+      "description": "Equip this weapon ornament to change the appearance of Wolfsbane. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a9e0ac4d622b1bdfba04c7620c2ab91.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2785409843": {
+      "name": "Illuminant",
+      "description": "Equip this weapon ornament to change the appearance of Alethonym. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/37d9acb3c0af2e8080ebb08dd6b90f8f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "78973341": {
+      "name": "Wingbeat Hymn",
+      "description": "Equip this weapon ornament to change the appearance of Choir of One. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/974e240d3d1ce9a2b94c379811059126.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "657879882": {
+      "name": "Splintered Mirror",
+      "description": "Equip this weapon ornament to change the appearance of Wicked Implement. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/62fccb2c799e2d1da75d67f8f414e258.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3190700609": {
+      "name": "Stave of Snow",
+      "description": "Equip this weapon ornament to change the appearance of Ager's Scepter. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cea74e0aee08bd6faa2988635d342ddd.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2737100193": {
+      "name": "Idol of Rabbits",
+      "description": "Equip this weapon ornament to change the appearance of Devil's Ruin. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4133f164cfbc0cab1ae650379da45e9a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4130628226": {
+      "name": "The Harpoon",
+      "description": "Equip this weapon ornament to change the appearance of Tractor Cannon. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d16b2dd138ecac026fda378f11b20b58.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3541765687": {
+      "name": "Cloud Render",
+      "description": "Equip this weapon ornament to change the appearance of Sturm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/841c5585d193424ee8da05d32f00c67e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2972633230": {
+      "name": "Starspin",
+      "description": "Equip this weapon ornament to change the appearance of Whirling Ovation. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a7115c07c2fc2bfb7fadeeda9f78252d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2764916656": {
+      "name": "Mag Spike",
+      "description": "Equip this weapon ornament to change the appearance of Graviton Spike. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b21b5ce65960e047e6ba39f8e5fd18ae.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1649009138": {
+      "name": "Without Ceremony",
+      "description": "Equip this weapon ornament to change the appearance of Ice Breaker. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/08a2b314601a390f304b6b24cd1b6abd.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4008804369": {
+      "name": "Earth's Shadow",
+      "description": "Equip this weapon ornament to change the appearance of Khvostov 7G-0X. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f9f5296d640485cbc6d7c9a2d6b65ba3.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1345240784": {
+      "name": "Bray Reductive",
+      "description": "Equip this weapon ornament to change the appearance of Microcosm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5d46f47998167c959ae11c440173368d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1059427817": {
+      "name": "Sweet-Spoken",
+      "description": "Equip this weapon ornament to change the appearance of Ergo Sum. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/76df03e51d242b05293294dcc456fcf8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1380830409": {
+      "name": "Synthetic Connection",
+      "description": "Equip this weapon ornament to change the appearance of Buried Bloodline. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4c47c004ac9c8e886f993892bbbc57d6.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1277605939": {
+      "name": "Oracular",
+      "description": "Equip this weapon ornament to change the appearance of Conditional Finality. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a284cc6be85a9dce5eaffda5bf5e55fa.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4058838904": {
+      "name": "Leotechno",
+      "description": "Equip this weapon ornament to change the appearance of Fighting Lion. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/29f14e49fbd637368540f600f3a500fb.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2244041240": {
+      "name": "Twin-Souled",
+      "description": "Equip this weapon ornament to change the appearance of Barrow-Dyad. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8e9a2d88b41463ddd5341442854466fc.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4225634636": {
+      "name": "Flower-Game Stamp",
+      "description": "Equip this weapon ornament to change the appearance of Finality's Auger. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c31ecf509dca7160685e64835bd7ad72.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1812118660": {
+      "name": "Final Dictum",
+      "description": "Equip this weapon ornament to change the appearance of Ergo Sum. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f40582497050164f294485166b86710c.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1426122122": {
+      "name": "Fatal Howl",
+      "description": "Equip this weapon ornament to change the appearance of Dead Messenger. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/610dd42bf2530b53858852c1a72673d2.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2539359118": {
+      "name": "Time's Inlay",
+      "description": "Equip this weapon ornament to change the appearance of Vex Mythoclast. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f0c97c833430b0cb4fa20ffd4748b938.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3803099167": {
+      "name": "The Cleaver",
+      "description": "Equip this weapon ornament to change the appearance of The Lament. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/95be1623d71d407200b495b0950af277.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2609637836": {
+      "name": "Chainripper",
+      "description": "Equip this weapon ornament to change the appearance of Monte Carlo. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/de0943862e732e0be507edc1351ba296.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3145596224": {
+      "name": "Serrate Oath",
+      "description": "Equip this weapon ornament to change the appearance of Eriana's Vow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4a4c5a90a2ef8ccdc1655a416247d535.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2779903514": {
+      "name": "Overgrown",
+      "description": "Equip this weapon ornament to change the appearance of Outbreak Perfected. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6070526530209861fdef376806dda989.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "569609522": {
+      "name": "High-Rolling Lowlife",
+      "description": "Equip this weapon ornament to change the appearance of Malfeasance. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/31ce5c40f0e277fc1d59f4c3dd2ff397.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3178001277": {
+      "name": "Death+\u221e",
+      "description": "Equip this weapon ornament to change the appearance of Cerberus+1. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91b6cb62331ffb9bb8e911a6411ebddf.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1282339605": {
+      "name": "Heavy Duty",
+      "description": "Equip this weapon ornament to change the appearance of Polaris Lance. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e38522d4fe7e72ff33412ff5a8790002.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1948715072": {
+      "name": "Strider's Pinion",
+      "description": "Equip this weapon ornament to change the appearance of Vigilance Wing. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7e883fb7773490c0e45290d9e04aab97.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1960441750": {
+      "name": "Breakshot",
+      "description": "Equip this weapon ornament to change the appearance of Sunshot. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1a7bcd638423bd2e40af6f4604bee60f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3013531032": {
+      "name": "Occupational Hazard",
+      "description": "Equip this weapon ornament to change the appearance of Ice Breaker. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/14558e28eb744e977a78728590021382.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4173887325": {
+      "name": "Scorn Mechanica",
+      "description": "Equip this weapon ornament to change the appearance of Slayer's Fang. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/82830f16f48607330dd10539d0950ec9.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3415496404": {
+      "name": "Rowe's Legacy",
+      "description": "Equip this weapon ornament to change the appearance of Centrifuse. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/005740f9d0df67cf7777eedde3e58d03.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "757170832": {
+      "name": "Ancient Hunger",
+      "description": "Equip this weapon ornament to change the appearance of Touch of Malice. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4bd130d5c8c44708f1cc0c2ac2e004d9.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1326838584": {
+      "name": "Solid State",
+      "description": "Equip this weapon ornament to change the appearance of Quicksilver Storm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/08218cfd29d6a85e89d892bb4e3d2564.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2417206937": {
+      "name": "Vanagandr",
+      "description": "Equip this weapon ornament to change the appearance of Gjallarhorn. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/58423eab229749d6b6bf8eec6043df6e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1263222790": {
+      "name": "Early Warning",
+      "description": "Equip this weapon ornament to change the appearance of Forerunner. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c17a8f1737f2f4790b7f4609fcd09ee5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1780436207": {
+      "name": "Dead Again",
+      "description": "Equip this weapon ornament to change the appearance of Dead Man's Tale. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9b0cf6847c6755e73248d4559b187adc.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3356471746": {
+      "name": "Oathsworn",
+      "description": "Equip this weapon ornament to change the appearance of Wish-Ender. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cbe309eb8a0f360e7b4b2d719d33e09a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4067547603": {
+      "name": "Shatterheart",
+      "description": "Equip this weapon ornament to change the appearance of Coldheart. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6418feff0b2c5fdd707e92aee74897c0.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2063193740": {
+      "name": "The Lost, Found",
+      "description": "Equip this weapon ornament to change the appearance of Khvostov 7G-0X. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ba7ba833e76f50dbb6ce4cf4f15777c6.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4100080019": {
+      "name": "Vast Expanse",
+      "description": "Equip this weapon ornament to change the appearance of Microcosm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2e6743beb06337760bf25ac42e787f5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3853428074": {
+      "name": "Dubito, Ergo Cogito",
+      "description": "Equip this weapon ornament to change the appearance of Ergo Sum. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c1adf2168a241642f4d6711801f452aa.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2402948371": {
+      "name": "One Shot",
+      "description": "Equip this weapon ornament to change the appearance of Still Hunt. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b749590c19e1a44ed574671eb93d8ea8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "210156316": {
+      "name": "Tritone",
+      "description": "Equip this weapon ornament to change the appearance of Euphony. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f39dbf11b1d6b981e75148b82f2798aa.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "437618171": {
+      "name": "Raised Voice",
+      "description": "Equip this weapon ornament to change the appearance of Choir of One. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2bb997f73dd551cfa5c17d2c8cf2706f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1733558474": {
+      "name": "Lost Heir",
+      "description": "Equip this weapon ornament to change the appearance of Buried Bloodline. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f3f4b9dba9b6837f3c47641e66f2bb5f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2329953306": {
+      "name": "Galatine Protocol",
+      "description": "Equip this weapon ornament to change the appearance of Vexcalibur. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/31a88354fcff79828b1988f8514ce27b.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "452729034": {
+      "name": "Damascene Conductivity",
+      "description": "Equip this weapon ornament to change the appearance of Cloudstrike. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a3ac56958ab88f8888586be06892201a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2877175449": {
+      "name": "Aldrovanda",
+      "description": "Equip this weapon ornament to change the appearance of Witherhoard. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d1f8cf0a7ba973ee97fbbca269b20670.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2134412545": {
+      "name": "Fifty-Third",
+      "description": "Equip this weapon ornament to change the appearance of Ace of Spades. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/11b1e5e3e358deb1c5d153a96efc9dff.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "670974744": {
+      "name": "Opalized Nobility",
+      "description": "Equip this weapon ornament to change the appearance of Rat King. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2e4d674ec736a87c2ee976854a7aff33.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "489304975": {
+      "name": "Immaterial Messenger",
+      "description": "Equip this weapon ornament to change the appearance of Wish-Keeper. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6c3adaa6f4fea1a1070dfe09264c7dfe.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "138477739": {
+      "name": "Corrupted Logic",
+      "description": "Equip this weapon ornament to change the appearance of Necrochasm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/765ad7b48ef1c7d54644dea1768de6c2.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "534742271": {
+      "name": "Augmented Apotheosis",
+      "description": "Equip this weapon ornament to change the appearance of Divinity. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3402d1f49da934e61ec150d8deb60ea5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3339775": {
+      "name": "Spacetime Weft",
+      "description": "Equip this weapon ornament to change the appearance of Leviathan's Breath. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/89c2ab0e762b8c29352b03c19e5eed1a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3575125069": {
+      "name": "Essentialism",
+      "description": "Equip this weapon ornament to change the appearance of Thorn. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/84d9458f875078d142ff9ca45d3f6e80.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2113116241": {
+      "name": "Thor's Bellow",
+      "description": "Equip this weapon ornament to change the appearance of Thunderlord. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/de3bfcdf5762aaca486a773e82e44035.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "316937992": {
+      "name": "Herald of Spring",
+      "description": "Equip this weapon ornament to change the appearance of Two-Tailed Fox. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/27024a82bb35c6f7346cc47d9b4656ea.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1503941894": {
+      "name": "Extravagant Wishcraft",
+      "description": "Equip this weapon ornament to change the appearance of One Thousand Voices. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36222bf5976f06c85b5cabfd115cb7f2.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4175323631": {
+      "name": "Gilded Cage",
+      "description": "Equip this weapon ornament to change the appearance of Whisper of the Worm. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a67651e089701e53f6bda9e01511865a.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2610892819": {
+      "name": "The Business End",
+      "description": "Equip this weapon ornament to change the appearance of Sweet Business. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/528f2649dcdb7780a1763c5f167dc0df.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "73064000": {
+      "name": "Ceremonial Arsenal",
+      "description": "Equip this weapon ornament to change the appearance of The Navigator. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d5e03dfbf23e32ce366f5db999bfdd6.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3494457418": {
+      "name": "Flowing Phoenix",
+      "description": "Equip this weapon ornament to change the appearance of Final Warning. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/641540bccd37dbfd552808ffd9f16077.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1787190130": {
+      "name": "Anomalous Domain",
+      "description": "Equip this weapon ornament to change the appearance of Deterministic Chaos. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/239d120e61e78aca38d1583d93dfbccc.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1396812221": {
+      "name": "Future Past",
+      "description": "Equip this weapon ornament to change the appearance of Hierarchy of Needs. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f992bf0be4efa1e52bcaa63106a15b6e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3341687311": {
+      "name": "Inner Beauty",
+      "description": "Equip this weapon ornament to change the appearance of Grand Overture. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2c28c9c9c673adca67cf724a2e472183.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3804935529": {
+      "name": "Infinite Quiver",
+      "description": "Equip this weapon ornament to change the appearance of Le Monarque. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c9113c43f4ecb83874283899a42c76c0.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1102224360": {
+      "name": "Dancing Harlequin",
+      "description": "Equip this weapon ornament to change the appearance of The Huckleberry. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e184c9be422c4b7ef0dec722cd805f23.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2763305228": {
+      "name": "Agkistrodon-5SR",
+      "description": "Equip this weapon ornament to change the appearance of Wicked Implement. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f30e6a9f939be0e455edd9882a81f27.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4013202920": {
+      "name": "Erinyes-SG1",
+      "description": "Equip this weapon ornament to change the appearance of Conditional Finality. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/843fb1f36fd5b6f2e61a4bfcf91893f4.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3671432115": {
+      "name": "Hibernal Thorns",
+      "description": "Equip this weapon ornament to change the appearance of Winterbite. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1910a725206c547dc5aa5f295fc084a9.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4118865571": {
+      "name": "Icthyic Flight",
+      "description": "Equip this weapon ornament to change the appearance of Quicksilver Storm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b6ec9dd1cd77a60c0c26c257c7070479.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4073089126": {
+      "name": "Dreaming Clarity",
+      "description": "Equip this weapon ornament to change the appearance of Monte Carlo. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/19c1592e0165d8e4ce9758c1c7264e87.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4229892878": {
+      "name": "Outrunner",
+      "description": "Equip this weapon ornament to change the appearance of Arbalest. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/df4022d284aa98d99393c0eab2b3e657.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "467730932": {
+      "name": "MARA Multi-Tool",
+      "description": "Equip this weapon ornament to change the appearance of MIDA Multi-Tool. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/02aff6ea86872f7585130454c01d353b.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "683481680": {
+      "name": "Vexplosion",
+      "description": "Equip this weapon ornament to change the appearance of Sunshot. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cdd8c75b22402125e5d465bc7b776f14.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4033765969": {
+      "name": "Nexus Sunrise",
+      "description": "Equip this weapon ornament to change the appearance of Vexcalibur. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0e87a039c61f68471eff7f5fa97fcafc.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3184365082": {
+      "name": "Shiro's Watch",
+      "description": "Equip this weapon ornament to change the appearance of Trespasser. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d4aeb8c4d8711304aa103e998e33fdf3.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1080813018": {
+      "name": "Calefactor",
+      "description": "Equip this weapon ornament to change the appearance of Forerunner. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9cfb7809891cca7b3a1bedb12303c3b3.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1083910840": {
+      "name": "Chronos Exegesis",
+      "description": "Equip this weapon ornament to change the appearance of No Time to Explain. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3bee2656029ea28a346f674ff8dd31e2.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1465571843": {
+      "name": "Heat Sink",
+      "description": "Equip this weapon ornament to change the appearance of Eriana's Vow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/babfd37dcede584106f0a0839fa6d278.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3802939618": {
+      "name": "O Fortune Mine",
+      "description": "Equip this weapon ornament to change the appearance of Bad Juju. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9a795099277bfee7e4e1a062030b93e8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1763562841": {
+      "name": "Archon Prime",
+      "description": "Equip this weapon ornament to change the appearance of Outbreak Perfected. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b9826e91c498ae66a20f3982d9276367.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4289552726": {
+      "name": "Whaler's Whim",
+      "description": "Equip this weapon ornament to change the appearance of Wish-Ender. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ccb07370be66be419f1bfb9af6322b0c.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "172636124": {
+      "name": "Karesansui",
+      "description": "Equip this weapon ornament to change the appearance of Jade Rabbit. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dd5d4be24a53d97292de95dcd0e34e3c.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3546298141": {
+      "name": "Alhidade",
+      "description": "Equip this weapon ornament to change the appearance of Crimson. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e76aec572281c99dc12bba669175b39e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2919419217": {
+      "name": "Omnipotentia",
+      "description": "Equip this weapon ornament to change the appearance of Tractor Cannon. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f17d175fb19e276e750bd4119a102adb.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "403878807": {
+      "name": "Blooming Gilt",
+      "description": "Equip this weapon ornament to change the appearance of Osteo Striga. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0630395ab659357729c3a666f166b7e1.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "89300158": {
+      "name": "Cold Cheer",
+      "description": "Equip this weapon ornament to change the appearance of Ager's Scepter. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4498444ee2f44b3b3c5e1bd0f1d37b6f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3789077741": {
+      "name": "Open Hands",
+      "description": "Equip this weapon ornament to change the appearance of Lorentz Driver. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f640c6472386c6261180538ab84a0a66.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1871823355": {
+      "name": "Infinite Gift",
+      "description": "Equip this weapon ornament to change the appearance of Vex Mythoclast. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3d7e157f97109b729367b4bd729ae671.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1410194939": {
+      "name": "Noble Burden",
+      "description": "Equip this weapon ornament to change the appearance of Dead Man's Tale. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/195d3c877154d5c9ff9a2c0cd58c7271.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1163145340": {
+      "name": "Solar Astrolabe",
+      "description": "Equip this weapon ornament to change the appearance of Ticuu's Divination. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e08b82a30241bae997bdb041d172b914.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1138782604": {
+      "name": "The Knight's Elegy",
+      "description": "Equip this weapon ornament to change the appearance of The Lament. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/006a8083f17e994c64922f7939c6a7cc.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3287498059": {
+      "name": "Calyptra",
+      "description": "Equip this weapon ornament to change the appearance of Le Monarque. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3854ee46bf23357f48cc648849aa279d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2972088291": {
+      "name": "Three Glowing Dawns",
+      "description": "Equip this weapon ornament to change the appearance of Trinity Ghoul. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/75f0b4967f06572536b8ae9ba782e2ae.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "109428985": {
+      "name": "Leporine Jubilation",
+      "description": "Equip this weapon ornament to change the appearance of Riskrunner. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2a8af874314c0f72a3a26b58472c041b.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3066440557": {
+      "name": "Threatening Breath",
+      "description": "Equip this ornament to change the appearance of Touch of Malice. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9b782418176bad8e5b4e5cb691a2da65.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2078240126": {
+      "name": "Promethean Prelude",
+      "description": "Equip this ornament to change the appearance of Grand Overture. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e4b6f4ae4859810e5b84d32d743bfc56.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1781082581": {
+      "name": "Wyrm Perilous",
+      "description": "Equip this ornament to change the appearance of Parasite. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/55524e1d386533ce655b501406138e2e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "512458769": {
+      "name": "Tyrant's Vision",
+      "description": "Equip this ornament to change the appearance of Eyes of Tomorrow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e1ca57227af20ce036843e09401f19c7.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2392937477": {
+      "name": "Grimmest Hunter",
+      "description": "Equip this ornament to change the appearance of Leviathan's Breath. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1e3ef4322b89eeb40141890cdb51a5ee.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "844227660": {
+      "name": "End of an Era",
+      "description": "Equip this ornament to change the appearance of The Last Word. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/66e174df2ab992bf2f87657c6c1d4a0c.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "525967465": {
+      "name": "Muspell Populuxe",
+      "description": "Equip this ornament to change the appearance of J\u00f6tunn. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7417c47fa8c72c740a6118a5f3b918c7.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3673249931": {
+      "name": "Indra Soaring",
+      "description": "Equip this ornament to change the appearance of Thunderlord. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e8c3a9e065044b30340fa586bc0049c7.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3142425843": {
+      "name": "Pseudoscience",
+      "description": "Equip this ornament to change the appearance of Wavesplitter. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6274e90c04af0fef7933a230ed2fda96.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1742941198": {
+      "name": "Directive: Crash",
+      "description": "Equip this ornament to change the appearance of Sleeper Simulant. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3e27a823dffdecbcb490c07b5b68425d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2920072631": {
+      "name": "Felsic Pyroclasm",
+      "description": "Equip this ornament to change the appearance of Prometheus Lens. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c68ed45fea04dd99539b9c5a1edb2333.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2757144557": {
+      "name": "Honor of the Empress",
+      "description": "Equip this ornament to change the appearance of Skyburner's Oath. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fe8dcac0e0047cfb93b1615f2e499d72.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1716717668": {
+      "name": "Theoretical Endothermics",
+      "description": "Equip this ornament to change the appearance of Coldheart. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5949125a1a3f968440c4c0fdfd0994f7.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2954623542": {
+      "name": "Soulbright",
+      "description": "Equip this weapon ornament to change the appearance of Heartshadow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/53eb22b49b41dc91fc075520962b93a8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2293905440": {
+      "name": "Gilded Honors",
+      "description": "Equip this weapon ornament to change the appearance of Forerunner. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/00e2afa4161841b59e3194806d1185ce.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "114225848": {
+      "name": "Springtime Scales",
+      "description": "Equip this weapon ornament to change the appearance of Ager's Scepter. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/648c4eb769cae73cd03e4eecf304cd07.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2949710074": {
+      "name": "Golden Days",
+      "description": "Equip this weapon ornament to change the appearance of No Time to Explain. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/47651672c986d4ec731af65053d71793.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2720745558": {
+      "name": "Dream of the Sky",
+      "description": "Equip this weapon ornament to change the appearance of Traveler's Chosen. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ba2fa68db72d181eca6fd1cf9b593339.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3620946736": {
+      "name": "Splendid Vidua",
+      "description": "Equip this weapon ornament to change the appearance of Witherhoard. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7850ce743268570d1ceca78fc81c8794.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "581152885": {
+      "name": "Electromagnetic Execution",
+      "description": "Equip this weapon ornament to change the appearance of Arbalest. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/648e1a5332438a1149727b96ed6d24b1.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "468010077": {
+      "name": "Sunrise Saber",
+      "description": "Equip this weapon ornament to change the appearance of Black Talon. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/814fcea69cb65c3819afa29d203e235d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1075867128": {
+      "name": "Snakebite",
+      "description": "Equip this weapon ornament to change the appearance of The Huckleberry. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/37acb1775e4a1b70caf736f636d3cd79.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3363257468": {
+      "name": "Corporate Sponsorship",
+      "description": "Equip this weapon ornament to change the appearance of Sweet Business. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e70e4b1e085d52c06f55e40ec01a9a10.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1868384995": {
+      "name": "In Finality",
+      "description": "Equip this weapon ornament to change the appearance of Collective Obligation. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/de070824fd5ae6e207ceb5be755da376.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2971678083": {
+      "name": "Endless Appetite",
+      "description": "Equip this weapon ornament to change the appearance of Parasite. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b73625762bb0d85d0624dec9466d6552.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "478593030": {
+      "name": "Molten",
+      "description": "Equip this weapon ornament to change the appearance of Dead Messenger. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ac591a46481d91dd60d286b2a94b331e.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4294938474": {
+      "name": "Clast of Its Own",
+      "description": "Equip this weapon ornament to change the appearance of Vex Mythoclast. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bbbe71e61e439e82ffa2e47bc94b95be.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1141818699": {
+      "name": "The Logic",
+      "description": "Equip this weapon ornament to change the appearance of The Lament. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c3e894274f11114c070de20ce5eeaf53.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "567817402": {
+      "name": "Dragonbone",
+      "description": "Equip this weapon ornament to change the appearance of Deathbringer. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c4289bf1be1dcc0cba8b94eea8afa910.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3921161672": {
+      "name": "Standard Issue Pack",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "637444868": {
+      "name": "Aquamarine Assistant Pack",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2613477126": {
+      "name": "Devil's Ruin",
+      "description": "Contains 3 Devil's Ruin themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "318560917": {
+      "name": "Fighting Lion Set",
+      "description": "Contains 3 Fighting Lion themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3758110292": {
+      "name": "Chainripper Pack",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2897103720": {
+      "name": "Wish-Ending Pack",
+      "description": "Contains 3 Wish-Ender themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3074849953": {
+      "name": "Rat King Pack",
+      "description": "Contains 3 Rat King themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2984800371": {
+      "name": "Divine Devastation Pack",
+      "description": "Contains 3 Divinity themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "551138056": {
+      "name": "Volatile Throne Pack",
+      "description": "Contains 3 Le Monarque themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1604812628": {
+      "name": "Mida Multi-Accessories Pack",
+      "description": "Contains 3 Mida Multi-Tool themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3269081043": {
+      "name": "Solar Gate Pack",
+      "description": "Contains 3 Sunshot themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1084846546": {
+      "name": "Strange Fortunes Pack",
+      "description": "Contains 3 Quicksilver Storm themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2813167325": {
+      "name": "Bad Ahamkara Pack",
+      "description": "Contains 3 Bad Juju themed accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1014208769": {
+      "name": "Undersea Hull",
+      "description": "Equip this ornament to change the appearance of Heart of Inmost Light. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b4f63c6b59998b40262668d6b99348c6.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "873063440": {
+      "name": "Beautiful Delivery",
+      "description": "Equip this ornament to change the appearance of Hazardous Propulsion. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/42eb3f29d2bf787f4c238a63388d060d.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3955280628": {
+      "name": "Vintage Walkers",
+      "description": "Equip this ornament to change the appearance of Dunemarchers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/35663db2e74b39f5386d2835e8ab7202.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "301639950": {
+      "name": "Grit Blasted",
+      "description": "Equip this ornament to change the appearance of Peacekeepers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/06e161ae8b5ce9c7cdbf97383e1456cb.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3381547501": {
+      "name": "Hypergolic Ribcage",
+      "description": "Equip this ornament to change the appearance of Praxic Vestment. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b0428531aaa0cda0607e393e884212df.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "179139340": {
+      "name": "Explosive-Reactive Brigandine",
+      "description": "Equip this ornament to change the appearance of Blastwave Striders. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/223bdc223f5b7fd4ea918c70f6579bd3.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3436468308": {
+      "name": "Regalia of Chios",
+      "description": "Equip this ornament to change the appearance of Melas Panoplia. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c69d2b90d0e269c1df19e4ea3198f7f1.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1655894006": {
+      "name": "Wormgod Prophet",
+      "description": "Equip this ornament to change the appearance of Wormgod Caress. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/431193e7b08bc0524724257bf7e0f352.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "4155611663": {
+      "name": "Windblasted",
+      "description": "Equip this ornament to change the appearance of Icefall Mantle. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/75a169d6d0aca09e42d0de77a85d4bde.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1703346180": {
+      "name": "Chain Piston",
+      "description": "Equip this ornament to change the appearance of Synthoceps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/aaf60bc813b366e9930b2e85f7d635c6.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "378918680": {
+      "name": "Harrier",
+      "description": "Equip this ornament to change the appearance of Pyrogale Gauntlets. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/879aa5682461c6aedf7a39ebb86b0bdc.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "316107606": {
+      "name": "Heart's Pledge",
+      "description": "Equip this ornament to change the appearance of Stoicism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/01f58315869e028138d7a0a38acca7d5.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3801917265": {
+      "name": "Keep It Clean",
+      "description": "Equip this armor ornament to change the appearance of Actium War Rig. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/66eeb79ddbc3f7469ba735aaba7cfe96.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "587087990": {
+      "name": "Rising Star",
+      "description": "Equip this armor ornament to change the appearance of Cuirass of the Falling Star. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b92aa227592c96545903aa1bbc48b877.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1402259017": {
+      "name": "For Redemption",
+      "description": "Equip this armor ornament to change the appearance of Second Chance. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36e2a420df5dfd8d31ebeb57b40e4aa0.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1743478019": {
+      "name": "Illogical Fallacy",
+      "description": "Equip this armor ornament to change the appearance of Wishful Ignorance. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/baa714bd91a01de9de986f9de8f92be0.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2207821261": {
+      "name": "Momentous Potential",
+      "description": "Equip this armor ornament to change the appearance of Hazardous Propulsion. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c975ad858da1fcb4aacb84fdfa1e894b.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "318506724": {
+      "name": "Hellenistic Principle",
+      "description": "Equip this armor ornament to change the appearance of Stoicism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1e5222becb5ba4440849807f2208e827.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2686985268": {
+      "name": "Aurora Sacrifice",
+      "description": "Equip this armor ornament to change the appearance of Hallowfire Heart.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3d4dc735abe84b68c97d6df5fcd7577b.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3319881022": {
+      "name": "Adamantine Rebirth",
+      "description": "Equip this armor ornament to change the appearance of Loreley Splendor.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/60821eca59e6d0a7685b10b9a66a0890.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3132516484": {
+      "name": "Secondary Energy",
+      "description": "Equip this armor ornament to change the appearance of Armamentarium.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/878635519e2bf14678f3ddbd98f00acf.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1033559059": {
+      "name": "Reticule Lock",
+      "description": "Equip this armor ornament to change the appearance of Abeyant Leap.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/771897e5b802d7ca66ef29df8b41d26a.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "491397307": {
+      "name": "Anchorage",
+      "description": "Equip this armor ornament to change the appearance of Point-Contact Cannon Brace.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/131b8adc93a53ec9c9efe0d4aa33f02e.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1351606481": {
+      "name": "Chivalry's Chill",
+      "description": "Equip this armor ornament to change the appearance of Cadmus Ridge Lancecap.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a4182e7501e0385fdfb33a1b7c6d23d.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2803692309": {
+      "name": "Augmented Auspice",
+      "description": "Equip this ornament to change the appearance of Synthoceps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/47f67c1b36821561ca0199b79674ae5c.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1178901683": {
+      "name": "Hj\u00f6r\u00ferimul",
+      "description": "Equip this ornament to change the appearance of Loreley Splendor Helm. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6e9c81df62a6bb83b7d381fcb4df3bac.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "686662632": {
+      "name": "Meyrin's Odyssey",
+      "description": "Equip this ornament to change the appearance of Dunemarchers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7676c7f610b77cdfc8e4b1d1d6804327.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2126482184": {
+      "name": "Abyss, Inverted",
+      "description": "Equip this ornament to change the appearance of Heart of Inmost Light. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3bfcb6c3128e5bbdf92cbcaa3c71cb36.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1022577697": {
+      "name": "Sainted Visage",
+      "description": "Equip this ornament to change the appearance of Helm of Saint-14. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/90731a87bb8e7c9ff8098f5c72ad5019.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "4197082027": {
+      "name": "Nouveau Parapet",
+      "description": "Equip this ornament to change the appearance of Citan's Ramparts. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5144e1ca6f19f382ab26dcacf84f9c3e.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "882243108": {
+      "name": "Pyretic Footfalls",
+      "description": "Equip this ornament to change the appearance of The Path of Burning Steps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c82b8ba793deaff78f412fea2580943f.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2869506899": {
+      "name": "Piezoelectric Stratagem",
+      "description": "Equip this ornament to change the appearance of No Backup Plans. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a030f19f320c4fd2a34c310a59da7395.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3472374302": {
+      "name": "Trace of the Throne",
+      "description": "Equip this armor ornament to change the appearance of Citan's Ramparts. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d6e78959aebab850b64693269be4b81e.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2471221568": {
+      "name": "Terminus Emissary",
+      "description": "Equip this armor ornament to change the appearance of Cuirass of the Falling Star. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/feaa247b95b659cee6aff727f9ca509c.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "3439426314": {
+      "name": "Vintage Walker Gauntlets",
+      "description": "Equip this ornament with Dunemarchers to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/39bad9938a46a981a85527c1a488e823.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3400183482": {
+      "name": "Beautiful Delivery Helm",
+      "description": "Equip this ornament with Hazardous Propulsion to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a89cea661af302df86ff712fdc32eb02.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3518341953": {
+      "name": "Sand Scoured",
+      "description": "Equip this ornament with Peacekeepers to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9de95c8f90ec03f0afd2157551bfd907.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3403633268": {
+      "name": "Hypergolic Cranium",
+      "description": "Equip this ornament with Praxic Vestment to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d9842f74686555a4a86f4f398392632b.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1858642588": {
+      "name": "Prismscatter Plate",
+      "description": "Equip this ornament with Stoicism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1726a7a2843930ca9da2c62301097f4f.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1834458040": {
+      "name": "Icefall Helm",
+      "description": "Equip this ornament with Icefall Mantle to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b13014a350f9bc45b3ecabe62c70b040.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1421732653": {
+      "name": "Wormgod Strides",
+      "description": "Equip this ornament with Wormgod Caress to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36e472d20df8d6776af9192a26b8b88a.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1140953885": {
+      "name": "Solar Storm",
+      "description": "Equip this ornament with Pyrogale Gauntlets to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3ad60bf5488611744be63952b3c1593d.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1058307939": {
+      "name": "Steady Virtue",
+      "description": "Equip this ornament with Stoicism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/53445f8555a8f608001a011887a0e540.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1614076659": {
+      "name": "War Rigger",
+      "description": "Equip this ornament with Actium War Rig to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/70404e7b9d321b968fa2621c3d487c7a.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1064257845": {
+      "name": "For Pride",
+      "description": "Equip this ornament with Second Chance to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c1f510ae79b77ec979d89d7d0b3cd5d7.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "186642270": {
+      "name": "Vital Plate",
+      "description": "Equip this ornament with Loreley Splendor to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2c28f7587934ea6aacfbc0e20ec33e97.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2488268525": {
+      "name": "Contingent Charge",
+      "description": "Equip this ornament with Armamentarium to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/68304c6e5f17612f0c4f9ca00002a208.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "681317097": {
+      "name": "Heartrend",
+      "description": "Equip this ornament with Heart of Inmost Light to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cbc2fe11cd1bfa07f8c7b57744c5416f.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3290540997": {
+      "name": "Potentiate Treads",
+      "description": "Equip this ornament with Synthoceps to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dcb8a34a88f939dc7bb4dd3b395d8787.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3270099133": {
+      "name": "Helm of the Falling Comet",
+      "description": "Equip this ornament with Cuirass of the Falling Star to add an Arc effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/802e5da260827f6112ad5e090f413850.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "792374513": {
+      "name": "Doom Fang Plate",
+      "description": "Equip this ornament with Doom Fang Pauldron to add a Void effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/494a2fe36bde67058b492046ee614887.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2587774973": {
+      "name": "Mark of the Falling Star",
+      "description": "Equip this ornament with the Cuirass of the Falling Star to add an Arc effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/288b9538d6fbc98df41aed89802cd9e9.jpg",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1407901467": {
+      "name": "Aquila Mail",
+      "description": "Equip this ornament to change the appearance of Gyrfalcon's Hauberk. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d6e63c4bb899e8756ea7b49d3ddc767c.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2032864179": {
+      "name": "Unstoppable Party Mechanism",
+      "description": "Equip this ornament to change the appearance of Radiant Dance Machines. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c687c1499efbce4589ea4e3bfc314067.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3383226112": {
+      "name": "Cnidoblasters",
+      "description": "Equip this ornament to change the appearance of Khepri's Sting. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92fac08830166def08a13af4fa18ef6c.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1919716545": {
+      "name": "Dragon's Might",
+      "description": "Equip this ornament to change the appearance of The Dragon's Shadow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e98640d3fb1aac5326d80abd21239e61.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1386985379": {
+      "name": "Auspicious Prickle",
+      "description": "Equip this ornament to change the appearance of Fortune's Favor. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ea86dee7a5fc102ff521ea60e971ab26.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "750667687": {
+      "name": "Frosted Retinue",
+      "description": "Equip this ornament to change the appearance of Mask of Fealty. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/54811f9cb2edb7c46f52fc6edef2faf3.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1928689292": {
+      "name": "Wood-Weaver",
+      "description": "Equip this ornament to change the appearance of Moirai. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/777ca3f712d6bc0c8d809dfd73302c10.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "4253765446": {
+      "name": "Pretender's Crown",
+      "description": "Equip this ornament to change the appearance of Wormhusk Crown. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/79e9f34513cb4f7275383ef3022fb028.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1442979870": {
+      "name": "Europan Plate",
+      "description": "Equip this ornament to change the appearance of Renewal Grasps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/186a34992bf208305b1db20e69e21d21.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3813154255": {
+      "name": "Mechanopupil",
+      "description": "Equip this ornament to change the appearance of Omnioculus. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b6879ef39fb6e2fa7bbc6fc39de37995.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "45772536": {
+      "name": "Lunarpowered",
+      "description": "Equip this ornament to change the appearance of Mothkeeper's Wraps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f459d483dadefcfc5a5e1f0aa6ccb5eb.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3280501428": {
+      "name": "Philosophic Filigree",
+      "description": "Equip this ornament to change the appearance of Relativism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/57736e88d5961dd90663feb664c4a078.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1862310405": {
+      "name": "Luck of the Draw",
+      "description": "Equip this armor ornament to change the appearance of your Lucky Pants. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8b321eb2ffdb2e823a66cce0d064bd18.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "203343079": {
+      "name": "Ren 2.0",
+      "description": "Equip this armor ornament to change the appearance of your St0mp-EE5. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b6a325783bfd4ddca6f6e6208e94b5b6.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "928791518": {
+      "name": "Sacred Tactics",
+      "description": "Equip this armor ornament to change the appearance of Gyrfalcon's Hauberk. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d7f917f3e6252d753508a9cb51117799.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3031640271": {
+      "name": "Sincerity",
+      "description": "Equip this armor ornament to change the appearance of Gifted Conviction. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/262745cd4b3c5b995cfa388127f7e56d.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1123887434": {
+      "name": "Identity Weft",
+      "description": "Equip this armor ornament to change the appearance of Relativism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c5bd96349f36136c3c2a74ec9562b136.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2514253483": {
+      "name": "Offensive Realism",
+      "description": "Equip this armor ornament to change the appearance of Balance of Power. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7c80f1c1dcd2b33e441586598b111018.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2768155748": {
+      "name": "Armory Exhibition",
+      "description": "Equip this armor ornament to change the appearance of Assassin's Cowl.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2e4cea40cecc82cdb32a54a3b6a180e.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1520805160": {
+      "name": "Digital Variance",
+      "description": "Equip this armor ornament to change the appearance of Star-Eater Scales.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7868d2f00bc73c2d48c79940fed5d79a.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3806882035": {
+      "name": "Nucleosynthetic Sheathe",
+      "description": "Equip this armor ornament to change the appearance of Caliban's Hand.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/78d69a0570d846c5cdf9ea5b1ae73c4e.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2950397668": {
+      "name": "Europan Scout Visor",
+      "description": "Equip this armor ornament to change the appearance of Cyrtarachne's Facade.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4aa97fcfe734248e44c1383dd8a27bd6.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1531149066": {
+      "name": "Olmstead's Downfall",
+      "description": "Equip this armor ornament to change the appearance of Blight Ranger.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7cfbed2b402220ee3396b3842faf6ef1.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "210405799": {
+      "name": "Pressure Stabilizer",
+      "description": "Equip this armor ornament to change the appearance of Gyrfalcon's Hauberk.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6b696152353e213df31a1deba308e88e.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "794569992": {
+      "name": "Sei\u00f0r",
+      "description": "Equip this ornament to change the appearance of Young Ahamkara's Spine. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2b57fa5e04cb959a22980c7d6db21a93.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3334797172": {
+      "name": "Acolyte's Ambition",
+      "description": "Equip this armor ornament to change the appearance of Wormhusk Crown. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6edf5674a5b9dab5cb16065dc8605cd1.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3956218404": {
+      "name": "Eight-Thousander",
+      "description": "Equip this ornament to change the appearance of Fr0st-EE5. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e552e6c643221b57685e03552f8d1f4b.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1679002088": {
+      "name": "Isochronal Nanofluid",
+      "description": "Equip this ornament to change the appearance of Renewal Grasps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fdd48fb35e452ea4973cd381d8210164.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3002234975": {
+      "name": "Vallhund",
+      "description": "Equip this ornament to change the appearance of The Sixth Coyote. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1a8125d3bbebe009cd2d0dc21c9629a0.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "779755286": {
+      "name": "Gilded Memento",
+      "description": "Equip this ornament to change the appearance of Assassin's Cowl. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/50dae19dac04a34f59e47e80a29858fe.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1745233901": {
+      "name": "Cathartidae Filigree",
+      "description": "Equip this ornament to change the appearance of Celestial Nighthawk. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ca7b8af72a48b5a118ae271fa115f1ae.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1154500559": {
+      "name": "Fortunate Beast",
+      "description": "Equip this ornament to change the appearance of Lucky Pants. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b684b0364202ef3467b1623aaba5bed2.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3115540150": {
+      "name": "Sweet Embrace",
+      "description": "Equip this armor ornament to change the appearance of Omnioculus. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c5153abfab5ad24c6fdcaaa711abdea4.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "599904805": {
+      "name": "Tekeli-li",
+      "description": "Equip this armor ornament to change the appearance of Star-Eater Scales. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/406d6d1b136b4d566e49acd6d897ebcf.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "332745671": {
+      "name": "Unstoppable Party Mechanism Grasps",
+      "description": "Equip this ornament with Radiant Dance Machines to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f5e665e582ed444ee6448b53a82288b9.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1136871183": {
+      "name": "Cnidoblasters Casque",
+      "description": "Equip this ornament with Khepri's String to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/795424ec6cdbc04fea5a71a968d21636.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1566388215": {
+      "name": "Auspicious Prickle Strides",
+      "description": "Equip this ornament with Fortune's Favor to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/da1aa05c3c9f4086eee490e571f7df2b.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3900509251": {
+      "name": "Dragon's Mane",
+      "description": "Equip this ornament with The Dragon's Shadow to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b2f345135b9072aac07d0c19ebfd9fc7.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1582463882": {
+      "name": "Prismscatter Cuirass",
+      "description": "Equip this ornament with Relativism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/96570e5359c16da13a43dd73358e24dc.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1582463883": {
+      "name": "Renewal Vest",
+      "description": "Equip this ornament with Renewal Grasps to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/42320526d9b590f885743a8a3d339e8c.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3345029000": {
+      "name": "Pretender's Grips",
+      "description": "Equip this ornament with Wormhusk Crown to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/633aef0e1ee4ee2921ca065454b0267b.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "189162155": {
+      "name": "Lacewing",
+      "description": "Equip this ornament with Mothkeeper's Wraps to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/be59889acb89f274afb6b1864d5a2dd2.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2712582686": {
+      "name": "Unobjective",
+      "description": "Equip this ornament with Relativism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e3c11afeba32dee5c827820d62a57127.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2074930143": {
+      "name": "Gr1p-EE5",
+      "description": "Equip this ornament with St0mp-EE5 to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/114df803c2671a80e41f436d61287cc9.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "104011900": {
+      "name": "Sacred Strategy",
+      "description": "Equip this ornament with Gyrfalcon's Hauberk to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a10107a36818a62505b98ff4ff467307.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3018855040": {
+      "name": "Antique Filigree",
+      "description": "Equip this ornament with Assassin's Cowl to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7140b0ce73e3a056cedaf554200093ac.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1419050585": {
+      "name": "Most Cunning",
+      "description": "Equip this ornament with Liar's Handshake to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3fd1ddaa3c8a9a14deb22de8855875e1.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3617188871": {
+      "name": "Deep Hydra",
+      "description": "Equip this ornament with Star-Eater Scales to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0f683cb8e7eec91e65be518ea46597d.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "657001809": {
+      "name": "Thanatic Instinct",
+      "description": "Equip this ornament with Shards of Galanor to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1f41cb40d88153a638df1a1f8dc857d0.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1379845313": {
+      "name": "Omnioculus Mask",
+      "description": "Equip this ornament with Omnioculus to add a Void effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cb513f6d8b02a0c0343b5e7779531449.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1599763643": {
+      "name": "Vest of Orpheus",
+      "description": "Equip this ornament with Orpheus Rig to add a Void effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ae03571d8dc517d1cfcd762e7d5c794c.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "794397481": {
+      "name": "Cloak of Bakris",
+      "description": "Equip this ornament with the Mask of Bakris to add a Stasis effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/03330bf6ea268445cc18667008d38cbf.jpg",
+      "itemType": "Hunter Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3807758975": {
+      "name": "Rusting Grasp",
+      "description": "Equip this ornament to change the appearance of Contraverse Hold. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/453cd1ba107da3995c290ce9cb081a90.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3251764311": {
+      "name": "Gorgoneion",
+      "description": "Equip this ornament to change the appearance of Ophidian Aspect. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e7cb5109e2b5b79d407cd7927653591f.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "139720778": {
+      "name": "Psychespeeders",
+      "description": "Equip this ornament to change the appearance of Transversive Steps. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1af3ca917f50794eafe1c512646ed967.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3473886614": {
+      "name": "Electro-Brass",
+      "description": "Equip this ornament to change the appearance of Nothing Manacles. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/42888d5127ba668bb43f37c512bf9586.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3449458226": {
+      "name": "Triplicate Nornwear",
+      "description": "Equip this ornament to change the appearance of Deimosuffusion. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7228773c7216c3750d85addbec0d57c2.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3880015086": {
+      "name": "Kelvin Below",
+      "description": "Equip this ornament to change the appearance of Rime-coat Raiment. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/49da0a0b0017aab4cbaddff701b2354f.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3750348472": {
+      "name": "Benevolent Scales",
+      "description": "Equip this ornament to change the appearance of Eunoia. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f2d7048b2dbda12e1fb4de95318fa9a6.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2100126510": {
+      "name": "Tactihive",
+      "description": "Equip this ornament to change the appearance of Verity's Brow. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a53b832c5c7374ac2b28b5db48abeacd.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "391381131": {
+      "name": "Pixelsight",
+      "description": "Equip this ornament to change the appearance of Speaker's Sight. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/da89864b6c267dc8a8830f73058e37b0.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2955063537": {
+      "name": "Warfire",
+      "description": "Equip this ornament to change the appearance of Sunbracers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/09e12270573dec31ee886072590b2ad9.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2847972440": {
+      "name": "Coaxial Vine",
+      "description": "Equip this ornament to change the appearance of Briarbinds. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/35f0a55971a7edaa895a08886882bccf.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3124580742": {
+      "name": "Curs\u00e8d Chitin",
+      "description": "Equip this ornament to change the appearance of Solipsism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9d56ec83691686350117db877856f527.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "1814605874": {
+      "name": "Don't Look Back",
+      "description": "Equip this armor ornament to change the appearance of Getaway Artist. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c1e371f79420b9206582e3ed535c1105.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "313852049": {
+      "name": "Risen From Scrap",
+      "description": "Equip this armor ornament to change the appearance of Fallen Sunstar. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/29f3a47bfbdff8d0408fe19944655e3f.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "1716953313": {
+      "name": "Hermetic Hood",
+      "description": "Equip this armor ornament to change the appearance of Cenotaph Mask. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cf03e7f206abbe6c8b41bacb5989a16d.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "654235565": {
+      "name": "Aeonian Emptiness",
+      "description": "Equip this armor ornament to change the appearance of Mataiodox\u00eda. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/07f0ec87b3367fe5cd6533d113a4e160.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "23014852": {
+      "name": "Truth of Being",
+      "description": "Equip this armor ornament to change the appearance of Solipsism. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c1235a905ab2bfba36242c500face91e.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "4119756758": {
+      "name": "Asclepieion",
+      "description": "Equip this armor ornament to change the appearance of Speaker's Sight. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bb63cef09f9000e555484e0ba890d2e4.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "4275997599": {
+      "name": "Beast Whisperer",
+      "description": "Equip this armor ornament to change the appearance of Claws of Ahamkara.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d974d328dcac970e0f87e7d579e063dc.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "1911956235": {
+      "name": "Crystalline Lodestar",
+      "description": "Equip this armor ornament to change the appearance of Osmiomancy Gloves.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3031a907692d8836530182c9053b51b1.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3355604850": {
+      "name": "Tyrian Gloves",
+      "description": "Equip this armor ornament to change the appearance of Contraverse Hold.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/31fb4c098e7dd29fc75cdf02b345dda5.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "291384463": {
+      "name": "Efficient Pursuit",
+      "description": "Equip this armor ornament to change the appearance of Swarmers.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b4ac4fb44aff246ae40bdcd0f266c1f3.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "1855640001": {
+      "name": "Phoenix Fusion",
+      "description": "Equip this armor ornament to change the appearance of Starfire Protocol.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4ab3fd8d352c9dae037dfe8dc0f49cbc.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "255749842": {
+      "name": "Ionic Fringe",
+      "description": "Equip this armor ornament to change the appearance of Fallen Sunstar.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ae506dd111ab08488d80975a0d6efb2a.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3303992972": {
+      "name": "Occisor Draconum",
+      "description": "Equip this ornament to change the appearance of Sunbracers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/525ffb036fad069d768dde5f089f0a79.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "913296044": {
+      "name": "Phoenix Renascence",
+      "description": "Equip this ornament to change the appearance of Dawn Chorus. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b8b72dcb465fbe1667c29e95d619578f.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "940471310": {
+      "name": "Endothermia",
+      "description": "Equip this ornament to change the appearance of Osmiomancy Gloves. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4041472adf63538eb8813c048f923cfa.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "961465568": {
+      "name": "Rayonnant Tracery",
+      "description": "Equip this ornament to change the appearance of Secant Filaments. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fe7426f3770f7cdf6c2c911f688db7d0.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3382176091": {
+      "name": "Grasp of the Void",
+      "description": "Equip this ornament to change the appearance of Contraverse Hold. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2adb26271c5a8d9a115e8d0b45d8cbab.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "4215514285": {
+      "name": "Alternate Conduction",
+      "description": "Equip this ornament to change the appearance of Geomag Stabilizers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/808eaf367e3212e0f881c6aee9b8a524.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3612802599": {
+      "name": "Coiled Lasso",
+      "description": "Equip this ornament to change the appearance of Ophidian Aspect. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2582e3a6b59fdd9f946a92e07f510190.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2604520237": {
+      "name": "Replicate Exploit",
+      "description": "Equip this ornament to change the appearance of Necrotic Grip. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f9673f861c876a8db43a7ca174f16424.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2316352266": {
+      "name": "Nouveau Filigree",
+      "description": "Equip this armor ornament to change the appearance of Necrotic Grip. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/129107d6060500d0863cc5dbf739b2a6.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "3192251706": {
+      "name": "Homespun Boots",
+      "description": "Equip this armor ornament to change the appearance of Boots of the Assembler. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9dd61faa478d87f25b576ea44fe6ce0e.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
+    },
+    "2840598770": {
+      "name": "Psychespeeder Robes",
+      "description": "Equip this ornament with Transversive Steps to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4e970fa31c796404319a1dbaf91de5e6.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "473710097": {
+      "name": "Gorgoneion Boots",
+      "description": "Equip this ornament with Ophidian Aspect to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9625d555a3cfb66f5c0fedaee63e92dd.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "747777894": {
+      "name": "Triplicate Nornwear Robes",
+      "description": "Equip this ornament with Deimosuffusion to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b5e5863821fe2664f2b41ea38574de7a.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3437088063": {
+      "name": "Electro-Fluorite",
+      "description": "Equip this ornament with Nothing Manacles to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ded7b2f4afd8b3f0fd107a41ccec396d.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1361869538": {
+      "name": "Verity's Robes",
+      "description": "Equip this ornament with Verity's Brow to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/041603686f25a9d02c6bce24e034bf49.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1318336708": {
+      "name": "Prismscatter Cover",
+      "description": "Equip this ornament with Solipsism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92d525565df926592bb7287de86af29b.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2151600522": {
+      "name": "Pixeltouch",
+      "description": "Equip this ornament with Speaker's Sight to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2edc0148c14d99592e0afe2d096b256.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "802574735": {
+      "name": "Internal Epistemology",
+      "description": "Equip this ornament with Solipsism to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2e19043f07b1beb13315e5dc9cdc12c7.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "802574734": {
+      "name": "Helium Reactor",
+      "description": "Equip this ornament with Sunbracers to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/55e09c4322b9a2d5e18309d0528757da.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3601179226": {
+      "name": "Tempest Caller Robes",
+      "description": "Equip this ornament with Getaway Artist to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/292159977ad52c70b2eca2f208a5add3.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3601179227": {
+      "name": "Hermetic Robes",
+      "description": "Equip this ornament with Cenotaph Mask to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/594689b90a9fadc8117b320e5113323a.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3122132988": {
+      "name": "Galactic North",
+      "description": "Equip this ornament with Osmiomancy Gloves to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5aaa3c3294736bd4a5edcd1f398b3613.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2446854322": {
+      "name": "Royal Favor",
+      "description": "Equip this ornament with Contraverse Hold to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b04a606c97959c2d7b43368f7badb762.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3184395484": {
+      "name": "Hart of Steel",
+      "description": "Equip this ornament with The Stag to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/70287682c2be06cb9f38ca9a161f1ad3.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "1904627820": {
+      "name": "Astrotracts",
+      "description": "Equip this ornament with Starfire Protocol to activate a unique visual effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2b40fbb8d70d375bda0e58c40e286700.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "688245604": {
+      "name": "Stormdancer's Cover",
+      "description": "Equip this ornament with Stormdancer's Brace to add an Arc effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e13630789db5628c23a0485353303540.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "2041503474": {
+      "name": "Robes of Nezarec",
+      "description": "Equip this ornament with Nezarec's Sin to add a Resonance effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0ac70ac9724e450e0a726541b4e5f7db.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    },
+    "3967510978": {
+      "name": "Bond of Battle Harmony",
+      "description": "Equip this ornament with the Mantle of Battle Harmony to add an Arc effect.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b035504c0ced052393ebeccb9a7b3c7e.jpg",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes"
+    }
+  },
+  "vendor": {
+    "3361454721": {
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "",
+        "Bright Dust",
+        "Anniversary Offerings",
+        "Focused Bright Engrams",
+        "Recommended",
+        "Expansions",
+        "Items",
+        "Flair",
+        "Consumables",
+        "Choose Quantity",
+        "Recommended Items",
+        "Networks",
+        "Bright Engrams & Packages",
+        "Bright Engrams",
+        "Eververse Packages",
+        "Exclusive Eververse Packages",
+        "An Old Friend",
+        "Accept Gift"
+      ]
+    }
+  }
+}
