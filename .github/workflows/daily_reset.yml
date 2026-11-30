@@ -36,7 +36,7 @@ jobs:
         run: python fetch_eververse.py
 
       - name: Rotate Bungie refresh token secret
-        if: env.NEW_REFRESH_TOKEN != ''
+        if: always() && env.NEW_REFRESH_TOKEN != ''
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: gh secret set BUNGIE_REFRESH_TOKEN --body "$NEW_REFRESH_TOKEN"
