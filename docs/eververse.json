@@ -1,52 +1,16 @@
 {
-  "updatedAt": "2026-11-30 18:16 UTC",
+  "updatedAt": "2026-12-01 19:00 UTC",
   "items": [
     {
-      "hash": 452729034,
-      "name": "Damascene Conductivity",
+      "hash": 1812118660,
+      "name": "Final Dictum",
       "itemType": "Weapon Ornament",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/a3ac56958ab88f8888586be06892201a.jpg",
-      "description": "Equip this weapon ornament to change the appearance of Cloudstrike. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f40582497050164f294485166b86710c.jpg",
+      "description": "Equip this weapon ornament to change the appearance of Ergo Sum. Once you get an ornament, it's unlocked for all characters on your account.",
       "category": "Featured",
       "currency": "Bright Dust",
       "cost": 1250,
-      "owned": false
-    },
-    {
-      "hash": 4253765446,
-      "name": "Pretender's Crown",
-      "itemType": "Hunter Ornament",
-      "classType": "Hunter",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/79e9f34513cb4f7275383ef3022fb028.jpg",
-      "description": "Equip this ornament to change the appearance of Wormhusk Crown. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
-      "owned": false
-    },
-    {
-      "hash": 2100126510,
-      "name": "Tactihive",
-      "itemType": "Warlock Ornament",
-      "classType": "Warlock",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/a53b832c5c7374ac2b28b5db48abeacd.jpg",
-      "description": "Equip this ornament to change the appearance of Verity's Brow. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
-      "owned": false
-    },
-    {
-      "hash": 1655894006,
-      "name": "Wormgod Prophet",
-      "itemType": "Titan Ornament",
-      "classType": "Titan",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/431193e7b08bc0524724257bf7e0f352.jpg",
-      "description": "Equip this ornament to change the appearance of Wormgod Caress. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
       "owned": true
     },
     {
