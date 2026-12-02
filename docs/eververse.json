@@ -1,17 +1,41 @@
 {
-  "updatedAt": "2026-12-01 19:00 UTC",
+  "updatedAt": "2026-12-02 19:14 UTC",
   "items": [
     {
-      "hash": 1812118660,
-      "name": "Final Dictum",
-      "itemType": "Weapon Ornament",
+      "hash": 1566388215,
+      "name": "Auspicious Prickle Strides",
+      "itemType": "Hunter Universal Ornament",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/f40582497050164f294485166b86710c.jpg",
-      "description": "Equip this weapon ornament to change the appearance of Ergo Sum. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/da1aa05c3c9f4086eee490e571f7df2b.jpg",
+      "description": "Equip this ornament with Fortune's Favor to activate a unique visual effect.",
       "category": "Featured",
       "currency": "Bright Dust",
-      "cost": 1250,
-      "owned": true
+      "cost": 1200,
+      "owned": false
+    },
+    {
+      "hash": 3518341953,
+      "name": "Sand Scoured",
+      "itemType": "Titan Universal Ornament",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9de95c8f90ec03f0afd2157551bfd907.jpg",
+      "description": "Equip this ornament with Peacekeepers to activate a unique visual effect.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1200,
+      "owned": false
+    },
+    {
+      "hash": 747777894,
+      "name": "Triplicate Nornwear Robes",
+      "itemType": "Warlock Universal Ornament",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b5e5863821fe2664f2b41ea38574de7a.jpg",
+      "description": "Equip this ornament with Deimosuffusion to activate a unique visual effect.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1200,
+      "owned": false
     },
     {
       "hash": 266631099,
