@@ -1,53 +1,41 @@
 {
-  "updatedAt": "2026-12-03 19:11 UTC",
+  "updatedAt": "2026-12-04 18:10 UTC",
   "items": [
     {
-      "hash": 1868384995,
-      "name": "In Finality",
-      "itemType": "Weapon Ornament",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/de070824fd5ae6e207ceb5be755da376.jpg",
-      "description": "Equip this weapon ornament to change the appearance of Collective Obligation. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1250,
-      "owned": false
-    },
-    {
-      "hash": 203343079,
-      "name": "Ren 2.0",
+      "hash": 1386985379,
+      "name": "Auspicious Prickle",
       "itemType": "Hunter Ornament",
       "classType": "Hunter",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/b6a325783bfd4ddca6f6e6208e94b5b6.jpg",
-      "description": "Equip this armor ornament to change the appearance of your St0mp-EE5. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ea86dee7a5fc102ff521ea60e971ab26.jpg",
+      "description": "Equip this ornament to change the appearance of Fortune's Favor. Once you get an ornament, it's unlocked for all characters on your account.",
       "category": "Featured",
       "currency": "Bright Dust",
       "cost": 1500,
       "owned": false
     },
     {
-      "hash": 313852049,
-      "name": "Risen From Scrap",
-      "itemType": "Warlock Ornament",
-      "classType": "Warlock",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/29f3a47bfbdff8d0408fe19944655e3f.jpg",
-      "description": "Equip this armor ornament to change the appearance of Fallen Sunstar. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
-      "owned": false
-    },
-    {
-      "hash": 587087990,
-      "name": "Rising Star",
+      "hash": 3381547501,
+      "name": "Hypergolic Ribcage",
       "itemType": "Titan Ornament",
       "classType": "Titan",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/b92aa227592c96545903aa1bbc48b877.jpg",
-      "description": "Equip this armor ornament to change the appearance of Cuirass of the Falling Star. Once you acquire an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b0428531aaa0cda0607e393e884212df.jpg",
+      "description": "Equip this ornament to change the appearance of Praxic Vestment. Once you get an ornament, it's unlocked for all characters on your account.",
       "category": "Featured",
       "currency": "Bright Dust",
       "cost": 1500,
-      "owned": true
+      "owned": false
+    },
+    {
+      "hash": 3449458226,
+      "name": "Triplicate Nornwear",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7228773c7216c3750d85addbec0d57c2.jpg",
+      "description": "Equip this ornament to change the appearance of Deimosuffusion. Once you get an ornament, it's unlocked for all characters on your account.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1500,
+      "owned": false
     },
     {
       "hash": 266631099,
