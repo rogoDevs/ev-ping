@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-05 17:57 UTC",
+  "updatedAt": "2026-12-06 17:56 UTC",
   "items": [
-    {
-      "hash": 3018855040,
-      "name": "Antique Filigree",
-      "itemType": "Hunter Universal Ornament",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/7140b0ce73e3a056cedaf554200093ac.jpg",
-      "description": "Equip this ornament with Assassin's Cowl to activate a unique visual effect.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1200,
-      "owned": false
-    },
-    {
-      "hash": 3122132988,
-      "name": "Galactic North",
-      "itemType": "Warlock Universal Ornament",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/5aaa3c3294736bd4a5edcd1f398b3613.jpg",
-      "description": "Equip this ornament with Osmiomancy Gloves to activate a unique visual effect.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1200,
-      "owned": false
-    },
-    {
-      "hash": 186642270,
-      "name": "Vital Plate",
-      "itemType": "Titan Universal Ornament",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/2c28f7587934ea6aacfbc0e20ec33e97.jpg",
-      "description": "Equip this ornament with Loreley Splendor to activate a unique visual effect.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1200,
-      "owned": true
-    },
     {
       "hash": 266631099,
       "name": "A Final Ace",
