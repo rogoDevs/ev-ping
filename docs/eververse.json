@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06 17:56 UTC",
+  "updatedAt": "2026-12-07 18:14 UTC",
   "items": [
+    {
+      "hash": 567817402,
+      "name": "Dragonbone",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c4289bf1be1dcc0cba8b94eea8afa910.jpg",
+      "description": "Equip this weapon ornament to change the appearance of Deathbringer. Once you get an ornament, it's unlocked for all characters on your account.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1250,
+      "owned": false
+    },
     {
       "hash": 266631099,
       "name": "A Final Ace",
