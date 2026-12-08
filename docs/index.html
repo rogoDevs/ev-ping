@@ -68,11 +68,23 @@
       color: var(--muted);
       padding-top: 2px;
     }
-    .stats {
+    .stats-row {
       max-width: 720px;
       margin: 0 auto 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       font-size: 0.85rem;
       color: var(--muted);
+    }
+    .reset-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 0.78rem;
+      cursor: pointer;
     }
     .grid {
       max-width: 720px;
@@ -157,9 +169,13 @@
   <section class="controls">
     <input class="full-width" type="search" id="searchInput" placeholder="Search items (shader, ornament, emote...)" />
 
+    <select id="typeFilter">
+      <option value="ALL">All Item Types</option>
+    </select>
+
     <select id="currencyFilter">
-      <option value="Bright Dust">Bright Dust Only</option>
       <option value="ALL">All Currencies</option>
+      <option value="Bright Dust">Bright Dust Only</option>
       <option value="Silver">Silver Only</option>
     </select>
 
@@ -171,7 +187,7 @@
       <option value="All Classes">Universal / Account</option>
     </select>
 
-    <select class="full-width" id="categoryFilter">
+    <select id="categoryFilter">
       <option value="ALL">All Store Tabs</option>
     </select>
 
@@ -181,17 +197,33 @@
     </label>
   </section>
 
-  <div class="stats" id="statsBar"></div>
+  <div class="stats-row">
+    <span id="statsBar"></span>
+    <button type="button" class="reset-btn" id="resetBtn">Reset Filters</button>
+  </div>
   <main class="grid" id="itemGrid"></main>
 
   <script>
-    const PREFS_KEY = "ev_ping_prefs_v1";
+    const PREFS_KEY = "ev_ping_prefs_v2";
+    const GROUP_ORDER = [
+      "Shaders",
+      "Armor & Ornaments",
+      "Weapon Ornaments",
+      "Emotes",
+      "Ghosts, Ships & Vehicles",
+      "Finishers & Flair",
+      "Bundles & Sets",
+      "Other"
+    ];
+
     const els = {
       search: document.getElementById("searchInput"),
+      type: document.getElementById("typeFilter"),
       currency: document.getElementById("currencyFilter"),
       classType: document.getElementById("classFilter"),
       category: document.getElementById("categoryFilter"),
       showOwned: document.getElementById("showOwnedToggle"),
+      resetBtn: document.getElementById("resetBtn"),
       grid: document.getElementById("itemGrid"),
       stats: document.getElementById("statsBar"),
       updated: document.getElementById("updatedAt"),
@@ -199,9 +231,46 @@
 
     let allItems = [];
 
+    function getItemGroup(item) {
+      const type = (item.itemType || "").toLowerCase();
+      const name = (item.name || "").toLowerCase();
+
+      if (type.includes("shader")) return "Shaders";
+      if (type.includes("weapon ornament")) return "Weapon Ornaments";
+      if (
+        type.includes("helmet") ||
+        type.includes("gauntlet") ||
+        type.includes("chest") ||
+        type.includes("leg") ||
+        type.includes("class item") ||
+        type.includes("universal ornament") ||
+        type.includes("armor")
+      ) {
+        return "Armor & Ornaments";
+      }
+      if (type.includes("emote")) return "Emotes";
+      if (type.includes("finisher") || type.includes("transmat") || type.includes("projection")) {
+        return "Finishers & Flair";
+      }
+      if (
+        type.includes("ghost") ||
+        type.includes("ship") ||
+        type.includes("vehicle") ||
+        type.includes("sparrow") ||
+        type.includes("skimmer")
+      ) {
+        return "Ghosts, Ships & Vehicles";
+      }
+      if (type.includes("bundle") || type.includes("package") || name.includes("bundle") || name.includes("set")) {
+        return "Bundles & Sets";
+      }
+      return "Other";
+    }
+
     function loadPrefs() {
       try {
         const saved = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
+        if (saved.type) els.type.value = saved.type;
         if (saved.currency) els.currency.value = saved.currency;
         if (saved.classType) els.classType.value = saved.classType;
         if (typeof saved.showOwned === "boolean") els.showOwned.checked = saved.showOwned;
@@ -210,6 +279,7 @@
 
     function savePrefs() {
       localStorage.setItem(PREFS_KEY, JSON.stringify({
+        type: els.type.value,
         currency: els.currency.value,
         classType: els.classType.value,
         showOwned: els.showOwned.checked,
@@ -219,6 +289,7 @@
     function render() {
       savePrefs();
       const q = els.search.value.trim().toLowerCase();
+      const grp = els.type.value;
       const curr = els.currency.value;
       const cls = els.classType.value;
       const cat = els.category.value;
@@ -226,10 +297,11 @@
 
       const filtered = allItems.filter(item => {
         if (!showOwned && item.owned) return false;
+        if (grp !== "ALL" && item.itemGroup !== grp) return false;
         if (curr !== "ALL" && item.currency !== curr) return false;
         if (cls !== "ALL" && item.classType !== cls) return false;
         if (cat !== "ALL" && item.category !== cat) return false;
-        if (q && !(`${item.name} ${item.itemType} ${item.category}`.toLowerCase().includes(q))) return false;
+        if (q && !(`${item.name} ${item.itemType} ${item.itemGroup} ${item.category}`.toLowerCase().includes(q))) return false;
         return true;
       });
 
@@ -255,12 +327,27 @@
     }
 
     async function init() {
-      loadPrefs();
       const res = await fetch(`./eververse.json?t=${Date.now()}`);
       const data = await res.json();
       els.updated.textContent = `Updated ${data.updatedAt}`;
-      allItems = data.items || [];
+      allItems = (data.items || []).map(item => ({
+        ...item,
+        itemGroup: getItemGroup(item),
+      }));
 
+      // Populate Item Type dropdown with live counts
+      const counts = {};
+      allItems.forEach(i => { counts[i.itemGroup] = (counts[i.itemGroup] || 0) + 1; });
+      GROUP_ORDER.forEach(groupName => {
+        if (counts[groupName]) {
+          const opt = document.createElement("option");
+          opt.value = groupName;
+          opt.textContent = `${groupName} (${counts[groupName]})`;
+          els.type.appendChild(opt);
+        }
+      });
+
+      // Populate Store Tabs dropdown
       const categories = [...new Set(allItems.map(i => i.category))];
       categories.forEach(c => {
         const opt = document.createElement("option");
@@ -269,8 +356,20 @@
         els.category.appendChild(opt);
       });
 
-      [els.search, els.currency, els.classType, els.category, els.showOwned]
+      loadPrefs();
+
+      [els.search, els.type, els.currency, els.classType, els.category, els.showOwned]
         .forEach(el => el.addEventListener("input", render));
+
+      els.resetBtn.addEventListener("click", () => {
+        els.search.value = "";
+        els.type.value = "ALL";
+        els.currency.value = "ALL";
+        els.classType.value = "ALL";
+        els.category.value = "ALL";
+        els.showOwned.checked = true;
+        render();
+      });
 
       render();
     }
