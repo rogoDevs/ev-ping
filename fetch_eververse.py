@@ -56,6 +56,9 @@ def get_item_group(item):
             "chest",
             "leg",
             "class item",
+            "mark",
+            "cloak",
+            "bond",
             "universal ornament",
             "armor",
         )
@@ -109,7 +112,9 @@ def get_manifest_entity(entity_type, entity_hash, headers, cache):
     bucket = "vendor" if entity_type == "DestinyVendorDefinition" else "items"
     key = str(entity_hash)
     if key in cache[bucket]:
-        return cache[bucket][key]
+        cached = cache[bucket][key]
+        if bucket != "vendor" or "name" in cached:
+            return cached
 
     resp = requests.get(
         f"{API_ROOT}/Destiny2/Manifest/{entity_type}/{key}/",
@@ -124,8 +129,11 @@ def get_manifest_entity(entity_type, entity_hash, headers, cache):
         return {}
 
     raw = payload["Response"]
+    display = raw.get("displayProperties", {})
     if bucket == "vendor":
         cleaned = {
+            "name": display.get("name", ""),
+            "subtitle": display.get("subtitle", ""),
             "failureStrings": raw.get("failureStrings", []),
             "displayCategories": [
                 c.get("displayProperties", {}).get("name", "Store")
@@ -133,7 +141,6 @@ def get_manifest_entity(entity_type, entity_hash, headers, cache):
             ],
         }
     else:
-        display = raw.get("displayProperties", {})
         icon = display.get("icon", "")
         cleaned = {
             "name": display.get("name") or "Classified Item",
@@ -197,10 +204,6 @@ def main():
     }
 
     cache = load_cache()
-    vendor_def = get_manifest_entity("DestinyVendorDefinition", EVERVERSE_HASH, headers, cache)
-    failure_strings = vendor_def.get("failureStrings", [])
-    display_categories = vendor_def.get("displayCategories", [])
-
     membership_type = os.environ["DESTINY_MEMBERSHIP_TYPE"]
     membership_id = os.environ["DESTINY_MEMBERSHIP_ID"]
     character_ids = [
@@ -216,7 +219,7 @@ def main():
     for char_id in character_ids:
         url = (
             f"{API_ROOT}/Destiny2/{membership_type}/Profile/{membership_id}"
-            f"/Character/{char_id}/Vendors/{EVERVERSE_HASH}/"
+            f"/Character/{char_id}/Vendors/"
         )
         resp = requests.get(
             url, headers=headers, params={"components": "400,401,402"}, timeout=25
@@ -224,65 +227,85 @@ def main():
         resp.raise_for_status()
         data = resp.json()["Response"]
 
-        sale_to_category = {}
-        categories = data.get("categories", {}).get("data", {}).get("categories", [])
-        for cat in categories:
-            cat_idx = cat.get("displayCategoryIndex", 0)
-            cat_name = (
-                display_categories[cat_idx]
-                if 0 <= cat_idx < len(display_categories) and display_categories[cat_idx]
-                else "Featured"
+        vendors_map = data.get("vendors", {}).get("data", {})
+        categories_map = data.get("categories", {}).get("data", {})
+        sales_map = data.get("sales", {}).get("data", {})
+
+        for vendor_hash in vendors_map.keys():
+            vendor_def = get_manifest_entity(
+                "DestinyVendorDefinition", vendor_hash, headers, cache
             )
-            for item_idx in cat.get("itemIndexes", []):
-                sale_to_category[str(item_idx)] = cat_name
+            vendor_name = (vendor_def.get("name") or "").lower()
+            if str(vendor_hash) != EVERVERSE_HASH and "eververse" not in vendor_name:
+                continue
 
-        sales = data.get("sales", {}).get("data", {})
-        for sale_idx, sale in sales.items():
-            item_hash = sale["itemHash"]
-            item_info = get_manifest_entity(
-                "DestinyInventoryItemDefinition", item_hash, headers, cache
-            )
+            failure_strings = vendor_def.get("failureStrings", [])
+            display_categories = vendor_def.get("displayCategories", [])
+            vendor_subtitle = vendor_def.get("subtitle", "")
 
-            costs = sale.get("costs", [])
-            if costs:
-                cost_hash = costs[0]["itemHash"]
-                cost_qty = costs[0]["quantity"]
-                currency = CURRENCIES.get(cost_hash)
-                if not currency:
-                    curr_def = get_manifest_entity(
-                        "DestinyInventoryItemDefinition", cost_hash, headers, cache
-                    )
-                    currency = curr_def.get("name", "Other")
-            else:
-                cost_qty = 0
-                currency = "Free"
+            sale_to_category = {}
+            categories = categories_map.get(vendor_hash, {}).get("categories", [])
+            for cat in categories:
+                cat_idx = cat.get("displayCategoryIndex", 0)
+                cat_name = (
+                    display_categories[cat_idx]
+                    if 0 <= cat_idx < len(display_categories) and display_categories[cat_idx]
+                    else (vendor_subtitle or "Featured")
+                )
+                for item_idx in cat.get("itemIndexes", []):
+                    sale_to_category[str(item_idx)] = cat_name
 
-            sale_status = sale.get("saleStatus", 0)
-            reasons = [
-                failure_strings[i]
-                for i in sale.get("failureIndexes", [])
-                if 0 <= i < len(failure_strings)
-            ]
-            owned = bool(sale_status & 4096) or any("already" in r.lower() for r in reasons)
+            sales = sales_map.get(vendor_hash, {}).get("sales", {})
+            for sale_idx, sale in sales.items():
+                item_hash = sale["itemHash"]
+                item_info = get_manifest_entity(
+                    "DestinyInventoryItemDefinition", item_hash, headers, cache
+                )
 
-            category_name = sale_to_category.get(str(sale_idx), "Featured")
-            dedup_key = f"{item_hash}_{currency}_{cost_qty}"
+                costs = sale.get("costs", [])
+                if costs:
+                    cost_hash = costs[0]["itemHash"]
+                    cost_qty = costs[0]["quantity"]
+                    currency = CURRENCIES.get(cost_hash)
+                    if not currency:
+                        curr_def = get_manifest_entity(
+                            "DestinyInventoryItemDefinition", cost_hash, headers, cache
+                        )
+                        currency = curr_def.get("name", "Other")
+                else:
+                    cost_qty = 0
+                    currency = "Free"
 
-            if dedup_key not in merged_items:
-                merged_items[dedup_key] = {
-                    "hash": item_hash,
-                    "name": item_info.get("name", "Unknown Item"),
-                    "itemType": item_info.get("itemType", "Eververse Item"),
-                    "classType": item_info.get("classType", "All Classes"),
-                    "icon": item_info.get("icon", ""),
-                    "description": item_info.get("description", ""),
-                    "category": category_name,
-                    "currency": currency,
-                    "cost": cost_qty,
-                    "owned": owned,
-                }
-            elif owned:
-                merged_items[dedup_key]["owned"] = True
+                sale_status = sale.get("saleStatus", 0)
+                reasons = [
+                    failure_strings[i]
+                    for i in sale.get("failureIndexes", [])
+                    if 0 <= i < len(failure_strings)
+                ]
+                owned = bool(sale_status & 4096) or any(
+                    "already" in r.lower() for r in reasons
+                )
+
+                category_name = sale_to_category.get(
+                    str(sale_idx), vendor_subtitle or "Featured"
+                )
+                dedup_key = f"{item_hash}_{currency}_{cost_qty}"
+
+                if dedup_key not in merged_items:
+                    merged_items[dedup_key] = {
+                        "hash": item_hash,
+                        "name": item_info.get("name", "Unknown Item"),
+                        "itemType": item_info.get("itemType", "Eververse Item"),
+                        "classType": item_info.get("classType", "All Classes"),
+                        "icon": item_info.get("icon", ""),
+                        "description": item_info.get("description", ""),
+                        "category": category_name,
+                        "currency": currency,
+                        "cost": cost_qty,
+                        "owned": owned,
+                    }
+                elif owned:
+                    merged_items[dedup_key]["owned"] = True
 
     save_cache(cache)
 
@@ -300,7 +323,6 @@ def main():
     }
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
-    # Send push notification via ntfy (counts only, no account balances)
     ntfy_topic = os.environ["NTFY_TOPIC"].strip()
     pages_url = "https://rogodevs.github.io/ev-ping/"
     unowned_bd = [
