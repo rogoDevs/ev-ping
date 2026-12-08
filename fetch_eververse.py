@@ -147,12 +147,45 @@ def get_manifest_entity(entity_type, entity_hash, headers, cache):
     return cleaned
 
 
+def fetch_profile_currencies(membership_type, membership_id, headers, cache):
+    """Fetch account Bright Dust and Silver balances via ProfileCurrencies (103)."""
+    balances = {"Bright Dust": 0, "Silver": 0}
+    icons = {}
+
+    for curr_hash, curr_name in CURRENCIES.items():
+        curr_def = get_manifest_entity(
+            "DestinyInventoryItemDefinition", curr_hash, headers, cache
+        )
+        icons[curr_name] = curr_def.get("icon", "")
+
+    resp = requests.get(
+        f"{API_ROOT}/Destiny2/{membership_type}/Profile/{membership_id}/",
+        headers=headers,
+        params={"components": "103"},
+        timeout=20,
+    )
+    if resp.status_code == 200:
+        payload = resp.json()
+        if payload.get("ErrorCode") == 1:
+            items = (
+                payload.get("Response", {})
+                .get("profileCurrencies", {})
+                .get("data", {})
+                .get("items", [])
+            )
+            for entry in items:
+                curr_name = CURRENCIES.get(entry.get("itemHash"))
+                if curr_name:
+                    balances[curr_name] = entry.get("quantity", 0)
+
+    return balances, icons
+
+
 def main():
     tokens = refresh_bungie_tokens()
     access_token = tokens["access_token"]
     new_refresh_token = tokens.get("refresh_token", "")
 
-    # Expose rotated refresh token to GitHub Actions workflow step
     github_env = os.environ.get("GITHUB_ENV")
     if github_env and new_refresh_token:
         with open(github_env, "a", encoding="utf-8") as env_file:
@@ -174,6 +207,10 @@ def main():
         c.strip() for c in os.environ["DESTINY_CHARACTER_IDS"].split(",") if c.strip()
     ]
 
+    currency_balances, currency_icons = fetch_profile_currencies(
+        membership_type, membership_id, headers, cache
+    )
+
     merged_items = {}
 
     for char_id in character_ids:
@@ -187,7 +224,6 @@ def main():
         resp.raise_for_status()
         data = resp.json()["Response"]
 
-        # Map each sale index to its Eververse tab/category name
         sale_to_category = {}
         categories = data.get("categories", {}).get("data", {}).get("categories", [])
         for cat in categories:
@@ -207,7 +243,6 @@ def main():
                 "DestinyInventoryItemDefinition", item_hash, headers, cache
             )
 
-            # Determine currency & cost
             costs = sale.get("costs", [])
             if costs:
                 cost_hash = costs[0]["itemHash"]
@@ -222,7 +257,6 @@ def main():
                 cost_qty = 0
                 currency = "Free"
 
-            # Check ownership via VendorItemStatus bit 4096 (AlreadyOwned) or failureStrings
             sale_status = sale.get("saleStatus", 0)
             reasons = [
                 failure_strings[i]
@@ -260,11 +294,13 @@ def main():
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "currencies": currency_balances,
+        "currencyIcons": currency_icons,
         "items": items_list,
     }
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
-    # Send push notification via ntfy with unowned counts grouped by item type
+    # Send push notification via ntfy (counts only, no account balances)
     ntfy_topic = os.environ["NTFY_TOPIC"].strip()
     pages_url = "https://rogodevs.github.io/ev-ping/"
     unowned_bd = [
