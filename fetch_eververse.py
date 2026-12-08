@@ -232,16 +232,36 @@ def main():
         sales_map = data.get("sales", {}).get("data", {})
 
         for vendor_hash in vendors_map.keys():
+            vendor_sales_obj = sales_map.get(vendor_hash, {})
+            sales = (
+                vendor_sales_obj.get("saleItems")
+                or vendor_sales_obj.get("sales")
+                or {}
+            )
+            if not sales:
+                continue
+
             vendor_def = get_manifest_entity(
                 "DestinyVendorDefinition", vendor_hash, headers, cache
             )
-            vendor_name = (vendor_def.get("name") or "").lower()
-            if str(vendor_hash) != EVERVERSE_HASH and "eververse" not in vendor_name:
+            vendor_name = vendor_def.get("name") or ""
+            vendor_subtitle = vendor_def.get("subtitle") or ""
+
+            has_eververse_currency = any(
+                c.get("itemHash") in CURRENCIES
+                for sale in sales.values()
+                for c in sale.get("costs", [])
+            )
+            is_eververse = (
+                str(vendor_hash) == EVERVERSE_HASH
+                or "eververse" in f"{vendor_name} {vendor_subtitle}".lower()
+                or has_eververse_currency
+            )
+            if not is_eververse:
                 continue
 
             failure_strings = vendor_def.get("failureStrings", [])
             display_categories = vendor_def.get("displayCategories", [])
-            vendor_subtitle = vendor_def.get("subtitle", "")
 
             sale_to_category = {}
             categories = categories_map.get(vendor_hash, {}).get("categories", [])
@@ -250,12 +270,11 @@ def main():
                 cat_name = (
                     display_categories[cat_idx]
                     if 0 <= cat_idx < len(display_categories) and display_categories[cat_idx]
-                    else (vendor_subtitle or "Featured")
+                    else (vendor_name or vendor_subtitle or "Featured")
                 )
                 for item_idx in cat.get("itemIndexes", []):
                     sale_to_category[str(item_idx)] = cat_name
 
-            sales = sales_map.get(vendor_hash, {}).get("sales", {})
             for sale_idx, sale in sales.items():
                 item_hash = sale["itemHash"]
                 item_info = get_manifest_entity(
@@ -287,7 +306,7 @@ def main():
                 )
 
                 category_name = sale_to_category.get(
-                    str(sale_idx), vendor_subtitle or "Featured"
+                    str(sale_idx), vendor_name or vendor_subtitle or "Featured"
                 )
                 dedup_key = f"{item_hash}_{currency}_{cost_qty}"
 
