@@ -2302,6 +2302,2435 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/086b794694ec52ef11fbffc237b04f7d.png",
       "itemType": "Currency",
       "classType": "All Classes"
+    },
+    "3125402156": {
+      "name": "Valkyrie's Descent Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "864329416": {
+      "name": "Taken Knife Titan Set",
+      "description": "Contains a full set of Taken Knife Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "864329421": {
+      "name": "Jade Rabbit Titan Set",
+      "description": "Contains a full set of Jade Rabbit Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3423891003": {
+      "name": "Malwear Titan Set",
+      "description": "Contains a full set of Malwear Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3423891002": {
+      "name": "Blackletter Titan Set",
+      "description": "Contains a full set of Blackletter Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3423891001": {
+      "name": "Gladius Titan Set",
+      "description": "Contains a full set of Gladius Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4122066043": {
+      "name": "Cracked Iceberg Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "730630625": {
+      "name": "Jade Filament Titan Pack",
+      "description": "Contains a full set of Jade Filament Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "170064256": {
+      "name": "Doki Doki Destiny Titan Pack",
+      "description": "Contains a full set of Doki Doki Destiny Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "730630624": {
+      "name": "Plaguebreaker Titan Pack",
+      "description": "Contains a full set of Plaguebreaker Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3017288701": {
+      "name": "Fenrir's Bane Titan Pack",
+      "description": "Contains a full set of Fenrir's Bane Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4284491293": {
+      "name": "Cogent Beat Set",
+      "description": "Contains a full set of Cogent Beat Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "447701421": {
+      "name": "Thunderous Impact Titan Pack",
+      "description": "Contains a full set of Thunderous Impact Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3761443595": {
+      "name": "Radiant Breaker Titan Pack",
+      "description": "Contains a full set of Radiant Breaker Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3834899638": {
+      "name": "Desolation Diver Pack",
+      "description": "Contains a full set of Desolation Diver Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3363466836": {
+      "name": "Nemean Titan Pack",
+      "description": "Contains a full set of Nemean Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a104e168e8f596539746c9a49791ac9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "81485105": {
+      "name": "Couturier Titan Pack",
+      "description": "Contains a full set of Couturier Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a104e168e8f596539746c9a49791ac9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1746278026": {
+      "name": "Celestial Titan Pack",
+      "description": "Contains a full set of Celestial Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/17d683e037e54607573b5d8a18df22dc.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1064261407": {
+      "name": "Forbidden Visage Titan Pack",
+      "description": "Contains a full set of Forbidden Visage Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/81e20ab59e5e3ba4864a539f762afba7.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3313854263": {
+      "name": "Intrepid Titan Pack",
+      "description": "Contains a full set of Intrepid Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b04a07dbeb4c44e2cafe9825a1255642.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4048739472": {
+      "name": "Luxe Titan Pack",
+      "description": "Contains a full set of Luxe Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3a0f107001e6799c764db27a9eb7903d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3429857180": {
+      "name": "Star-Crossed Titan Pack",
+      "description": "Contains a full set of Star-Crossed Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bbfe5a3c7ab5516a82cc0258bd17399a.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4155163567": {
+      "name": "Future-Facing Titan Pack",
+      "description": "Contains a full set of Future-Facing Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b54e47ecf3cd8643b7dcd759398c6143.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3026551598": {
+      "name": "Dragonfly Regalia Titan Pack",
+      "description": "Contains a full set of Dragonfly Regalia Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/965e48e7d58c149fa7dfb0be33bb8ede.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3874563624": {
+      "name": "Sunbreak Titan Pack",
+      "description": "Contains a full set of Sunbreak Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a62db3472c3487608bc002834ab221f.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4030715802": {
+      "name": "Empyrean Titan Pack",
+      "description": "Contains a full set of Empyrean Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/725f851c59004dd9662ca0a5a5769e2e.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "386798240": {
+      "name": "Hardy's Titan Pack",
+      "description": "Contains a full set of Hardy's Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f2b97d12547f81cffe9de4d3761f855.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1207046425": {
+      "name": "Omega Mechanos Titan Pack",
+      "description": "Contains a full set of Omega Mechanos Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/868a3e256aa3b40b724288fe7457d66d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3555226502": {
+      "name": "Optimacy Titan Pack",
+      "description": "Contains a full set of Optimacy Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/44ff5a28d3a303d8b6931ca292c559f1.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1213715080": {
+      "name": "Polar Wolf Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2831348301": {
+      "name": "Astral Stasis Drake Titan Set",
+      "description": "Contains a full set of Dawning 2024 Titan universal ornaments.\n\nSet price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3704648488": {
+      "name": "Snowplume Titan Set",
+      "description": "Contains a full set of Dawning 2023 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "934838585": {
+      "name": "Pruina Luster Titan Set",
+      "description": "Contains a full set of Dawning 2022 Titan universal ornaments.\n\nSet price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3806615691": {
+      "name": "Dendrite Shimmer Titan Set",
+      "description": "Contains a full set of Dawning 2021 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a104e168e8f596539746c9a49791ac9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2261427959": {
+      "name": "Lucent Night Titan Set",
+      "description": "Contains a full set of Dawning 2020 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a104e168e8f596539746c9a49791ac9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "296380615": {
+      "name": "Northlight Titan Set",
+      "description": "Contains a full set of Dawning 2019 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/759cc6d56a44f982d916eadadbd3f952.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1667503213": {
+      "name": "Froststrike Titan Set",
+      "description": "Contains a full set of Dawning 2018 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2aa46ad891d83231083732b5363711d0.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "44515852": {
+      "name": "Winterhart Titan Set",
+      "description": "Contains a full set of Dawning 2017 Titan universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/38fcfe678410ce5c54ebfab0be74449a.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1851656798": {
+      "name": "Masked Milliner's Titan Set",
+      "description": "Contains a full set of Festival of the Lost 2025 Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1254011873": {
+      "name": "Cryptic Magus Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "436613926": {
+      "name": "Mystic Lightbane Titan Pack",
+      "description": "Contains a full set of Festival of the Lost 2024 Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2045619296": {
+      "name": "Crawling Chaos Titan Pack",
+      "description": "Contains a full set of Festival of the Lost 2023 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3810182119": {
+      "name": "Mechanized Protector Titan Pack",
+      "description": "Contains a full set of Festival of the Lost 2022 Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3262865291": {
+      "name": "Technosaurus Titan Pack",
+      "description": "Contains a full set of Technosaurus Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a104e168e8f596539746c9a49791ac9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "193543378": {
+      "name": "Chemflesh Titan",
+      "description": "Contains a full set of Chemflesh Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/30133ee57dc7291247c2ca8b46485293.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3991586718": {
+      "name": "Skeletal Titan Pack",
+      "description": "Contains a full set of Festival of the Lost 2019 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/606f90ab26104f0e3301d5ac67beaf79.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3433239931": {
+      "name": "Lustrous Chromite Titan Pack",
+      "description": "Contains a full set of Festival of the Lost 2018 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/38a5128c29c509055296b7c8a51988bd.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3950195987": {
+      "name": "Seaside Celebration Titan Set",
+      "description": "Contains a full set of Solstice 2025 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4054076740": {
+      "name": "Lambent Luster Titan Armor Pack",
+      "description": "Contains a full set of Lambent Luster Titan universal ornaments.\n\nPack price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3397973200": {
+      "name": "Refulgent Revelry Titan Pack",
+      "description": "Contains a full set of Refulgent Revelry Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1801388483": {
+      "name": "Candescent Prism Titan Pack",
+      "description": "Contains a full set of Solstice 2022 Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "888753657": {
+      "name": "Sunstead Titan Pack",
+      "description": "Contains a set of ornaments with built-in subclass colored glows; the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7a63609afb57d7bf2a0b0bb727f5b871.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "818115836": {
+      "name": "Solstice\u00a0Titan Pack",
+      "description": "Ornaments with built-in subclass colored Glows: the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c0a137d51c580eb7e385658bc5b7c5a9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "227241812": {
+      "name": "Panthera Leo Titan Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2172704850": {
+      "name": "Honor of Hercules Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3809791118": {
+      "name": "Lion's Might Titan Pack",
+      "description": "Contains a full set of Guardian Games 2024 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "577175925": {
+      "name": "Enduring Conqueror Pack",
+      "description": "Contains a full set of Guardian Games 2023 Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1409035582": {
+      "name": "Survival of the Strong Pack",
+      "description": "Contains a full set of Guardian Games 2022 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1294099394": {
+      "name": "Contender Titan Pack",
+      "description": "Contains a full set of 2021 Guardian Games Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/004e9882aec6b89482348e889b0bd01b.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3063941857": {
+      "name": "Competitive Spirit Titan Pack",
+      "description": "Contains a full set of Guardian Games 2020 Titan universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/004e9882aec6b89482348e889b0bd01b.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1019120849": {
+      "name": "Exquisite Weapon Pack",
+      "description": "Equip this ornament on any eligible Legendary armor item to change its appearance. Once you get a universal ornament, it's unlocked for all characters of the relevant class on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3402014742": {
+      "name": "Optica Lion Pack",
+      "description": "Equip this ornament on any eligible Legendary armor item to change its appearance. Once you get a universal ornament, it's unlocked for all characters of the relevant class on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1242865739": {
+      "name": "The Rat King's Crown",
+      "description": "Equip this ornament on any eligible Legendary armor item to change its appearance. Once you get a universal ornament, it's unlocked for all characters of the relevant class on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Universal Ornament",
+      "classType": "All Classes"
+    },
+    "858305680": {
+      "name": "Runner Kit",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "330998921": {
+      "name": "Lawless Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "330998920": {
+      "name": "Lawless Satin Shader Pack",
+      "description": "Contains 5 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "698015898": {
+      "name": "Ash & Iron Shader Pack",
+      "description": "Contains 4 exclusive Ash & Iron shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "546447744": {
+      "name": "Reclamation Shader Set",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1901918825": {
+      "name": "Episode: Heresy Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2409025634": {
+      "name": "Episode: Revenant Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1254437295": {
+      "name": "Episode: Echoes Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1472624141": {
+      "name": "Season of the Wish Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3506515213": {
+      "name": "Dawning 2025 Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1243645441": {
+      "name": "Festival of the Lost 2025 Shaders",
+      "description": "Contains 4 Festival of the Lost shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3977481584": {
+      "name": "Solstice 2025 Shaders Set",
+      "description": "Contains 4 Solstice shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1826995969": {
+      "name": "Guardian Games 2026 Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1136652323": {
+      "name": "Guardian Games 2026 Skimmer Pack",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "585230119": {
+      "name": "Lupine Aurora Skimmer Pack",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2226870747": {
+      "name": "Skate or Die Skimmer Pack",
+      "description": "Contains 4 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1312954235": {
+      "name": "Ghastly Fright Skimmer Pack",
+      "description": "Contains a Festival of the Lost Skimmer, Ghost, ship, and shader.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1193024868": {
+      "name": "Ascendant Flow Skimmer Pack",
+      "description": "Contains an Ash & Iron Skimmer, shader, and finisher.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2327959690": {
+      "name": "Mechashark Skimmer Set",
+      "description": "Contains a Solstice Skimmer, jumpship, Ghost, and shader.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2240647682": {
+      "name": "Sunset Nexus Skimmer Set",
+      "description": "Contains a Reclamation Skimmer, shader, emote, and finisher.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1225610895": {
+      "name": "Event Horizon Skimmer Set",
+      "description": "New matching skimmer and item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2600829518": {
+      "name": "Gjallarheart Gear Pack",
+      "description": "Contains 4 Gjallarheart accessories.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3880788909": {
+      "name": "Aurochs",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/65a88a798c5cf0dbd91f35d02487c921.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1206196495": {
+      "name": "Aurora",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c916e0b5dac184da8d7180d3b62ed8dd.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "524947171": {
+      "name": "Wicked Kudu",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c715ae031436aec58fffb0e29695cbfe.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2389954251": {
+      "name": "Terrordactyl",
+      "description": "Contains 3 uses of a new Festival of the Lost Holochip and permanently unlocks it in Collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/46ddb3e44c45cdff6548f824c039b1a4.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1939655935": {
+      "name": "Stag Lord",
+      "description": "Contains 3 uses of a new Holochip and permanently unlocks it in Collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6d24cdc77edc20a932ea1a79963f77d8.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1939655934": {
+      "name": "Phosphor Ascent",
+      "description": "Contains 3 uses of a new Holochip and permanently unlocks it in Collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/172d678f096f3d3c55ccdbce24885fb7.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "190020982": {
+      "name": "Flutter By",
+      "description": "Contains 3 uses of a new Solstice Holochip and permanently unlocks it in Collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/eb7c84d8782edf012221f004096c37cb.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2783164137": {
+      "name": "Infernal",
+      "description": "Contains 3 uses of a new Holochip and permanently unlocks it in Collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/13538d02cac3917ca5e150996f4c5cb6.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1912260805": {
+      "name": "Taking Flight",
+      "description": "This visual effect is suppressed while in combat.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1b300ffd694c366fadfd8d02e7b6cd05.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "980268772": {
+      "name": "Ardent Adoration",
+      "description": "Contains 3 Ardent Adoration consumables.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/37d32d1fbf0d2a55869805ca3036af72.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2216322622": {
+      "name": "Neo Oni Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2361014036": {
+      "name": "Technocracy Skimmer Pack",
+      "description": "Contains 3 themed items.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1496560794": {
+      "name": "Vivid Spectrum",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/660cbfd63957635e6836f4a9bf6271b2.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1575643455": {
+      "name": "Pixel Perfect Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1583786617": {
+      "name": "Synthweave Template",
+      "description": "Used to convert an unlocked armor item of any class to a universal ornament.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/faa66b82fc116ad99369f54ee029669e.jpg",
+      "itemType": "Currency",
+      "classType": "All Classes"
+    },
+    "3135401183": {
+      "name": "5 Synthweave Templates",
+      "description": "A bundle of 5 Synthweave Templates.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c23b4ad1da9460d6ac68fce45d8f31cb.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1633390039": {
+      "name": "Synthweave Templates",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c23b4ad1da9460d6ac68fce45d8f31cb.png",
+      "itemType": "Eververse Item",
+      "classType": "All Classes"
+    },
+    "3904195865": {
+      "name": "Atrament Set",
+      "description": "Raise a toast to the endless nightmare.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3a49e1c7ee03a4d5e9508aaaf818937a.jpg",
+      "itemType": "Eververse Item",
+      "classType": "All Classes"
+    },
+    "2216322623": {
+      "name": "Atrament Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2064546075": {
+      "name": "Raven's Wings",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e16488db1e61eb482e91aa4d5ffc919d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3776343939": {
+      "name": "Better Together",
+      "description": "New looks to pair with your favorite Exotics!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3ffd1eddde807a6b45dedd2bda03f184.jpg",
+      "itemType": "Eververse Item",
+      "classType": "All Classes"
+    },
+    "1689076488": {
+      "name": "Technocracy Skimmer Pack",
+      "description": "Hi-tech and high fashion: who says you can't have it all?",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2d6142fd1b8f4bd22233141bf44e4b6.jpg",
+      "itemType": "Eververse Item",
+      "classType": "All Classes"
+    },
+    "3093512465": {
+      "name": "Scaleflitter",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/23146264983668ee6d49f00c08c8db8f.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "749115081": {
+      "name": "You Were Already Dead",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6fc699c8fd8b02f7816e34e85f8fae35.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2451071581": {
+      "name": "Cut And Drape",
+      "description": "A curated selection spanning the classics.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1ca67fbdf8afce63420261af2ad9cd89.jpg",
+      "itemType": "Eververse Item",
+      "classType": "All Classes"
+    },
+    "2064193662": {
+      "name": "Cut and Drape Shader Pack",
+      "description": "Contains 4 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2053842732": {
+      "name": "Power Punt",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2ee13d040ba233e79577ade5c9e3b931.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "749115080": {
+      "name": "Butter Side Up",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3a4e060feadf8330fba58d926e913c60.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1227566399": {
+      "name": "Pitch-Plumed Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a2483d3168267bed3fe21f26a76051a3.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1251002687": {
+      "name": "Darkshine Spire",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e08942717a06ebfbd8fbb0bb6f1205db.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2640516757": {
+      "name": "Golden Finial",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4f429c2d9a63f467dca29edd584e0822.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3733224475": {
+      "name": "Atrament Pack",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4279098910": {
+      "name": "Graceful Impala",
+      "description": "Contains 3 uses of a new Holochip visual effect and permanently unlocks it in collections.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a6e9cd124293e13c21036dd0cbaf8684.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2266135479": {
+      "name": "Eververse Engram",
+      "description": "An engram containing various Eververse ornaments, emotes, and accessories from previous Destiny 2 seasons.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9fa9dd2cbca6f3a8bb6dfd3e91f915d3.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "1968811824": {
+      "name": "Eververse Engram",
+      "description": "An engram containing various Eververse ornaments, emotes, and accessories from previous Destiny 2 seasons.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9fa9dd2cbca6f3a8bb6dfd3e91f915d3.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3229864610": {
+      "name": "Exotic Emote Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2322d6e810e488a2588a83924fcc24d0.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3745630129": {
+      "name": "Legendary Emote Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c8343c0be34629a3e42c4ade72e94057.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "406835623": {
+      "name": "Legendary Finisher Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b504093322ad4d1cca0506bf85096b1d.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "4124701634": {
+      "name": "Legendary Shader Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dafb7b5371eb206eceb0727f39fb92d6.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "2291269135": {
+      "name": "Flair Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b9734cd8d226a7f4bf50dc00e78f4579.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "973854028": {
+      "name": "Exotic Weapon Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d1aeb4670496b8c97c095418f23c0fbc.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "14506039": {
+      "name": "Exotic Ghost Shell Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d305eeff2c24375bc5715a916f221cc6.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "394856310": {
+      "name": "Exotic Jumpship Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5e980eb1318d393de9ba2c592d104191.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "778684046": {
+      "name": "Exotic Vehicle Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1de28e38d73ead6ea511cd982fa00a58.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3346877022": {
+      "name": "Legendary Accessory Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/74d6ce232a1dc53a4e4a738f70985e07.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "1416243730": {
+      "name": "Hunter Arm Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0b66a1aa90746e10282f2a9076b5678c.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "1162061608": {
+      "name": "Hunter Leg Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c870134b2b51d13b8968a701dc47b20c.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "1775956016": {
+      "name": "Hunter Chest Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/81e19b8d31dc684081d22ba830952ea6.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "2589624631": {
+      "name": "Hunter Cloak Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/35f2fb6de22ab299f19810e472b5893b.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3126290669": {
+      "name": "Hunter Head Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/34ef4e914e7866d7752b5b7a298121e9.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "1743594092": {
+      "name": "Titan Arm Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a85e0194d615c561e206f69860f94fce.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "293232946": {
+      "name": "Titan Leg Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1aa5d9f085ae39c33495d494e766a594.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "939029838": {
+      "name": "Titan Chest Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/390c6cd45875ed5de8510ccddb61d310.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3439425313": {
+      "name": "Titan Mark Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/76ca357980cad10d65de356892138fdd.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "495785911": {
+      "name": "Titan Head Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/05d91b1495f9da7d1e433d223c28db50.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "2578723407": {
+      "name": "Warlock Arm Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d43eca73e19f765a84432fc6968a7524.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "2985967557": {
+      "name": "Warlock Leg Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c7fb405ddcdccd204a19a64edf163791.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "995111767": {
+      "name": "Warlock Chest Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91213747ae25eac8dd046992e074afbe.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3709422880": {
+      "name": "Warlock Bond Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/eae191f0565c5970ee832581cae286cd.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "566294924": {
+      "name": "Warlock Head Ornament Decryption",
+      "description": "An engram containing a past Eververse item that you do not own yet.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bd38e4edd2816face6180bcceeca8e70.png",
+      "itemType": "Bright Engram",
+      "classType": "All Classes"
+    },
+    "3622573279": {
+      "name": "Obsidian Durasteel Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "85845327": {
+      "name": "Flamecaller Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "710517470": {
+      "name": "Devoted Warrior Set",
+      "description": "Contains a full set of Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2649645900": {
+      "name": "Shock Enforcer Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3192192353": {
+      "name": "Wolf-Kissed Pack",
+      "description": "Contains a full set of Wolf-Kissed Titan universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2065749338": {
+      "name": "Legendary Wonders",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3087618155": {
+      "name": "Galactic Tech Set",
+      "description": "Contains 3 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3886583137": {
+      "name": "Galactic Imperial Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "939226694": {
+      "name": "Clandestine Cargo Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "571463571": {
+      "name": "Tools of the Trade Pack",
+      "description": "Contains 3 Season of the Seraph items.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2145815824": {
+      "name": "Interstellar Warfare Emotes Pack",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2145815825": {
+      "name": "Interstellar Warfare Finishers Pack",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3692478656": {
+      "name": "Praxic Embellishment Set",
+      "description": "Contains 2 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3692478657": {
+      "name": "Jewel of Power Set",
+      "description": "Contains 2 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3692478658": {
+      "name": "Reefblade Set",
+      "description": "Contains 2 accessories.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3636203918": {
+      "name": "Basic Lands Shader Pack",
+      "description": "Contains 5 shaders.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3766702263": {
+      "name": "Overrun",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/485cb96ee74c28be949a9abbe29cd3af.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1717042024": {
+      "name": "Autonomous Counterstrike",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7cad808babcf75b6b1f9be5e58527a63.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "420564048": {
+      "name": "Unlimited Power",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b5857d55be121701f9e9edfbb3a070cd.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "420564049": {
+      "name": "Paracausal Pitch",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f25b0b5508aaaa010ca66b03fbf8093c.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "420564050": {
+      "name": "Riot Control",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b4fb939adb6af5b85e8a429a3f1aa64f.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "4144197296": {
+      "name": "Up My Sleeve",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/959c10b54f936cae871a64d0202b296d.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "4216418562": {
+      "name": "Ignite Your Spark",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e33d473ef31c6cb508bbfe99e50a9f42.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4216418563": {
+      "name": "Sol Ring",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b6adac2c8d1305d01e67a1892490cbe4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2546301093": {
+      "name": "Winning Beat",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cc16f70931f6e53b1e7c4aede86e0489.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1601510957": {
+      "name": "Remote Training Session",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3a5cb0d2d8264c7eeaa5b305974d0950.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1479573076": {
+      "name": "Infantry Practice",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3952bc880a9d69ecbf1abf6798fddd18.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "1479573077": {
+      "name": "Fated Duel",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1c1d5115bc5a75a4e72b9fdcb792ba47.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2879738380": {
+      "name": "Promised End Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/95d0c715a7db1456ddd7e3e2d3ddb830.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "100834013": {
+      "name": "Mechanical Assassin Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/31c469b2694544b2f13f5b633a4a0d32.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "426902517": {
+      "name": "DS-2 Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/624b61f415c0a94354c3afef681b464b.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "183861275": {
+      "name": "Inferno Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fe05cdbe92a46f4f8b314c7c063e9d48.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "461938196": {
+      "name": "Edenic Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4c6f5d53f164f31248b22df9069890cc.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "949138466": {
+      "name": "Grand Praetor",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0f6a62f66c4c8c032f2eab269e5469d5.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "991808355": {
+      "name": "Cargo Runner",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3219203af2f3fcffde51b0cdbab5b3fa.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3106274811": {
+      "name": "Advanced Prototype Jumpship",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/33abb3f72031ce650de206e8618291fa.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3063003415": {
+      "name": "Silent Vendetta",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/df9e48a8f46d8c1e6ec9589d26b29a27.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4058196762": {
+      "name": "Ascendance Event",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d17321930f6dbcde5b7f51801c9a6a89.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "88885622": {
+      "name": "VoH-7/6",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ee8b4795da3bf695d168d7a5e0ba5667.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1649773431": {
+      "name": "Marshal's Colt",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/15a842995700cbbe92cd5aa7cd558fde.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1888607907": {
+      "name": "Repulsorlift Jumpspeeder",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92df494e3dd325bdfc49414d2aae6a43.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3105350133": {
+      "name": "Crescent Infiltrator",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f5fe72d6b320aab6f496afa323abba9d.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2159348178": {
+      "name": "Gulltoppr-I",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5ea12ad33f67c826c5b5d31537f4f476.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3143740107": {
+      "name": "Knighting Ceremony",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6d801716cd3d22b62b4fb1870bd88e6f.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "1045929536": {
+      "name": "Salty",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/51290ebbaffdf5557ae6d3af0da0b5d4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "443190220": {
+      "name": "Gyro Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cb35793b7a76ae2689c521c6269c5ce4.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1326263071": {
+      "name": "Prometheus OSP",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b369dacf6517a79afecd5fdc3093bf24.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2862488833": {
+      "name": "Dig Sight",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a206b4de39f260bfa4ce194d14fdabbc.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2736703249": {
+      "name": "Coach Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/80511a01f5bda344dd44fd0934f208e3.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3665594271": {
+      "name": "Spell of Abolition",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e9e9fc8a83fe7cf51374a37ee9fd0946.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3900456246": {
+      "name": "Stone-Cold Smash",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3dc8b83262bba787af2d393c1b0b1640.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "3344861342": {
+      "name": "Brumal Dawn",
+      "description": "Equip this weapon ornament to change the appearance of Hard Light. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6219c54f7e92e4e528543c979bff2c9d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3786758103": {
+      "name": "Embodiment of the Warbeast",
+      "description": "Equip this ornament to change the appearance of Doom Fang Pauldron. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4f893309985869cdfca5e534c88650a1.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "4025877495": {
+      "name": "Network Purrotocol",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/293f58acd5319a16bfe20b055a6b9e46.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2012043037": {
+      "name": "Metropolis Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/956de091c7369877184f5bc79125a530.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3343094239": {
+      "name": "Archangel's Might",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/876b49459c6555cd804fc8f7a2d74d3b.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "240371989": {
+      "name": "Grooving",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3cde3a6af3efc49e61dc7bd815fa6e6f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1394633595": {
+      "name": "Stepped In It",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0000b86043e5bd5672550972986e065.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1538938256": {
+      "name": "Tricorn Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/df9905e8ec8ad4fa3131b7081de5702d.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "4086371997": {
+      "name": "Devrim's Day Off",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c5d600d931febe7f7cd29e23774a1a6a.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1087971716": {
+      "name": "Cruelty Song",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9afc83df43a5bbbebe2509454dffe35e.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "4103741400": {
+      "name": "Tyrian Abyss",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bed8cb77504a3c61edcaa357cabe04e3.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3818755492": {
+      "name": "Oiled Gunmetal",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d09a74b33062019a5d9afa023fbbd2f5.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2493836484": {
+      "name": "Crystalline Breakout",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/708cca6c43aba926e9c02208d0b8a2d1.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3951356826": {
+      "name": "Harpy's Cry",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8b450e6732b507840fe8ee7f34cc0f41.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2774782769": {
+      "name": "Howling Blizzard",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5eace913e23181c5ad840a4a6a2f0040.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2308662184": {
+      "name": "Valkyrie's Descent Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "367903300": {
+      "name": "Taken Knife Hunter Set",
+      "description": "Contains a full set of Taken Knife Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "367903297": {
+      "name": "Jade Rabbit Hunter Set",
+      "description": "Contains a full set of Jade Rabbit Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3738356607": {
+      "name": "Malwear Hunter Set",
+      "description": "Contains a full set of Malwear Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3738356606": {
+      "name": "Blackletter Hunter Set",
+      "description": "Contains a full set of Blackletter Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3738356605": {
+      "name": "Gladius Hunter Set",
+      "description": "Contains a full set of Gladius Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2816945469": {
+      "name": "Verglas Stalker Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3023677837": {
+      "name": "Jade Filament Hunter Pack",
+      "description": "Contains a full set of Jade Filament Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3086026436": {
+      "name": "Doki Doki Destiny Hunter Pack",
+      "description": "Contains a full set of Doki Doki Destiny Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3023677836": {
+      "name": "Plaguebreaker Hunter Pack",
+      "description": "Contains a full set of Plaguebreaker Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1900498843": {
+      "name": "Warrior's Memorial Hunter Pack",
+      "description": "Contains a full set of Warrior's Memorial Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2036788921": {
+      "name": "Limitless Subversion Set",
+      "description": "Contains a full set of Limitless Subversion Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "648959945": {
+      "name": "Dynamo Current Hunter Pack",
+      "description": "Contains a full set of Dynamo Current Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "698205583": {
+      "name": "Sun's Apex Hunter Pack",
+      "description": "Contains a full set of Sun's Apex Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1564547288": {
+      "name": "Abyss Walker Pack",
+      "description": "Contains a full set of Abyss Walker Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2584577814": {
+      "name": "Nemean Hunter Pack",
+      "description": "Contains a full set of Nemean Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d16eb7cedc9c3c99fa5a32989a0e4430.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "664636061": {
+      "name": "Couturier Hunter Pack",
+      "description": "Contains a full set of Couturier Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7a63609afb57d7bf2a0b0bb727f5b871.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1853865612": {
+      "name": "Celestial Hunter Pack",
+      "description": "Contains a full set of Celestial Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0311ecbbc180e97e3c6ff89f44f93ff2.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1245693283": {
+      "name": "Forbidden Visage Hunter Pack",
+      "description": "Contains a full set of Forbidden Visage Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/72deeca1947f549544d6d20e2a82c367.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2333044507": {
+      "name": "Intrepid Hunter Pack",
+      "description": "Contains a full set of Intrepid Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b04a07dbeb4c44e2cafe9825a1255642.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1397382690": {
+      "name": "Luxe Hunter Pack",
+      "description": "Contains a full set of Luxe Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d906d9848d2e1d09abf7885985763b76.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1929780458": {
+      "name": "Vanguard Dare Hunter Pack",
+      "description": "Contains a full set of Vanguard Dare Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/048d390d8225185bf97658255b3a77da.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3495257075": {
+      "name": "Virulent Hunter Pack",
+      "description": "Contains a full set of Virulent Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/510afa8ad88bbd5006bb7b6328ff698d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3478400178": {
+      "name": "Dragonfly Regalia Hunter Pack",
+      "description": "Contains a full set of Dragonfly Regalia Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d00688069d533cae5199ec628fb6ee2d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3637836092": {
+      "name": "Neoteric Kiyot Hunter Pack",
+      "description": "Contains a full set of Neoteric Kiyot Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0718642a443ae484b28f4ce677b011c3.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "961166428": {
+      "name": "Empyrean Hunter Pack",
+      "description": "Contains a full set of Empyrean Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/725f851c59004dd9662ca0a5a5769e2e.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2659873942": {
+      "name": "Qiao's Hunter Pack",
+      "description": "Contains a full set of Qiao's Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f2b97d12547f81cffe9de4d3761f855.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2054607691": {
+      "name": "Omega Mechanos Hunter Pack",
+      "description": "Contains a full set of Omega Mechanos Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/868a3e256aa3b40b724288fe7457d66d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1310936368": {
+      "name": "Optimacy Hunter Pack",
+      "description": "Contains a full set of Optimacy Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/44ff5a28d3a303d8b6931ca292c559f1.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3611910116": {
+      "name": "Polar Wolf Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "927533721": {
+      "name": "Astral Stasis Drake Hunter Set",
+      "description": "Contains a full set of Dawning 2024 Hunter universal ornaments.\n\nSet price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "748593862": {
+      "name": "Polar Predator Hunter Set",
+      "description": "Contains a full set of Dawning 2023 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "270832645": {
+      "name": "Pruina Luster Hunter Set",
+      "description": "Contains a full set of Dawning 2022 Hunter universal ornaments.\n\nSet price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "436960431": {
+      "name": "Dendrite Shimmer Hunter Set",
+      "description": "Contains a full set of Dawning 2021 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d16eb7cedc9c3c99fa5a32989a0e4430.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4211879067": {
+      "name": "Lucent Night Hunter Set",
+      "description": "Contains a full set of Dawning 2020 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7a63609afb57d7bf2a0b0bb727f5b871.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3397889643": {
+      "name": "Northlight Hunter Set",
+      "description": "Contains a full set of Dawning 2019 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/134e61507a5f4c91ee9475a10d2caf7a.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1763212417": {
+      "name": "Frostveil Hunter Set",
+      "description": "Contains a full set of Dawning 2018 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b7782e62f9eab9c5881aefc498cf324f.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3338817352": {
+      "name": "Winterhart Hunter Set",
+      "description": "Contains a full set of Dawning 2017 Hunter universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c07712b35ddc36ae24a2087841b3079f.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4242114586": {
+      "name": "Veiled Haunting Hunter Set",
+      "description": "Contains a full set of Festival of the Lost 2025 Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1743397539": {
+      "name": "Uncanny Conjurer Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2035093970": {
+      "name": "Cataclysmic Spellbinder Hunter Pack",
+      "description": "Contains a full set of Festival of the Lost 2024 Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "968906420": {
+      "name": "Mygalomorph Hunter Pack",
+      "description": "Contains a full set of Festival of the Lost 2023 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1342118617": {
+      "name": "Machined Skirmisher Hunter Pack",
+      "description": "Contains a full set of Festival of the Lost 2022 Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "33756733": {
+      "name": "Roboraptor Hunter Pack",
+      "description": "Contains a full set of Roboraptor Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d16eb7cedc9c3c99fa5a32989a0e4430.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3914103358": {
+      "name": "Canis Luna Hunter",
+      "description": "Contains a full set of Canis Luna Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/30133ee57dc7291247c2ca8b46485293.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "381390892": {
+      "name": "Skeletal Hunter Pack",
+      "description": "Contains a full set of Festival of the Lost 2019 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/89be2ccb7afbaa9938de36a5823fa815.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3409318453": {
+      "name": "Skerren Corvus Hunter Pack",
+      "description": "Contains a full set of Festival of the Lost 2018 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4a53881256a45edf8bc1220f7aa7f4e1.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "846111591": {
+      "name": "Seaside Celebration Hunter Set",
+      "description": "Contains a full set of Solstice 2025 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2840199566": {
+      "name": "Lambent Luster Hunter Armor Pack",
+      "description": "Contains a full set of Lambent Luster Hunter universal ornaments.\n\nPack price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3199605594": {
+      "name": "Refulgent Revelry Hunter Pack",
+      "description": "Contains a full set of Refulgent Revelry Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2963273367": {
+      "name": "Candescent Prism Hunter Pack",
+      "description": "Contains a full set of Solstice 2022 Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4154219989": {
+      "name": "Illuminus Hunter Pack",
+      "description": "Contains a set of ornaments with built-in subclass colored glows; the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7a63609afb57d7bf2a0b0bb727f5b871.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3670996920": {
+      "name": "Solstice Hunter Pack",
+      "description": "Ornaments with built-in subclass colored Glows: the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e29016274a61bc110224f99db434c6fd.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4037954784": {
+      "name": "Cape Cobra Hunter Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "375350352": {
+      "name": "Glory of Artemis Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "950056684": {
+      "name": "Viper's Zeal Hunter Pack",
+      "description": "Contains a full set of Guardian Games 2024 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1062658481": {
+      "name": "Aspiring Challenger Pack",
+      "description": "Contains a full set of Guardian Games 2023 Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "839734684": {
+      "name": "Whisper of the Victor Pack",
+      "description": "Contains a full set of Guardian Games 2022 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "60346496": {
+      "name": "Contender Hunter Pack",
+      "description": "Contains a full set of 2021 Guardian Games Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0120fe7bd31d3298b66a484b91f962d6.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "676852051": {
+      "name": "Competitive Spirit Hunter Pack",
+      "description": "Contains a full set of Guardian Games 2020 Hunter universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0120fe7bd31d3298b66a484b91f962d6.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1231887912": {
+      "name": "Neo Oni Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1231887913": {
+      "name": "Atrament Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "777473377": {
+      "name": "Cyborg Nemesis Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3984141753": {
+      "name": "Mindsculptor Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3759922146": {
+      "name": "Singular Mercenary Set",
+      "description": "Contains a full set of Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3055714494": {
+      "name": "Covert Ranger Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2407204637": {
+      "name": "Misthios Pack",
+      "description": "Contains a full set of Misthios Hunter universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2579031865": {
+      "name": "Calliope's Lullaby",
+      "description": "Equip this ornament to change the appearance of Orpheus Rig. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91c2aa0d769fe8e33040d9f962bc6768.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "3809119183": {
+      "name": "Valkyrie's Descent Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "922551049": {
+      "name": "Taken Knife Warlock Set",
+      "description": "Contains a full set of Taken Knife Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "922551052": {
+      "name": "Jade Rabbit Warlock Set",
+      "description": "Contains a full set of Jade Rabbit Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2652318026": {
+      "name": "Malwear Warlock Set",
+      "description": "Contains a full set of Malwear Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2652318027": {
+      "name": "Blackletter Warlock Set",
+      "description": "Contains a full set of Blackletter Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2652318024": {
+      "name": "Gladius Warlock Set",
+      "description": "Contains a full set of Gladius Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "411162046": {
+      "name": "Cryosphere Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2961768144": {
+      "name": "Jade Filament Warlock Pack",
+      "description": "Contains a full set of Jade Filament Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2484360539": {
+      "name": "Doki Doki Destiny Warlock Pack",
+      "description": "Contains a full set of Doki Doki Destiny Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2961768145": {
+      "name": "Plaguebreaker Warlock Pack",
+      "description": "Contains a full set of Plaguebreaker Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3689724268": {
+      "name": "Skaldic Chant Warlock Pack",
+      "description": "Contains a full set of Skaldic Chant Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3784647612": {
+      "name": "Technologic Set",
+      "description": "Contains a full set of Technologic Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1356679820": {
+      "name": "Arclight Warlock Pack",
+      "description": "Contains a full set of Arclight Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3456635674": {
+      "name": "Dawn Singer Warlock Pack",
+      "description": "Contains a full set of Dawn Singer Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "777638523": {
+      "name": "Elect of the Empty Pack",
+      "description": "Contains a full set of\u00a0Elect of the Empty Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1026600073": {
+      "name": "Nemean Warlock Pack",
+      "description": "Contains a full set of Nemean Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1843077728": {
+      "name": "Couturier Warlock Pack",
+      "description": "Contains a full set of Couturier Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3887025615": {
+      "name": "Celestial Warlock Pack",
+      "description": "Contains a full set of Celestial Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/614eebd7f931100140d16f2a650b05ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1038235598": {
+      "name": "Forbidden Visage Warlock Pack",
+      "description": "Contains a full set of Forbidden Visage Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0e62529867229b082b306d88ed2aa412.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2083373924": {
+      "name": "Intrepid Warlock Pack",
+      "description": "Contains a full set of Intrepid Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b04a07dbeb4c44e2cafe9825a1255642.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1157495845": {
+      "name": "Luxe Warlock Pack",
+      "description": "Contains a full set of Luxe Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/96adfc65bad9449aba9da862be5153b8.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3859742083": {
+      "name": "Symmetrists' Warlock Pack",
+      "description": "Contains a full set of Symmetrists' Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ac0a1a41b410277d0d2a859df988d9c9.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1733838878": {
+      "name": "Wrath Trail Warlock Pack",
+      "description": "Contains a full set of Wrath Trail Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5481e99b776c54a3fac884bf79185a9f.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3833235577": {
+      "name": "Dragonfly Regalia Warlock Pack",
+      "description": "Contains a full set of Dragonfly Regalia Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f58d49a65e9cbddbbb80f2e1a8cae9a.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2378121819": {
+      "name": "Cormorant Blade Warlock Pack",
+      "description": "Contains a full set of Cormorant Blade Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cedc76ef3202dca80260f7b55cf41602.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3780495583": {
+      "name": "Empyrean Warlock Pack",
+      "description": "Contains a full set of Empyrean Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/725f851c59004dd9662ca0a5a5769e2e.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "449088607": {
+      "name": "Mihaylova's Warlock Pack",
+      "description": "Contains a full set of Mihaylova's Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f2b97d12547f81cffe9de4d3761f855.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2414604218": {
+      "name": "Omega Mechanos Warlock Pack",
+      "description": "Contains a full set of Omega Mechanos Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/868a3e256aa3b40b724288fe7457d66d.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2787943597": {
+      "name": "Optimacy Warlock Pack",
+      "description": "Contains a full set of Optimacy Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/44ff5a28d3a303d8b6931ca292c559f1.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2402243595": {
+      "name": "Polar Wolf Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3692601022": {
+      "name": "Astral Stasis Drake Warlock Set",
+      "description": "Contains a full set of Dawning 2024 Warlock universal ornaments.\n\nSet price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2133417427": {
+      "name": "Opulent Strix Warlock Set",
+      "description": "Contains a full set of Dawning 2023 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1731925098": {
+      "name": "Pruina Luster Warlock Set",
+      "description": "Contains a full set of Dawning 2022 Warlock universal ornaments.\n\nSet price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2176234884": {
+      "name": "Dendrite Shimmer Warlock Set",
+      "description": "Contains a full set of Dawning 2021 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "445324928": {
+      "name": "Lucent Night Warlock Set",
+      "description": "Contains a full set of Dawning 2020 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1765468176": {
+      "name": "Northlight Warlock Set",
+      "description": "Contains a full set of Dawning 2019 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/953e7d72ff8bed630396ac14ebcb2805.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3943601000": {
+      "name": "Frostreach Warlock Set",
+      "description": "Contains a full set of Dawning 2018 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4822419b18500ea5c716102cc64ed533.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "733715617": {
+      "name": "Winterhart Warlock Set",
+      "description": "Contains a full set of Dawning 2017 Warlock universal ornaments.\n\nSet price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/13c5a614ea46b960bbb5e07cb5882e37.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3678792623": {
+      "name": "Formal Shadow Warlock Set",
+      "description": "Contains a full set of Festival of the Lost 2025 Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1758411060": {
+      "name": "Eerie Thaumaturge Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1267322631": {
+      "name": "Cursed Arcana Warlock Pack",
+      "description": "Contains a full set of Festival of the Lost 2024 Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "705864273": {
+      "name": "Carapace Warlock Pack",
+      "description": "Contains a full set of Festival of the Lost 2023 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3240981402": {
+      "name": "Mobile Exoskeleton Warlock Pack",
+      "description": "Contains a full set of Festival of the Lost 2022 Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "863071774": {
+      "name": "Psyceratops Warlock Pack",
+      "description": "Contains a full set of Psyceratops Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1959141363": {
+      "name": "Blood Lineage Warlock",
+      "description": "Contains a full set of Blood Lineage Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/30133ee57dc7291247c2ca8b46485293.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2906968917": {
+      "name": "Skeletal Warlock Pack",
+      "description": "Contains a full set of Festival of the Lost 2019 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4882915e31453b55a89a4d1c9447d67c.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3063772022": {
+      "name": "Liminal Voyager Warlock Pack",
+      "description": "Contains a full set of Festival of the Lost 2018 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/365a6fe62d9beacabfac700a9f57e48c.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "701930994": {
+      "name": "Seaside Celebration Warlock Set",
+      "description": "Contains a full set of Solstice 2025 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2769003233": {
+      "name": "Lambent Luster Warlock Armor Pack",
+      "description": "Contains a full set of Lambent Luster Warlock universal ornaments.\n\nPack price will be reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "16256973": {
+      "name": "Refulgent Revelry Warlock Pack",
+      "description": "Contains a full set of Refulgent Revelry Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1729626466": {
+      "name": "Candescent Prism Warlock Pack",
+      "description": "Contains a full set of Solstice 2022 Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "937464272": {
+      "name": "Celestine Warlock Pack",
+      "description": "Contains a set of ornaments with built-in subclass colored glows; the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b99c791c15f748e47974fee34f9528ab.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1402217247": {
+      "name": "Solstice\u00a0Warlock Pack",
+      "description": "Ornaments with built-in subclass colored Glows: the intensity increases with Super energy charge.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/07e68eef3da7df89eee5d398b9196049.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4067791847": {
+      "name": "Crowned Eagle Warlock Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "2010939955": {
+      "name": "Favor of Zeus Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3223457343": {
+      "name": "Hawk's Fury Warlock Pack",
+      "description": "Contains a full set of Guardian Games 2024 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3139294928": {
+      "name": "Resolute Champion Pack",
+      "description": "Contains a full set of Guardian Games 2023 Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "911061359": {
+      "name": "Cunning of the Contender Pack",
+      "description": "Contains a full set of Guardian Games 2022 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3363683299": {
+      "name": "Contender Warlock Pack",
+      "description": "Contains a full set of 2021 Guardian Games Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/965a216fa5862d953ce6c24bd29ef0da.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "841494790": {
+      "name": "Competitive Spirit Warlock Pack",
+      "description": "Contains a full set of Guardian Games 2020 Warlock universal ornaments.\n\nPack price reduced for each item you already own.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/965a216fa5862d953ce6c24bd29ef0da.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4138853361": {
+      "name": "Neo Oni Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "4138853360": {
+      "name": "Atrament Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "3828673156": {
+      "name": "Marauder Progeny Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1940913216": {
+      "name": "Death's Majesty Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "954318825": {
+      "name": "Noble Partisan Set",
+      "description": "Contains a full set of Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "140522331": {
+      "name": "Royal Protector Set",
+      "description": "Complete your item set!",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "1181053678": {
+      "name": "Eagle's Pack",
+      "description": "Contains a full set of Eagle's Warlock universal ornaments.\n\nPack price will be reduced for each item already owned.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d40d7dfd49abaf954f9cf473fce0f77.png",
+      "itemType": "Package",
+      "classType": "All Classes"
+    },
+    "475012491": {
+      "name": "The Want of Lies and Wishes",
+      "description": "Equip this ornament to change the appearance of Skull of Dire Ahamkara. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/81e9edbf2b5094bf9573eadf2b40f02f.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
