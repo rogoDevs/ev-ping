@@ -14,8 +14,70 @@ CURRENCIES = {
 }
 CLASS_NAMES = {0: "Titan", 1: "Hunter", 2: "Warlock", 3: "All Classes"}
 
+GROUP_ORDER = [
+    "Shaders",
+    "Armor & Ornaments",
+    "Weapon Ornaments",
+    "Emotes",
+    "Ghosts, Ships & Vehicles",
+    "Finishers & Flair",
+    "Bundles & Sets",
+    "Other",
+]
+
+SINGULAR_LABELS = {
+    "Shaders": "Shader",
+    "Armor & Ornaments": "Armor & Ornament",
+    "Weapon Ornaments": "Weapon Ornament",
+    "Emotes": "Emote",
+    "Ghosts, Ships & Vehicles": "Ghost / Ship / Vehicle",
+    "Finishers & Flair": "Finisher / Flair",
+    "Bundles & Sets": "Bundle / Set",
+    "Other": "Other Item",
+}
+
 CACHE_FILE = Path("manifest_cache.json")
 OUTPUT_FILE = Path("docs/eververse.json")
+
+
+def get_item_group(item):
+    item_type = (item.get("itemType") or "").lower()
+    name = (item.get("name") or "").lower()
+
+    if "shader" in item_type:
+        return "Shaders"
+    if "weapon ornament" in item_type:
+        return "Weapon Ornaments"
+    if any(
+        k in item_type
+        for k in (
+            "helmet",
+            "gauntlet",
+            "chest",
+            "leg",
+            "class item",
+            "universal ornament",
+            "armor",
+        )
+    ):
+        return "Armor & Ornaments"
+    if "emote" in item_type:
+        return "Emotes"
+    if any(k in item_type for k in ("finisher", "transmat", "projection")):
+        return "Finishers & Flair"
+    if any(
+        k in item_type
+        for k in ("ghost", "ship", "vehicle", "sparrow", "skimmer")
+    ):
+        return "Ghosts, Ships & Vehicles"
+    if (
+        "bundle" in item_type
+        or "package" in item_type
+        or "bundle" in name
+        or "set" in name
+    ):
+        return "Bundles & Sets"
+    return "Other"
 
 
 def load_cache():
@@ -202,7 +264,7 @@ def main():
     }
     OUTPUT_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
-    # Send push notification via ntfy
+    # Send push notification via ntfy with unowned counts grouped by item type
     ntfy_topic = os.environ["NTFY_TOPIC"].strip()
     pages_url = "https://rogodevs.github.io/ev-ping/"
     unowned_bd = [
@@ -210,10 +272,21 @@ def main():
     ]
 
     if unowned_bd:
-        preview = "\n".join(f"• {i['name']} ({i['cost']} BD)" for i in unowned_bd[:5])
-        if len(unowned_bd) > 5:
-            preview += f"\n+ {len(unowned_bd) - 5} more..."
-        title = f"Eververse: {len(unowned_bd)} Unowned Bright Dust Items"
+        counts = {}
+        for item in unowned_bd:
+            grp = get_item_group(item)
+            counts[grp] = counts.get(grp, 0) + 1
+
+        lines = []
+        for grp in GROUP_ORDER:
+            cnt = counts.get(grp, 0)
+            if cnt > 0:
+                label = SINGULAR_LABELS[grp] if cnt == 1 else grp
+                lines.append(f"• {cnt} {label}")
+
+        preview = "\n".join(lines)
+        item_word = "Item" if len(unowned_bd) == 1 else "Items"
+        title = f"Eververse: {len(unowned_bd)} Unowned Bright Dust {item_word}"
     else:
         preview = "No unowned Bright Dust items today. Tap to view full store."
         title = "Eververse Daily Reset"
