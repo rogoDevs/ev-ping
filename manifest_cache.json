@@ -2288,6 +2288,20 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/b035504c0ced052393ebeccb9a7b3c7e.jpg",
       "itemType": "Warlock Universal Ornament",
       "classType": "All Classes"
+    },
+    "2817410917": {
+      "name": "Bright Dust",
+      "description": "Remnants of finely crafted items. Used to purchase new items from certain vendors.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/555d03d9dde55e4015d76a67f1c763e2.png",
+      "itemType": "Currency",
+      "classType": "All Classes"
+    },
+    "3147280338": {
+      "name": "Silver",
+      "description": "Rare Reef coins struck during the height of the Golden Age. Of great value to certain collectors.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/086b794694ec52ef11fbffc237b04f7d.png",
+      "itemType": "Currency",
+      "classType": "All Classes"
     }
   },
   "vendor": {
