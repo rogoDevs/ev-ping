@@ -49,6 +49,40 @@
       grid-template-columns: 1fr 1fr;
       gap: 10px;
     }
+    .currency-bar {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding-bottom: 2px;
+    }
+    .currency-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #0f131a;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+    }
+    .currency-pill img {
+      width: 26px;
+      height: 26px;
+      border-radius: 5px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .currency-pill .curr-label {
+      font-size: 0.72rem;
+      color: var(--muted);
+      display: block;
+    }
+    .currency-pill .curr-val {
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+    .currency-pill.bd .curr-val { color: var(--bd); }
+    .currency-pill.silver .curr-val { color: var(--silver); }
     .controls input, .controls select {
       width: 100%;
       padding: 9px 10px;
@@ -167,6 +201,23 @@
   </header>
 
   <section class="controls">
+    <div class="currency-bar">
+      <div class="currency-pill bd">
+        <img id="bdIcon" src="" alt="" hidden />
+        <div>
+          <span class="curr-label">Bright Dust</span>
+          <span class="curr-val" id="bdBalance">—</span>
+        </div>
+      </div>
+      <div class="currency-pill silver">
+        <img id="silverIcon" src="" alt="" hidden />
+        <div>
+          <span class="curr-label">Silver</span>
+          <span class="curr-val" id="silverBalance">—</span>
+        </div>
+      </div>
+    </div>
+
     <input class="full-width" type="search" id="searchInput" placeholder="Search items (shader, ornament, emote...)" />
 
     <select id="typeFilter">
@@ -217,6 +268,10 @@
     ];
 
     const els = {
+      bdIcon: document.getElementById("bdIcon"),
+      bdBalance: document.getElementById("bdBalance"),
+      silverIcon: document.getElementById("silverIcon"),
+      silverBalance: document.getElementById("silverBalance"),
       search: document.getElementById("searchInput"),
       type: document.getElementById("typeFilter"),
       currency: document.getElementById("currencyFilter"),
@@ -330,12 +385,31 @@
       const res = await fetch(`./eververse.json?t=${Date.now()}`);
       const data = await res.json();
       els.updated.textContent = `Updated ${data.updatedAt}`;
+
+      if (data.currencies) {
+        if (typeof data.currencies["Bright Dust"] === "number") {
+          els.bdBalance.textContent = data.currencies["Bright Dust"].toLocaleString();
+        }
+        if (typeof data.currencies["Silver"] === "number") {
+          els.silverBalance.textContent = data.currencies["Silver"].toLocaleString();
+        }
+      }
+      if (data.currencyIcons) {
+        if (data.currencyIcons["Bright Dust"]) {
+          els.bdIcon.src = data.currencyIcons["Bright Dust"];
+          els.bdIcon.hidden = false;
+        }
+        if (data.currencyIcons["Silver"]) {
+          els.silverIcon.src = data.currencyIcons["Silver"];
+          els.silverIcon.hidden = false;
+        }
+      }
+
       allItems = (data.items || []).map(item => ({
         ...item,
         itemGroup: getItemGroup(item),
       }));
 
-      // Populate Item Type dropdown with live counts
       const counts = {};
       allItems.forEach(i => { counts[i.itemGroup] = (counts[i.itemGroup] || 0) + 1; });
       GROUP_ORDER.forEach(groupName => {
@@ -347,7 +421,6 @@
         }
       });
 
-      // Populate Store Tabs dropdown
       const categories = [...new Set(allItems.map(i => i.category))];
       categories.forEach(c => {
         const opt = document.createElement("option");
