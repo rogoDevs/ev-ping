@@ -2306,6 +2306,8 @@
   },
   "vendor": {
     "3361454721": {
+      "name": "Tess Everis",
+      "subtitle": "Eververse",
       "failureStrings": [
         "Already Purchased on Account"
       ],
@@ -2328,6 +2330,3241 @@
         "Exclusive Eververse Packages",
         "An Old Friend",
         "Accept Gift"
+      ]
+    },
+    "537912098": {
+      "name": "More Strange Offers",
+      "subtitle": "More Strange Offers",
+      "failureStrings": [
+        "Already Claimed This Week",
+        "Spend additional Strange Coins to unlock this item."
+      ],
+      "displayCategories": [
+        "Loyalty Program of the Nine",
+        "Strange Material Offers",
+        "Strange Repeatable Offers"
+      ]
+    },
+    "3751514131": {
+      "name": "Strange Gear Offers",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Claimed This Week",
+        "Requires Destiny 2: Forsaken Pack",
+        "Already Acquired",
+        "Requires Mod Item",
+        "Requires Destiny 2: Beyond Light"
+      ],
+      "displayCategories": [
+        "Exotic Gear",
+        "Legendary Weapons",
+        "Legendary Armor"
+      ]
+    },
+    "3033500747": {
+      "name": "Solstice Forge",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Acquired"
+      ],
+      "displayCategories": [
+        "Lustrous Armor"
+      ]
+    },
+    "396892126": {
+      "name": "Devrim Kay",
+      "subtitle": "Dead Zone Scout",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "An Old Friend",
+        "Armor",
+        "Miscellaneous",
+        "Increase Faction Reputation",
+        ""
+      ]
+    },
+    "3347378076": {
+      "name": "Suraya Hawthorne",
+      "subtitle": "Clan Steward",
+      "failureStrings": [
+        "Requires Destiny 2: Lightfall Dungeon Key",
+        "Requires Destiny 2: The Witch Queen Dungeon Key",
+        "Requires Destiny 2: Forsaken Pack",
+        "Requires Destiny 2: Shadowkeep",
+        "",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space",
+        "You have already completed this."
+      ],
+      "displayCategories": [
+        "Quests",
+        "Raids",
+        "Rank Rewards",
+        "Hawthorne",
+        "An Old Friend",
+        "Consumables",
+        "Gear",
+        "",
+        "Legacy Focused Decoding",
+        "Clan Bounties",
+        "Abandoned Quests",
+        "Quests"
+      ]
+    },
+    "1576276905": {
+      "name": "Failsafe",
+      "subtitle": "Exodus Black AI",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "An Old Friend",
+        "Faction Rewards",
+        "Miscellaneous",
+        "Increase Faction Reputation"
+      ]
+    },
+    "69482069": {
+      "name": "Commander Zavala",
+      "subtitle": "Titan Vanguard",
+      "failureStrings": [
+        "",
+        "Requires Triumph Completion",
+        "Requires completion of the \"Honor Bound\" pursuit.",
+        "Reach at least 1 point to claim.",
+        "Finish the event with 10 points or more to claim.",
+        "Finish the event with 25 points or more to claim.",
+        "Finish the event with 100 points or more to claim.",
+        "Finish the event with 310 points to claim.",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Quests",
+        "Seasonal",
+        "",
+        "Attunement",
+        "Engrams",
+        "Call to Arms Rewards",
+        "Rank Rewards",
+        "Vanguard Ops",
+        "An Old Friend",
+        "Armor",
+        "Gear",
+        "Special Orders",
+        "Weekly: Vanguard Arms Rewards",
+        "Focused Decoding",
+        "Legacy Focused Decoding"
+      ]
+    },
+    "1976548992": {
+      "name": "Ikora Rey",
+      "subtitle": "Warlock Vanguard",
+      "failureStrings": [
+        "Requires Destiny 2: The Witch Queen Dungeon Key",
+        "Requires Destiny 2: Lightfall Dungeon Key",
+        "Requires Destiny 2: Shadowkeep",
+        "Acquire This Subclass to Unlock",
+        "Requires Destiny 2: The Final Shape Dungeon Key",
+        "Acquire All Light Subclasses to Unlock",
+        "Acquire All Light Subclasses to Unlock",
+        "Acquire All Light Subclasses to Unlock",
+        "Requires Destiny 2: The Witch Queen"
+      ],
+      "displayCategories": [
+        "Quests",
+        "Vex Data Seeds",
+        "Vex Offensive Bounties",
+        "Grow Your Light",
+        "Quests",
+        "Featured Armor",
+        "Previous Seasons' Armor",
+        "An Old Friend",
+        "Gear",
+        "",
+        "Shape of Light",
+        "New Light Kits",
+        "Abandoned Quests"
+      ]
+    },
+    "3603221665": {
+      "name": "Lord Shaxx",
+      "subtitle": "Crucible Handler",
+      "failureStrings": [
+        "",
+        "Already in Your Collection",
+        "Already Acquired",
+        "Not Enough Space",
+        "Requires completion of the \"A Display of Power\" pursuit.",
+        "Requires Competitive Division Rank Ascendant III or higher",
+        "Requires Competitive Division Rank Silver III or Higher",
+        "Requires {var:3148495107} wins in the competitive playlist.",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space",
+        "Available only during Crimson Days.",
+        "You have already completed this."
+      ],
+      "displayCategories": [
+        "Quests",
+        "Seasonal",
+        "Competitive Division Rewards",
+        "Iron Banner",
+        "Rank Rewards",
+        "The Crucible",
+        "An Old Friend",
+        "Gear",
+        "Miscellaneous",
+        "Event Rewards",
+        "",
+        "Weekly: Vanguard Arms Rewards",
+        "Focused Decoding",
+        "Legacy Focused Decoding",
+        "Crucible Focused Decoding",
+        "Crimson Bounties",
+        "Abandoned Quests"
+      ]
+    },
+    "2255782930": {
+      "name": "Master Rahool",
+      "subtitle": "Cryptarch",
+      "failureStrings": [
+        "Level 20",
+        "",
+        "Over Max Stack Size"
+      ],
+      "displayCategories": [
+        "Services",
+        "Bungie Foundation Rewards",
+        "Forsaken Pre-Order Items",
+        "Beyond Light Bonus Items",
+        "Beyond Light Pre-Order Items",
+        "The Witch Queen Pre-Order Items",
+        "Witch Queen Bonus Items",
+        "Lightfall Bonus Items",
+        "Lightfall Pre-Order Items",
+        "Rahool's Secret Stash",
+        "Special Offers",
+        "Rewards",
+        "Additional Rewards",
+        "Prime Gaming Rewards",
+        "Rewards",
+        "Salvation's Edge",
+        "Special Orders",
+        "An Old Friend",
+        "",
+        "Ships",
+        "Vehicles",
+        "Gear",
+        "Abandoned Quests"
+      ]
+    },
+    "672118013": {
+      "name": "Banshee-44",
+      "subtitle": "Gunsmith",
+      "failureStrings": [
+        "",
+        "Requires Destiny 2: Beyond Light",
+        "Requires completion of the Beyond Light campaign",
+        "Speak with Banshee-44",
+        "Complete the \"Warlord's Ruin\" dungeon.",
+        "Complete the \"Vesper's Host\" dungeon.",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Quests",
+        "Rank Rewards",
+        "Gunsmith",
+        "An Old Friend",
+        "Weapons",
+        "Upgrade",
+        "",
+        "Miscellaneous",
+        "Legacy Focused Decoding",
+        "Focused Decoding"
+      ]
+    },
+    "1841717884": {
+      "name": "Petra Venj",
+      "subtitle": "Queen's Wrath",
+      "failureStrings": [
+        "Already Owned",
+        "You have already completed this.",
+        "Requires Destiny 2: Forsaken Pack"
+      ],
+      "displayCategories": [
+        "Consumables",
+        "Material Exchange",
+        "An Old Friend",
+        "",
+        "Quests",
+        "Available Bounties"
+      ]
+    },
+    "248695599": {
+      "name": "The Drifter",
+      "subtitle": "Rogue Lightbearer",
+      "failureStrings": [
+        "Requires Triumph \"Rogue Light\"",
+        "Requires Triumph \"Field Medic\"",
+        "Requires Triumph Completion",
+        "Requires completion of the \"Green with Envy\" pursuit.",
+        "Requires Destiny 2: Beyond Light",
+        "",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Quests",
+        "Seasonal",
+        "Featured Armor",
+        "Previous Seasons' Armor",
+        "Quests",
+        "Limited-Time Event",
+        "Rank Rewards",
+        "Gambit",
+        "An Old Friend",
+        "",
+        "Seasonal",
+        "Abandoned Quests",
+        "Focused Decoding",
+        "Legacy Focused Decoding"
+      ]
+    },
+    "1616085565": {
+      "name": "Eris Morn",
+      "subtitle": "Bane of the Swarm",
+      "failureStrings": [
+        "Bounty Limit Reached",
+        "Requires Shadowkeep campaign progress.",
+        "Requires Mission \"Beyond\" Campaign Step",
+        "Requires Destiny 2: Shadowkeep",
+        "",
+        "Already Completed"
+      ],
+      "displayCategories": [
+        "Campaign",
+        "Lost Dead Ghosts",
+        "Material Exchange",
+        "Quests",
+        "Abandoned Quests",
+        "Limited-Time Event",
+        "An Old Friend",
+        "Moon Bounties",
+        "Accept",
+        "",
+        "Pre-order Rewards",
+        "Deluxe Rewards"
+      ]
+    },
+    "3411552308": {
+      "name": "Lectern of Enchantment",
+      "subtitle": "Harnesser of Dark Hymns",
+      "failureStrings": [
+        "Bounty Limit Reached",
+        "Can hold only one at a time",
+        "Already Completed"
+      ],
+      "displayCategories": [
+        "Nightmare Bounties",
+        "Nightmare Essence",
+        "Rewards",
+        "Material Exchange",
+        ""
+      ]
+    },
+    "765357505": {
+      "name": "Saint-14",
+      "subtitle": "Legendary Titan",
+      "failureStrings": [
+        "Your gear must be at or above {var:3800354482} Power to play this activity.",
+        "Already Purchased",
+        "Claim Lighthouse Reward",
+        "All Weekly Rewards Earned",
+        "",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space",
+        "You have already completed this."
+      ],
+      "displayCategories": [
+        "Quests",
+        "",
+        "Passages",
+        "Rank Rewards",
+        "Trials of Osiris",
+        "An Old Friend",
+        "Focused Decoding",
+        "Legacy Focused Decoding",
+        "Bounties",
+        "Abandoned Quests"
+      ]
+    },
+    "319449446": {
+      "name": "Void",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "1932528548": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "2372049275": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "2268720627": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "261493107": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2494162583": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3440426498": {
+      "name": "Void",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "307148624": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "418092119": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "1192173495": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "2474196287": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2047883483": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "2117613039": {
+      "name": "Void",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "2060371059": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "2856424422": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "2933806284": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "776690932": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "117637110": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3296235050": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Complete \"Learning Light\" to unlock.",
+        "Meditate to receive new subclass abilities.",
+        "Fragments cannot be purchased until you've unlocked an Aspect for this subclass.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "1663272602": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "1816541247": {
+      "name": "Shaw Han",
+      "subtitle": "Vanguard Operative",
+      "failureStrings": [
+        "",
+        "Requires Destiny 2: The Final Shape"
+      ],
+      "displayCategories": [
+        "Starter Pack",
+        "Beyond Light Bonus Items",
+        "Witch Queen Bonus Items",
+        "Lightfall Bonus Items",
+        "The Final Shape Bonus Items",
+        "The Edge of Fate Bonus Items",
+        "Beyond Light Pre-Order Items",
+        "The Witch Queen Pre-Order Items",
+        "Exotic",
+        "The Final Shape Pre-Order Items",
+        "Year of Prophecy Pre-order Items",
+        "Marathon Pre-Order Items",
+        "An Old Friend",
+        "",
+        "The Final Shape"
+      ]
+    },
+    "3442679730": {
+      "name": "X\u00fbr",
+      "subtitle": "Strange Purveyor",
+      "failureStrings": [
+        "Bounty Limit Reached",
+        "Requires Bungie 30th Anniversary Pack",
+        "Already Acquired",
+        "Requires Quest Progress: \"To the Daring Go the Spoils\"",
+        "Requires Triumph Completion: \"Repeat Winner\"",
+        "Requires Triumph Completion: \"Old Friends, Old Couch\"",
+        "Requires Triumph Completion: \"Fateful Spin\"",
+        "Requires Triumph Completion: \"Special Guest Scar\"",
+        "Requires Triumph Completion: \"The Richest Dead Man Alive\"",
+        "Requires Seal Completion: \"30th Anniversary Title\"",
+        "Requires Quest Completion: \"Magnum Opus\"",
+        "",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space",
+        "You have already completed this."
+      ],
+      "displayCategories": [
+        "Rank Rewards",
+        "An Old Friend",
+        "Bounties",
+        "Rewards",
+        "Quests",
+        "Miscellaneous",
+        ""
+      ]
+    },
+    "3431983428": {
+      "name": "Starhorse",
+      "subtitle": "Paraversal Entity",
+      "failureStrings": [
+        "Requires Bungie 30th Anniversary Pack",
+        "Already Acquired",
+        "Requires Quest Progress: \"To the Daring Go the Spoils\"",
+        "Requires Triumph Completion: \"Repeat Winner\"",
+        "Requires Triumph Completion: \"Old Friends, Old Couch\"",
+        "Requires Triumph Completion: \"Fateful Spin\"",
+        "Requires Triumph Completion: \"Special Guest Scar\"",
+        "Requires Triumph Completion: \"The Richest Dead Man Alive\"",
+        "Requires Seal Completion: \"30th Anniversary Title\"",
+        "Can hold only one at a time",
+        "You have already completed this.",
+        "Requires quest completion \"To the Daring Go the Spoils\""
+      ],
+      "displayCategories": [
+        "Rewards",
+        "Starhorse Bounties"
+      ]
+    },
+    "2531198101": {
+      "name": "Variks the Loyal",
+      "subtitle": "Eliksni Rebel",
+      "failureStrings": [
+        "Bounty Limit Reached",
+        "Requires Beyond Light campaign progress",
+        "Can hold only one at a time",
+        "This item can only be purchased once per week.",
+        "",
+        "Requires Destiny 2: Beyond Light",
+        "Already Completed",
+        "Requires completion of the Beyond Light campaign"
+      ],
+      "displayCategories": [
+        "Beyond Light Bonus Items",
+        "An Old Friend",
+        "Europa Bounties",
+        "Fallen Empire",
+        "Sabotage",
+        "Weapon Quests",
+        "Consumables",
+        "",
+        "Quests",
+        "Campaigns"
+      ]
+    },
+    "4254652401": {
+      "name": "Exo Stranger",
+      "subtitle": "A Link to the Future",
+      "failureStrings": [
+        "",
+        "Requires Destiny 2: Beyond Light"
+      ],
+      "displayCategories": [
+        "Quests",
+        "Embrace the Darkness",
+        "An Old Friend",
+        "Beyond Light: Exclusive Rewards",
+        ""
+      ]
+    },
+    "3705882217": {
+      "name": "Sabotage",
+      "subtitle": "",
+      "failureStrings": [
+        "Can hold only one at a time",
+        "Completed",
+        "Requires completion of Europan Protector I",
+        "Requires completion of Europan Protector II",
+        "Requires completion of Europa Power I",
+        "Requires completion of Europa Power II",
+        "Requires completion of Europan Explorer I",
+        "Requires completion of Europan Explorer II",
+        "Requires completion of Empire Hunt I",
+        "Requires completion of Empire Hunt II",
+        "Requires completion of Europa Rewards I",
+        "Requires completion of Europa Rewards II",
+        "Requires completion of Europan Gear I",
+        "Requires completion of Europan Gear II",
+        "Requires completion of Collectible Detector I",
+        "Requires completion of Collectible Detector II",
+        ""
+      ],
+      "displayCategories": [
+        "Tier I",
+        "Tier II",
+        "Tier III"
+      ]
+    },
+    "1660659508": {
+      "name": "Ghost",
+      "subtitle": "Your Light in Dark Times",
+      "failureStrings": [
+        "Requires Destiny 2: The Final Shape",
+        "Already Purchased",
+        "Purchase requires acquisition of {var:2498877048} more unique Pale Heart weapons.",
+        "Purchase requires Ghost Rank 10 or above.",
+        "",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Focused Decoding and Upgrades",
+        "Increase Faction Reputation",
+        "Attunement",
+        "Rank Rewards",
+        "GHOST REPUTATION",
+        "",
+        "Abandoned Quests",
+        "Transcendence"
+      ]
+    },
+    "2734167": {
+      "name": "Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "No Active Attunement",
+        "Attunement already active",
+        "Complete Dual Destiny",
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Attunement",
+        "Relativism - Column I",
+        "Relativism - Column II",
+        "Deactivate Attunement - Relativism",
+        "Stoicism - Column I",
+        "Stoicism - Column II",
+        "Deactivate Attunement - Stoicism",
+        "Solipsism - Column I",
+        "Solipsism - Column II",
+        "Deactivate Attunement - Solipsism",
+        "Onslaught Attunement"
+      ]
+    },
+    "2384113223": {
+      "name": "Fynch",
+      "subtitle": "Conscientious Objector",
+      "failureStrings": [
+        "Requires Destiny 2: The Witch Queen",
+        "Requires Acquistion of the \"Trust Goes Both Ways\" Quest",
+        "Bounty Limit Reached",
+        "Requires Rank 2",
+        "Already Purchased",
+        "Requires Rank 4",
+        "Requires Rank 5",
+        "Requires completion of the \"Trust Goes Both Ways\" quest.",
+        "Requires Rank 6",
+        "Requires further progress in The Witch Queen campaign",
+        "Requires Rank 7",
+        "Requires Rank 9",
+        "Requires Rank 11",
+        "Requires Rank 13",
+        "Requires Rank 15",
+        "Requires Rank 18",
+        "Requires Rank 21",
+        "Requires Rank 24",
+        "Requires Rank 27",
+        "Requires Rank 30",
+        "You must claim all Throne World Engrams first.",
+        "Requires Next Rank",
+        "",
+        "Already Completed",
+        "Requires Destiny 2: The Witch Queen"
+      ],
+      "displayCategories": [
+        "Rank Rewards",
+        "Witch Queen Bonus Items",
+        "An Old Friend",
+        "Bounties",
+        "",
+        "Campaigns",
+        "Quests",
+        "Quests"
+      ]
+    },
+    "3484140575": {
+      "name": "Quest Archive",
+      "subtitle": "Terminal",
+      "failureStrings": [],
+      "displayCategories": [
+        "New Light and Campaigns",
+        "Seasonal and Ritual",
+        "Exotics and Legacy",
+        "Abandoned Quests"
+      ]
+    },
+    "3884814177": {
+      "name": "New Light",
+      "subtitle": "Terminal",
+      "failureStrings": [],
+      "displayCategories": [
+        "Quest Step",
+        "New Light",
+        "Abandoned Quests"
+      ]
+    },
+    "4030123077": {
+      "name": "Campaigns",
+      "subtitle": "Terminal",
+      "failureStrings": [
+        "Requires Destiny 2: Renegades",
+        "Requires Destiny 2: The Edge of Fate",
+        "Requires Destiny 2: The Final Shape",
+        "Requires Destiny 2: The Witch Queen",
+        "Requires Destiny 2: Lightfall"
+      ],
+      "displayCategories": [
+        "Campaigns",
+        "Abandoned Quests"
+      ]
+    },
+    "2776510816": {
+      "name": "Exotic",
+      "subtitle": "Terminal",
+      "failureStrings": [
+        "Requires Destiny 2: Forsaken Pack",
+        "Requires Destiny 2: Beyond Light",
+        "Requires Destiny 2: The Witch Queen",
+        "Requires Destiny 2: Lightfall",
+        "Requires Destiny 2: Shadowkeep"
+      ],
+      "displayCategories": [
+        "Exotic",
+        "Abandoned Quests"
+      ]
+    },
+    "4242059374": {
+      "name": "The Past",
+      "subtitle": "Terminal",
+      "failureStrings": [
+        "Requires Moon Destination Unlock",
+        "Requires Europa Destination Unlock"
+      ],
+      "displayCategories": [
+        "The Past",
+        "Abandoned Quests"
+      ]
+    },
+    "4230408743": {
+      "name": "Monument to Lost Lights",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [],
+      "displayCategories": [
+        "Light and Dark Saga Exotics",
+        "Fate Saga Exotics",
+        "Legacy Gear",
+        "Exotic Gear Archives",
+        "Exotic Gear Archives II",
+        "Legacy Gear"
+      ]
+    },
+    "272081343": {
+      "name": "Red War Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "3298600270": {
+      "name": "Forsaken Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "",
+        "Requires Destiny 2: Forsaken Pack",
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "1854671592": {
+      "name": "Shadowkeep Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Requires Destiny 2: Shadowkeep"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "2209308523": {
+      "name": "Beyond Light Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Destiny 2: Beyond Light"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "1125969407": {
+      "name": "The Witch Queen Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Destiny 2: The Witch Queen"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "67760598": {
+      "name": "Lightfall Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Destiny 2: Lightfall"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "2996039207": {
+      "name": "The Final Shape Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Destiny 2: The Final Shape"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "399563869": {
+      "name": "The Edge of Fate Exotics",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "Requires Destiny 2: The Edge of Fate"
+      ],
+      "displayCategories": [
+        "Exotic Gear"
+      ]
+    },
+    "1092954315": {
+      "name": "Legacy Gear",
+      "subtitle": "Exotic Archive",
+      "failureStrings": [
+        "Already Purchased on Account",
+        ""
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Crucible Weapons",
+        "Gambit Weapons",
+        "Vanguard Weapons",
+        "Weapon Ornaments"
+      ]
+    },
+    "350061650": {
+      "name": "Ada-1",
+      "subtitle": "Armor Synthesis",
+      "failureStrings": [
+        "Bounty Limit Reached",
+        "Already holding {var:3869693558} Plush Synthcord",
+        "Already holding {var:3869693558} Sleek Synthcord",
+        "Already holding {var:3869693558} Rigid Synthcord",
+        "",
+        "Already Owned",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Bounties",
+        "Armor",
+        "Exotic Archetype Focusing",
+        "An Old Friend",
+        "Material Exchange",
+        ""
+      ]
+    },
+    "2199358137": {
+      "name": "Materials Exchange",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Not Enough Space",
+        "Weekly Limit Reached"
+      ],
+      "displayCategories": [
+        "Curios",
+        "Material Exchange",
+        "Special Orders"
+      ]
+    },
+    "3895383279": {
+      "name": "Onslaught Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "No Active Attunement",
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Attunement",
+        "Onslaught Attunement"
+      ]
+    },
+    "2572415929": {
+      "name": "Monument to Seasons Past",
+      "subtitle": "Seasonal Archive",
+      "failureStrings": [],
+      "displayCategories": [
+        "Exchange Chronologs",
+        "Year of Prophecy",
+        "Year of the Final Shape",
+        "Year of Lightfall",
+        "Year of the Witch Queen",
+        "Year of Beyond Light",
+        "Year of Shadowkeep"
+      ]
+    },
+    "3949128738": {
+      "name": "Exchange Chronologs",
+      "subtitle": "",
+      "failureStrings": [
+        "Not Enough Space",
+        "Exchange Limit Reached"
+      ],
+      "displayCategories": [
+        "Materials",
+        "Currencies",
+        "Engrams"
+      ]
+    },
+    "2890273682": {
+      "name": "Season of the Undying",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "2890273683": {
+      "name": "Season of Dawn",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628785": {
+      "name": "Season of the Worthy",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628784": {
+      "name": "Season of Arrivals",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628787": {
+      "name": "Season of the Hunt",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628786": {
+      "name": "Season of the Chosen",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628789": {
+      "name": "Season of the Splicer",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628788": {
+      "name": "Season of the Lost",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628791": {
+      "name": "Season of the Risen",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628790": {
+      "name": "Season of the Haunted",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628793": {
+      "name": "Season of Plunder",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3444628792": {
+      "name": "Season of the Seraph",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295928": {
+      "name": "Season of Defiance",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295929": {
+      "name": "Season of the Deep",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295930": {
+      "name": "Season of the Witch",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295931": {
+      "name": "Season of the Wish",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295932": {
+      "name": "Episode: Echoes",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295933": {
+      "name": "Episode: Revenant",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "3394295934": {
+      "name": "Episode: Heresy",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account",
+        "Requires Archived Pass"
+      ],
+      "displayCategories": [
+        "Purchase Archived Pass",
+        "Class Rewards",
+        "Exotic Rewards",
+        "Legendary Rewards"
+      ]
+    },
+    "561095104": {
+      "name": "Tenet of Bravery",
+      "subtitle": "",
+      "failureStrings": [
+        "Reward Already Acquired",
+        "Requires Completion: \"Immortal\" Title.",
+        ""
+      ],
+      "displayCategories": [
+        "Featured Rewards",
+        "Monument Rewards",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets"
+      ]
+    },
+    "3538522383": {
+      "name": "Tenet of Death",
+      "subtitle": "",
+      "failureStrings": [
+        "Reward Already Acquired",
+        "Requires Triumph \"Teamwork: Raid Challenges.\"",
+        "Requires Triumph \"For the Bird.\"",
+        "Requires Triumph \"One-Person Wrecking Crew.\"",
+        "Requires Triumph \"Eyes, Mouth, Heart.\"",
+        "Requires Triumph \"Editor's Choice: Dungeon.\"",
+        "Requires Triumph \"At the Zenith.\"",
+        "Requires Triumph \"Editor's Choice: Raid.\"",
+        "Requires Triumph \"Teamwork: Dungeon Challenges.\"",
+        "Requires Triumph \"The Great Usurper.\""
+      ],
+      "displayCategories": [
+        "Featured Rewards",
+        "Monument Rewards",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets"
+      ]
+    },
+    "1459475265": {
+      "name": "Tenet of Devotion",
+      "subtitle": "",
+      "failureStrings": [
+        "Requires SRL Triumph \" Podium Placement.\"",
+        "Reward Already Acquired",
+        "Requires SRL Triumph \"Meta - Competitions: Sparrow Racing League.\"",
+        "Requires SRL Triumph \"Don't Mess with the Honk.\"",
+        "Requires SRL Triumph \"SRL Tricky.\"",
+        "Requires SRL Triumph \"Light Speed.\"",
+        "Requires SRL Triumph \"Furiously Fast.\"",
+        "Requires SRL Triumph \"Built To Win.\"",
+        "Requires SRL Triumph \" Racetrack Runway.\"",
+        "Requires SRL Triumph \"Gate Lord.\"",
+        "Requires SRL Triumph \"Defensive Driver.\""
+      ],
+      "displayCategories": [
+        "Featured Rewards",
+        "Monument Rewards",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets"
+      ]
+    },
+    "665961858": {
+      "name": "Tenet of Sacrifice",
+      "subtitle": "",
+      "failureStrings": [
+        "Reward Already Acquired"
+      ],
+      "displayCategories": [
+        "Featured Rewards",
+        "Monument Rewards",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets",
+        "Equipment Sets"
+      ]
+    },
+    "1021220385": {
+      "name": "Nimbus",
+      "subtitle": "Cloud Strider",
+      "failureStrings": [
+        "Requires Rank 2",
+        "Already Claimed",
+        "Requires Destiny 2: Lightfall",
+        "Requires Rank 3",
+        "Requires Rank 4",
+        "Requires Rank 5",
+        "Requires Rank 7",
+        "Requires Rank 9",
+        "Requires Rank 11",
+        "Requires Rank 13",
+        "Requires Rank 15",
+        "Requires Rank 18",
+        "Requires Rank 21",
+        "Requires Rank 24",
+        "Requires Rank 27",
+        "Requires Rank 30",
+        "You must claim all Neomuna Engrams first.",
+        "Requires Lightfall campaign completion",
+        "Requires Next Rank",
+        "Begin Quest \"\u2026To Hero\"",
+        "Bounty Limit Reached",
+        "",
+        "Complete the Lightfall campaign and the \"Bluejay\" quest from the Archivist in the Hall of Heroes in Neomuna to unlock.",
+        "Already Completed",
+        "Partition Challenge has already been completed this week.",
+        "Requires Acquisition of the \"From Zero\u2026\" Quest",
+        "Requires acquisition of the \"From Zero\u2026\" quest and access to Terminal Overload bounties.",
+        "Requires Destiny 2: Lightfall"
+      ],
+      "displayCategories": [
+        "Rank Rewards",
+        "Lightfall Bonus Items",
+        "An Old Friend",
+        "",
+        "Bounties",
+        "Campaigns"
+      ]
+    },
+    "1664326810": {
+      "name": "Quinn Laghari",
+      "subtitle": "City Archivist",
+      "failureStrings": [
+        "Requires Destiny 2: Lightfall",
+        "Restore another memorial first"
+      ],
+      "displayCategories": [
+        "Cloud Strider Records",
+        "",
+        "Abandoned Quests"
+      ]
+    },
+    "1413212512": {
+      "name": "The Pouka Pond",
+      "subtitle": "Meditative Focal Point",
+      "failureStrings": [
+        "",
+        "Requires Destiny 2: Lightfall",
+        "Unlock all Strand upgrades on a single class."
+      ],
+      "displayCategories": [
+        "Embrace the Darkness",
+        "EARNING STRAND MEDITATIONS",
+        "",
+        "Quests"
+      ]
+    },
+    "2884853259": {
+      "name": "Temple Brazier",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active",
+        "Acquire item to unlock attunement",
+        "Progress \"The Way Between\" to unlock item attunement"
+      ],
+      "displayCategories": [
+        "Armor Attunement",
+        "Weapon Attunement",
+        "General"
+      ]
+    },
+    "1474045886": {
+      "name": "Altar of Relativity",
+      "subtitle": "A sacred, liminal space.",
+      "failureStrings": [
+        "",
+        "Already Acquired",
+        "Requires completion of \"Secret Treasure\" and \"Urn Collection\" Triumphs for the current daily region.",
+        "Must reach Power Level {var:3604235641} to purchase. Permanently unlocked once purchased.",
+        "Must reach Power Level {var:1640597346} to purchase. Permanently unlocked once purchased.",
+        "Requires completion of quest \"Explore Kepler: Fabled\"",
+        "Requires completion of \"Third Iteration Catalysts Acquired,\" \"Somnium Trek,\" and all \"Secret Treasure\" Triumphs",
+        "Requires completion of quest \"Explore Kepler: Mythic\"",
+        "Requires completion of all {var:2089461553} Triumphs under \"The Edge of Fate\" Title",
+        "Requires Destiny 2: The Edge of Fate"
+      ],
+      "displayCategories": [
+        "Campaign",
+        "Pursuits",
+        "Rewards",
+        "Upgrades & Exchange",
+        "Help",
+        "",
+        "Abandoned Quests",
+        "Campaigns"
+      ]
+    },
+    "714148153": {
+      "name": "Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor",
+        "Armor Variants"
+      ]
+    },
+    "811102248": {
+      "name": "Last Wish Raid",
+      "subtitle": "",
+      "failureStrings": [
+        "Requires completion of the quest \"O Deepsight Mine.\"",
+        "Requires unlocking weapon shaping through the Witch Queen campaign."
+      ],
+      "displayCategories": [
+        "Weapons Caches",
+        "Quests"
+      ]
+    },
+    "811102249": {
+      "name": "Garden of Salvation Raid",
+      "subtitle": "",
+      "failureStrings": [
+        "Requires completion of the quest \"Deepsight Signal.\"",
+        "Requires unlocking weapon shaping through the Witch Queen campaign."
+      ],
+      "displayCategories": [
+        "Weapons Caches",
+        "Rewards",
+        "Quests"
+      ]
+    },
+    "153857624": {
+      "name": "Weekly: Vanguard Arms Rewards",
+      "subtitle": "",
+      "failureStrings": [
+        "Requires this week's rank 7 or 12 armory requisition.",
+        "You have already claimed an armor piece from the Vanguard Armory this week.",
+        "Already Claimed This Week",
+        "Requires Vanguard Arsenal I",
+        "Requires Vanguard Arsenal II",
+        "Full Arsenal Unlocked",
+        "Requires last week's rank 10 Arsenal Credit."
+      ],
+      "displayCategories": [
+        "Vanguard Arsenal Weapons ({var:2029395611}/{var:238978396})",
+        "Vanguard Armory - Armor ({var:2689630418}/{var:711942305})"
+      ]
+    },
+    "2966953990": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Common",
+        "Legendary",
+        "Exotic",
+        "Rare",
+        ""
+      ],
+      "displayCategories": [
+        "Rewards"
+      ]
+    },
+    "3339357685": {
+      "name": "Distortions Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "4288512789": {
+      "name": "Attunement",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Gear Attunement",
+        ""
+      ]
+    },
+    "3611756231": {
+      "name": "World Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "2472648659": {
+      "name": "Iron Banner Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "1066703997": {
+      "name": "Crucible Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "4007987977": {
+      "name": "Sparrow Racing League Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "3136842345": {
+      "name": "Trials of Osiris Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "760362358": {
+      "name": "Gambit Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "4035770216": {
+      "name": "Solo Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "1137601706": {
+      "name": "Fireteam Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "2266106659": {
+      "name": "Pinnacle Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "3923922331": {
+      "name": "Onslaught Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "2345012294": {
+      "name": "Arena Ops Attunement",
+      "subtitle": "",
+      "failureStrings": [
+        "Attunement already active"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "1054786807": {
+      "name": "Spider",
+      "subtitle": "Your Old Friend",
+      "failureStrings": [
+        "Requires completion of the \"Fellow Friend\" Triumph in the Renegades Seal to purchase. Permanently unlocked once purchased.",
+        "Already Acquired",
+        "",
+        "Requires completion of {var:368124200} Triumphs in Renegades.",
+        "Not Enough Space"
+      ],
+      "displayCategories": [
+        "Rewards",
+        "Special Orders",
+        "Renegade Abilities",
+        "",
+        "Abandoned Quests",
+        "Quests"
+      ]
+    },
+    "1499949918": {
+      "name": "Armorer Aghol",
+      "subtitle": "Totality Division Quartermaster",
+      "failureStrings": [
+        "",
+        "Requires Totality Division Reputation Rank 2",
+        "Requires Totality Division Reputation Rank 3",
+        "Requires Totality Division Reputation Rank 4",
+        "Requires Totality Division Reputation Rank 5",
+        "Requires Next Rank",
+        "Shipment arrives in {var:2797985687}d"
+      ],
+      "displayCategories": [
+        "Reputation Rewards",
+        "Renegade Abilities",
+        "Weekly Shipments",
+        "Help",
+        ""
+      ]
+    },
+    "1305220558": {
+      "name": "Mechanic Deoriks",
+      "subtitle": "Pikers Quartermaster",
+      "failureStrings": [
+        "",
+        "Requires Pikers Reputation Rank 2",
+        "Requires Pikers Reputation Rank 3",
+        "Requires Pikers Reputation Rank 4",
+        "Requires Pikers Reputation Rank 5",
+        "Requires Next Rank",
+        "Shipment arrives in {var:2797985687}d"
+      ],
+      "displayCategories": [
+        "Reputation Rewards",
+        "Renegade Abilities",
+        "Weekly Shipments",
+        "Help",
+        ""
+      ]
+    },
+    "1664442954": {
+      "name": "Reformancer Guzheng",
+      "subtitle": "T. Reformation Quartermaster",
+      "failureStrings": [
+        "",
+        "Requires Tharsis Reformation Rank 2",
+        "Requires Tharsis Reformation Reputation Rank 3",
+        "Requires Tharsis Reformation Reputation Rank 4",
+        "Requires Tharsis Reformation Reputation Rank 5",
+        "Requires Next Rank",
+        "Shipment arrives in {var:2797985687}d"
+      ],
+      "displayCategories": [
+        "Reputation Rewards",
+        "Renegade Abilities",
+        "Weekly Shipments",
+        "Help",
+        ""
+      ]
+    },
+    "993381886": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Archive"
+      ]
+    },
+    "1994053016": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Weekly Offerings",
+        "Synthweave Templates"
+      ]
+    },
+    "3704609633": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Synthweave Templates"
+      ]
+    },
+    "1153491246": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "",
+        "Featured",
+        "Featured",
+        "Featured",
+        "Featured",
+        "Featured",
+        "Featured",
+        "Featured"
+      ]
+    },
+    "2924135972": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Seasonal Offerings"
+      ]
+    },
+    "50228367": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "All Items Acquired"
+      ],
+      "displayCategories": [
+        "Bright Engram Decryption",
+        "Focused Accessory Engrams",
+        "Focused Flair Engrams",
+        "Focused Hunter Ornament Engrams",
+        "Focused Titan Ornament Engrams",
+        "Focused Warlock Ornament Engrams",
+        "Focused Event Engrams",
+        "Focused Armor Ornament Engrams"
+      ]
+    },
+    "53711194": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account",
+        "",
+        "Requires \"Praxic's Path\" Quest Completion"
+      ],
+      "displayCategories": [
+        "Legends"
+      ]
+    },
+    "272996357": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        "Expansions"
+      ]
+    },
+    "3445703438": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "3358239265": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "1400187966": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "2739911710": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "4228941413": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "249262409": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "2168194999": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "2031393824": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "3118972542": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "3702989297": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "4020265966": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "1105106638": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "2184482416": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "1446296883": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "2041776156": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "213864513": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Already Purchased on Account"
+      ],
+      "displayCategories": [
+        ""
+      ]
+    },
+    "4195846091": {
+      "name": "Arms Week Focusing",
+      "subtitle": "Use Combat Telemetry to acquire your choice of Arms Week gear!",
+      "failureStrings": [
+        "Requires Guardian Rank 5",
+        ""
+      ],
+      "displayCategories": [
+        "Ada's Workbench",
+        "Focused Decoding"
+      ]
+    },
+    "1420462601": {
+      "name": "Solar",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "2727390699": {
+      "name": "Solar",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "4095855400": {
+      "name": "Solar",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "511784434": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "4137400834": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "3547377374": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "3344881326": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "2747252909": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "3904045300": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2357427271": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "574872862": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Complete \"Learning Light\" to unlock."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3809168174": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "2578999354": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Complete \"Learning Light\" to unlock.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "3198105354": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "313845375": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "2085188184": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "3478784353": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "3146561831": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3895124535": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "903440291": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "1913609779": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "3728200412": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "862671345": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2975168334": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "3484865102": {
+      "name": "Arc",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "1480784244": {
+      "name": "Arc",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "3588941765": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Complete \"Learning Light\" to unlock."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3303483917": {
+      "name": "Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Abilities"
+      ]
+    },
+    "1749390897": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Complete \"Learning Light\" to unlock.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "1672606033": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "145159682": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "1292692259": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2840194832": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "2565786257": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "1429791273": {
+      "name": "Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Abilities"
+      ]
+    },
+    "3049065213": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "871887901": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "1677356040": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "1143379815": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "946015990": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "710977256": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3104830720": {
+      "name": "Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Abilities"
+      ]
+    },
+    "3947739156": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities.",
+        "Requires Guardian Rank 3"
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "311590836": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "2091720363": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "2382195382": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "2718734409": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        "",
+        "Meditate to receive new subclass abilities."
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "3529215660": {
+      "name": "Behemoth",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "1942263816": {
+      "name": "Revenant",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "2223896103": {
+      "name": "Shadebinder",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Abilities",
+        "Aspects & Fragments"
+      ]
+    },
+    "2634769701": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "667903501": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "998725389": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "1626995479": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "3743143700": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "46764309": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "183427272": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "84023067": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "1629506227": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "1806740915": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "1712713373": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "3360654976": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "1594205003": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "3053846308": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "2630013030": {
+      "name": "Aspects",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Aspects"
+      ]
+    },
+    "3409789310": {
+      "name": "Class Abilities",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Class Abilities"
+      ]
+    },
+    "1820924542": {
+      "name": "Fragments",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Fragments"
+      ]
+    },
+    "639852168": {
+      "name": "Grenades",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Grenades"
+      ]
+    },
+    "875061823": {
+      "name": "Melees",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Melees"
+      ]
+    },
+    "3194559894": {
+      "name": "Movement",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Movement"
+      ]
+    },
+    "1890828307": {
+      "name": "Supers",
+      "subtitle": "",
+      "failureStrings": [
+        ""
+      ],
+      "displayCategories": [
+        "Supers"
+      ]
+    },
+    "2595490586": {
+      "name": "Legacy Gear",
+      "subtitle": "",
+      "failureStrings": [
+        "You must finish your weekly Competitive Series matches to focus this weapon.",
+        "Out of weekly focuses. The higher you have ranked in the Season, the more you may focus.",
+        "You must finish your Placement Series matches to focus this weapon."
+      ],
+      "displayCategories": [
+        "Legacy Armor I",
+        "Legacy Armor II",
+        "Legacy Armor III",
+        "Legacy Armor IV",
+        "Legacy Armor V",
+        "Weapons",
+        "Arcite's Keepsakes"
+      ]
+    },
+    "892981972": {
+      "name": "Armor",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Arcite's Keepsakes",
+        "Triumphal Anthem",
+        "Wild Anthem Suit",
+        "Disaster Corps Suit",
+        "Last Discipline Suit"
+      ]
+    },
+    "3459454558": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Arcite's Keepsakes",
+        "Actively Dropped Gear",
+        "Vendor Exclusive Gear"
+      ]
+    },
+    "103028516": {
+      "name": "Armor",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Armor"
+      ]
+    },
+    "1447397853": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Actively Dropped Gear",
+        "Vendor Exclusive Gear"
+      ]
+    },
+    "2906014866": {
+      "name": "Legacy Gear",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Legacy Weapons",
+        "Legacy Armor I",
+        "Legacy Armor II",
+        "Legacy Armor III",
+        "Legacy Armor IV",
+        "Legacy Armor V",
+        "Legacy Armor VI",
+        "Legacy Armor VII",
+        "Legacy Armor VIII"
+      ]
+    },
+    "3444362755": {
+      "name": "Legacy Gear",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Legacy Vanguard Ops Weapons",
+        "Legacy Nightfall Weapons",
+        "Legacy Armor I",
+        "Legacy Armor II",
+        "Legacy Armor III",
+        "Legacy Armor IV",
+        "Legacy Armor V"
+      ]
+    },
+    "439609089": {
+      "name": "Armor",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Luminopotent Suit",
+        "Ferropotent Suit",
+        "Smoke Jumper Suit",
+        "Techsec Suit",
+        "Eutechnology Suit",
+        "Swordmaster's Suit",
+        "Bushido Suit"
+      ]
+    },
+    "3756955867": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Actively Dropped Gear (Fireteam Ops)",
+        "Vendor Exclusive Gear (Fireteam Ops)",
+        "Actively Dropped Gear (Pinnacle Ops)",
+        "Vendor Exclusive Gear (Pinnacle Ops)",
+        "Actively Dropped Gear (Arena Ops)",
+        "Actively Dropped Gear (Solo Ops)"
+      ]
+    },
+    "4140351452": {
+      "name": "Legacy Gear",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Legacy Armor I",
+        "Legacy Armor II",
+        "Legacy Armor III",
+        "Legacy Armor IV",
+        "Legacy Armor V"
+      ]
+    },
+    "1237018236": {
+      "name": "Armor",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Cruel Electrum Suit",
+        "New Demotic Suit",
+        "Twofold Crown Suit"
+      ]
+    },
+    "142095858": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Actively Dropped Gear",
+        "Vendor Exclusive Gear"
+      ]
+    },
+    "3388267042": {
+      "name": "Focused Decoding",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Weapons",
+        "Armor"
+      ]
+    },
+    "2672927612": {
+      "name": "Legacy Gear",
+      "subtitle": "",
+      "failureStrings": [],
+      "displayCategories": [
+        "Weapons",
+        "Legacy Armor I",
+        "Legacy Armor II",
+        "Legacy Armor III",
+        "Legacy Armor IV",
+        "Legacy Armor V",
+        "Legacy Armor VI",
+        "Legacy Armor VII",
+        "Legacy Armor VIII"
+      ]
+    },
+    "3195172492": {
+      "name": "Armor",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Featured Armor",
+        "Iron Battalion Suit",
+        "Iron Panoply Suit"
+      ]
+    },
+    "3013461870": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Actively Dropped Gear",
+        "Vendor Exclusive Gear"
+      ]
+    },
+    "2484291326": {
+      "name": "Weapons",
+      "subtitle": "",
+      "failureStrings": [
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Actively Dropped Gear",
+        "Vendor Exclusive Gear"
+      ]
+    },
+    "1248953136": {
+      "name": "Focused Decoding",
+      "subtitle": "",
+      "failureStrings": [
+        "This item is not available today. Please return another day.",
+        "Requires Destiny 2: Forsaken Pack",
+        "Requires Destiny 2: Shadowkeep",
+        "All items in this engram must be unlocked in Collections to be able to purchase.",
+        "Requires Destiny 2: Beyond Light",
+        "Requires Destiny 2: The Witch Queen",
+        "Requires Destiny 2: Lightfall",
+        "Requires Destiny 2: The Final Shape",
+        "Unlock this item in Collections to purchase",
+        ""
+      ],
+      "displayCategories": [
+        "Daily Decryption Deal",
+        "Advanced Decryption",
+        "Precision Decryption",
+        "Precision Decryption",
+        "Precision Decryption",
+        "Novel Decryption",
+        "Novel Decryption",
+        "Novel Decryption"
+      ]
+    },
+    "444807002": {
+      "name": "Focused Decoding",
+      "subtitle": "Your Light in Dark Times",
+      "failureStrings": [
+        "Requires Destiny 2: The Final Shape",
+        "Unlock this item in Collections to purchase"
+      ],
+      "displayCategories": [
+        "Pale Heart Weapon Focusing",
+        "Pale Heart Armor Focusing"
+      ]
+    },
+    "1670274555": {
+      "name": "Evidence Board",
+      "subtitle": "Investigatory Apparatus",
+      "failureStrings": [
+        "Requires Destiny 2: The Witch Queen",
+        "Requires completion of all Evidence Board reports.",
+        "Requires completion of the \"Report: RESONANCE-COMP\" quest.",
+        "Requires completion of the \"Report: RESONANCE-COMP\" quest.",
+        "Requires completion of the \"Report: RESONANCE-COMP\" quest.",
+        "Requires completion of the \"Report: RESONANCE-COMP\" quest.",
+        "Requires completion of the \"Report: RESONANCE-COMP\" quest.",
+        "Requires further progress in The Witch Queen campaign",
+        "Requires completion of \"The Spring of Power\" quest.",
+        "Requires completion of the \"Trust Goes Both Ways\" quest.",
+        "Requires access to weekly missions.",
+        "Requires completion of a yet to be known activity."
+      ],
+      "displayCategories": [
+        "Hidden Reports",
+        ""
+      ]
+    },
+    "3352059696": {
+      "name": "Micah's Conduit",
+      "subtitle": "Lost Ghost Analytics",
+      "failureStrings": [
+        "Requires Destiny 2: The Final Shape",
+        "Check back later. Micah-10 is gathering further locational telemetry\u2026"
+      ],
+      "displayCategories": [
+        "The Final Days",
+        "",
+        "Abandoned Quests",
+        "Lost Ghosts"
       ]
     }
   }
