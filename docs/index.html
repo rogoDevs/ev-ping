@@ -17,7 +17,6 @@
       --bd: #67e8f9;
       --silver: #cbd5e1;
       --accent: #38bdf8;
-      --owned: #4ade80;
     }
     * { box-sizing: border-box; }
     body {
@@ -127,6 +126,15 @@
       flex-direction: column;
       gap: 10px;
     }
+    .empty-msg {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 14px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
     .card {
       display: flex;
       align-items: center;
@@ -153,22 +161,6 @@
       border-radius: 8px;
       background: #0b0e14;
       object-fit: cover;
-    }
-    .tick {
-      position: absolute;
-      bottom: -4px;
-      right: -4px;
-      background: #14532d;
-      color: var(--owned);
-      border: 1px solid var(--owned);
-      border-radius: 999px;
-      width: 22px;
-      height: 22px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.78rem;
-      font-weight: 700;
     }
     .info { flex: 1; min-width: 0; }
     .name {
@@ -243,7 +235,7 @@
     </select>
 
     <label class="toggle-row">
-      <span>Show already owned items (shaded with ✓)</span>
+      <span>Show already owned items (shaded out)</span>
       <input type="checkbox" id="showOwnedToggle" checked />
     </label>
   </section>
@@ -255,7 +247,7 @@
   <main class="grid" id="itemGrid"></main>
 
   <script>
-    const PREFS_KEY = "ev_ping_prefs_v2";
+    const PREFS_KEY = "ev_ping_prefs_v3";
     const GROUP_ORDER = [
       "Shaders",
       "Armor & Ornaments",
@@ -298,6 +290,9 @@
         type.includes("chest") ||
         type.includes("leg") ||
         type.includes("class item") ||
+        type.includes("mark") ||
+        type.includes("cloak") ||
+        type.includes("bond") ||
         type.includes("universal ornament") ||
         type.includes("armor")
       ) {
@@ -322,12 +317,18 @@
       return "Other";
     }
 
+    function setSelectSafely(selectEl, value) {
+      if (!value) return;
+      const exists = Array.from(selectEl.options).some(opt => opt.value === value);
+      selectEl.value = exists ? value : "ALL";
+    }
+
     function loadPrefs() {
       try {
         const saved = JSON.parse(localStorage.getItem(PREFS_KEY) || "{}");
-        if (saved.type) els.type.value = saved.type;
-        if (saved.currency) els.currency.value = saved.currency;
-        if (saved.classType) els.classType.value = saved.classType;
+        setSelectSafely(els.type, saved.type);
+        setSelectSafely(els.currency, saved.currency);
+        setSelectSafely(els.classType, saved.classType);
         if (typeof saved.showOwned === "boolean") els.showOwned.checked = saved.showOwned;
       } catch (_) {}
     }
@@ -344,10 +345,10 @@
     function render() {
       savePrefs();
       const q = els.search.value.trim().toLowerCase();
-      const grp = els.type.value;
-      const curr = els.currency.value;
-      const cls = els.classType.value;
-      const cat = els.category.value;
+      const grp = els.type.value || "ALL";
+      const curr = els.currency.value || "ALL";
+      const cls = els.classType.value || "ALL";
+      const cat = els.category.value || "ALL";
       const showOwned = els.showOwned.checked;
 
       const filtered = allItems.filter(item => {
@@ -361,13 +362,17 @@
       });
 
       const unownedCount = filtered.filter(i => !i.owned).length;
-      els.stats.textContent = `Showing ${filtered.length} items (${unownedCount} unowned)`;
+      els.stats.textContent = `Showing ${filtered.length} of ${allItems.length} items (${unownedCount} unowned)`;
+
+      if (filtered.length === 0) {
+        els.grid.innerHTML = `<div class="empty-msg">No items match your current filters. Tap <strong>Reset Filters</strong> above to show all items.</div>`;
+        return;
+      }
 
       els.grid.innerHTML = filtered.map(item => `
         <article class="card ${item.owned ? "owned" : ""}">
           <div class="icon-wrap">
             <img src="${item.icon || ""}" alt="" loading="lazy" />
-            ${item.owned ? '<span class="tick" title="Already Owned">✓</span>' : ""}
           </div>
           <div class="info">
             <div class="name">${item.name}</div>
@@ -383,6 +388,7 @@
 
     async function init() {
       const res = await fetch(`./eververse.json?t=${Date.now()}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       els.updated.textContent = `Updated ${data.updatedAt}`;
 
@@ -413,12 +419,10 @@
       const counts = {};
       allItems.forEach(i => { counts[i.itemGroup] = (counts[i.itemGroup] || 0) + 1; });
       GROUP_ORDER.forEach(groupName => {
-        if (counts[groupName]) {
-          const opt = document.createElement("option");
-          opt.value = groupName;
-          opt.textContent = `${groupName} (${counts[groupName]})`;
-          els.type.appendChild(opt);
-        }
+        const opt = document.createElement("option");
+        opt.value = groupName;
+        opt.textContent = `${groupName} (${counts[groupName] || 0})`;
+        els.type.appendChild(opt);
       });
 
       const categories = [...new Set(allItems.map(i => i.category))];
@@ -447,8 +451,9 @@
       render();
     }
 
-    init().catch(() => {
-      els.updated.textContent = "Waiting for first sync...";
+    init().catch(err => {
+      els.updated.textContent = "Sync error";
+      els.grid.innerHTML = `<div class="empty-msg">Could not load store data (${err.message}). Try running the GitHub Action workflow.</div>`;
     });
   </script>
 </body>
