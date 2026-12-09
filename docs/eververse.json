@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 18:03 UTC",
+  "updatedAt": "2026-12-09 18:29 UTC",
   "currencies": {
     "Bright Dust": 238,
     "Silver": 0
@@ -982,47 +982,11 @@
       "owned": false
     },
     {
-      "hash": 3343094239,
-      "name": "Archangel's Might",
-      "itemType": "Ship",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/876b49459c6555cd804fc8f7a2d74d3b.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 2000,
-      "owned": false
-    },
-    {
-      "hash": 3344861342,
-      "name": "Brumal Dawn",
-      "itemType": "Weapon Ornament",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/6219c54f7e92e4e528543c979bff2c9d.jpg",
-      "description": "Equip this weapon ornament to change the appearance of Hard Light. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1250,
-      "owned": false
-    },
-    {
-      "hash": 2579031865,
-      "name": "Calliope's Lullaby",
-      "itemType": "Hunter Ornament",
-      "classType": "Hunter",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/91c2aa0d769fe8e33040d9f962bc6768.jpg",
-      "description": "Equip this ornament to change the appearance of Orpheus Rig. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
-      "owned": false
-    },
-    {
-      "hash": 2493836484,
-      "name": "Crystalline Breakout",
+      "hash": 3592198503,
+      "name": "Baroque Entrance",
       "itemType": "Transmat Effect",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/708cca6c43aba926e9c02208d0b8a2d1.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f7ed83585e61cdf7cec28ec7c20f936c.jpg",
       "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -1030,47 +994,11 @@
       "owned": false
     },
     {
-      "hash": 4086371997,
-      "name": "Devrim's Day Off",
-      "itemType": "Shader",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/c5d600d931febe7f7cd29e23774a1a6a.jpg",
-      "description": "Equip this shader to change the color of your gear.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 300,
-      "owned": false
-    },
-    {
-      "hash": 2640516757,
-      "name": "Golden Finial",
-      "itemType": "Vehicle",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/4f429c2d9a63f467dca29edd584e0822.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 2500,
-      "owned": false
-    },
-    {
-      "hash": 2774782769,
-      "name": "Howling Blizzard",
-      "itemType": "Transmat Effect",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/5eace913e23181c5ad840a4a6a2f0040.jpg",
-      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 450,
-      "owned": false
-    },
-    {
-      "hash": 2012043037,
-      "name": "Metropolis Shell",
+      "hash": 3161505825,
+      "name": "Dreamer's Shell",
       "itemType": "Ghost Shell",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/956de091c7369877184f5bc79125a530.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1c059b9f2230020c3f1ad812636cbfad.jpg",
       "description": "",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -1078,23 +1006,83 @@
       "owned": false
     },
     {
-      "hash": 4025877495,
-      "name": "Network Purrotocol",
-      "itemType": "Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/293f58acd5319a16bfe20b055a6b9e46.jpg",
-      "description": "",
+      "hash": 291384463,
+      "name": "Efficient Pursuit",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b4ac4fb44aff246ae40bdcd0f266c1f3.jpg",
+      "description": "Equip this armor ornament to change the appearance of Swarmers.",
       "category": "Featured",
       "currency": "Bright Dust",
-      "cost": 3250,
+      "cost": 1500,
       "owned": false
     },
     {
-      "hash": 1394633595,
-      "name": "Stepped In It",
+      "hash": 2950397668,
+      "name": "Europan Scout Visor",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4aa97fcfe734248e44c1383dd8a27bd6.jpg",
+      "description": "Equip this armor ornament to change the appearance of Cyrtarachne's Facade.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1500,
+      "owned": false
+    },
+    {
+      "hash": 1412750098,
+      "name": "Friendly Flowers",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/472e8f37cc87ab3a2532ca1c69d07bc2.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 4250,
+      "owned": false
+    },
+    {
+      "hash": 3351378133,
+      "name": "Guardian Green",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3cec739c4cbc5fc1828ace28bdf9a24d.jpg",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 150,
+      "owned": false
+    },
+    {
+      "hash": 2493836485,
+      "name": "Highly Commendable",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7de6844528da2947b6b267465fa4808d.jpg",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 450,
+      "owned": false
+    },
+    {
+      "hash": 30703745,
+      "name": "Lantern of Remembrance",
       "itemType": "Emote",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0000b86043e5bd5672550972986e065.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fd061743a9ed3a1ed9c21e1146c99729.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 700,
+      "owned": false
+    },
+    {
+      "hash": 991204036,
+      "name": "Make It Stop",
+      "itemType": "Emote",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3bfa8a5971739cc0a3cbbfc42374c394.jpg",
       "description": "",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -1102,27 +1090,51 @@
       "owned": false
     },
     {
-      "hash": 475012491,
-      "name": "The Want of Lies and Wishes",
-      "itemType": "Warlock Ornament",
-      "classType": "Warlock",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/81e9edbf2b5094bf9573eadf2b40f02f.jpg",
-      "description": "Equip this ornament to change the appearance of Skull of Dire Ahamkara. Once you get an ornament, it's unlocked for all characters on your account.",
+      "hash": 1033559059,
+      "name": "Reticule Lock",
+      "itemType": "Titan Ornament",
+      "classType": "Titan",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/771897e5b802d7ca66ef29df8b41d26a.jpg",
+      "description": "Equip this armor ornament to change the appearance of Abeyant Leap.",
       "category": "Featured",
       "currency": "Bright Dust",
       "cost": 1500,
       "owned": false
     },
     {
-      "hash": 1538938256,
-      "name": "Tricorn Projection",
+      "hash": 1966562412,
+      "name": "Retrofitted Roadster",
+      "itemType": "Ship",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d1f5af579be1ba992b7ea13ddf286006.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 2000,
+      "owned": false
+    },
+    {
+      "hash": 1821549984,
+      "name": "Sand Castle Projection",
       "itemType": "Ghost Projection",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/df9905e8ec8ad4fa3131b7081de5702d.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e9cccaafcaa5cfb835b30699987f3794.jpg",
       "description": "Equip this item to change your Ghost's projection.",
       "category": "Featured",
       "currency": "Bright Dust",
       "cost": 1500,
+      "owned": false
+    },
+    {
+      "hash": 4087530287,
+      "name": "The Necrobeast",
+      "itemType": "Vehicle",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0c070da2f37c74fb18d633fe1fc18b47.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 2500,
       "owned": false
     },
     {
@@ -1426,11 +1438,23 @@
       "owned": false
     },
     {
-      "hash": 1087971716,
-      "name": "Cruelty Song",
+      "hash": 2609637836,
+      "name": "Chainripper",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/de0943862e732e0be507edc1351ba296.jpg",
+      "description": "Equip this weapon ornament to change the appearance of Monte Carlo. Once you get an ornament, it's unlocked for all characters on your account.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 1250,
+      "owned": true
+    },
+    {
+      "hash": 3818755495,
+      "name": "Chitin Slate",
       "itemType": "Shader",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/9afc83df43a5bbbebe2509454dffe35e.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a340ca66aa13929f79aa3edb11e89305.jpg",
       "description": "Equip this shader to change the color of your gear.",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -1438,47 +1462,11 @@
       "owned": true
     },
     {
-      "hash": 3786758103,
-      "name": "Embodiment of the Warbeast",
-      "itemType": "Titan Ornament",
-      "classType": "Titan",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/4f893309985869cdfca5e534c88650a1.jpg",
-      "description": "Equip this ornament to change the appearance of Doom Fang Pauldron. Once you get an ornament, it's unlocked for all characters on your account.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 1500,
-      "owned": true
-    },
-    {
-      "hash": 240371989,
-      "name": "Grooving",
-      "itemType": "Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/3cde3a6af3efc49e61dc7bd815fa6e6f.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 700,
-      "owned": true
-    },
-    {
-      "hash": 3951356826,
-      "name": "Harpy's Cry",
-      "itemType": "Transmat Effect",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/8b450e6732b507840fe8ee7f34cc0f41.jpg",
-      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
-      "category": "Featured",
-      "currency": "Bright Dust",
-      "cost": 450,
-      "owned": true
-    },
-    {
-      "hash": 3818755492,
-      "name": "Oiled Gunmetal",
+      "hash": 2752635126,
+      "name": "Lustrous Allure",
       "itemType": "Shader",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/d09a74b33062019a5d9afa023fbbd2f5.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1eb45e9bbf49ca698510d31b1af62575.jpg",
       "description": "Equip this shader to change the color of your gear.",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -1486,11 +1474,23 @@
       "owned": true
     },
     {
-      "hash": 4103741400,
-      "name": "Tyrian Abyss",
+      "hash": 2721907667,
+      "name": "Noble Rime",
       "itemType": "Shader",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/bed8cb77504a3c61edcaa357cabe04e3.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f57669713a7992fc5d2b53105ce59d67.jpg",
+      "description": "Apply this shader to change the color of your gear.",
+      "category": "Featured",
+      "currency": "Bright Dust",
+      "cost": 300,
+      "owned": true
+    },
+    {
+      "hash": 2857291464,
+      "name": "Roller Rink",
+      "itemType": "Shader",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0aa685d63b2b6d8872c48933de7540a0.jpg",
       "description": "Equip this shader to change the color of your gear.",
       "category": "Featured",
       "currency": "Bright Dust",
@@ -3766,6 +3766,18 @@
       "owned": false
     },
     {
+      "hash": 1395929128,
+      "name": "Clock Cleaner",
+      "itemType": "Finisher",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f9f1a8d9556bce10e52d69c701eac32f.jpg",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 800,
+      "owned": false
+    },
+    {
       "hash": 3383226112,
       "name": "Cnidoblasters",
       "itemType": "Hunter Ornament",
@@ -3787,18 +3799,6 @@
       "category": "Featured",
       "currency": "Silver",
       "cost": 600,
-      "owned": false
-    },
-    {
-      "hash": 2736703249,
-      "name": "Coach Dance",
-      "itemType": "Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/80511a01f5bda344dd44fd0934f208e3.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 500,
       "owned": false
     },
     {
@@ -3826,15 +3826,15 @@
       "owned": false
     },
     {
-      "hash": 2862488833,
-      "name": "Dig Sight",
-      "itemType": "Vehicle",
+      "hash": 928070392,
+      "name": "Give Me a \"G\"",
+      "itemType": "Multiplayer Emote",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/a206b4de39f260bfa4ce194d14fdabbc.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/005cacbf8c5eb641ddb8db3fd42b9482.jpg",
       "description": "",
       "category": "Featured",
       "currency": "Silver",
-      "cost": 800,
+      "cost": 1200,
       "owned": false
     },
     {
@@ -3862,39 +3862,15 @@
       "owned": false
     },
     {
-      "hash": 443190220,
-      "name": "Gyro Shell",
-      "itemType": "Ghost Shell",
+      "hash": 695820638,
+      "name": "In the Bag",
+      "itemType": "Emote",
       "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/cb35793b7a76ae2689c521c6269c5ce4.jpg",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/67f887a52a0e64922b57bec28d663d33.jpg",
       "description": "",
       "category": "Featured",
       "currency": "Silver",
-      "cost": 600,
-      "owned": false
-    },
-    {
-      "hash": 3143740107,
-      "name": "Knighting Ceremony",
-      "itemType": "Multiplayer Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/6d801716cd3d22b62b4fb1870bd88e6f.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 1200,
-      "owned": false
-    },
-    {
-      "hash": 1326263071,
-      "name": "Prometheus OSP",
-      "itemType": "Ship",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/b369dacf6517a79afecd5fdc3093bf24.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 800,
+      "cost": 500,
       "owned": false
     },
     {
@@ -3934,18 +3910,6 @@
       "owned": false
     },
     {
-      "hash": 1045929536,
-      "name": "Salty",
-      "itemType": "Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/51290ebbaffdf5557ae6d3af0da0b5d4.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 1000,
-      "owned": false
-    },
-    {
       "hash": 3093512465,
       "name": "Scaleflitter",
       "itemType": "Vehicle",
@@ -3955,18 +3919,6 @@
       "category": "Featured",
       "currency": "Silver",
       "cost": 1200,
-      "owned": false
-    },
-    {
-      "hash": 3665594271,
-      "name": "Spell of Abolition",
-      "itemType": "Emote",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/e9e9fc8a83fe7cf51374a37ee9fd0946.jpg",
-      "description": "",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 500,
       "owned": false
     },
     {
@@ -3982,18 +3934,6 @@
       "owned": false
     },
     {
-      "hash": 3900456246,
-      "name": "Stone-Cold Smash",
-      "itemType": "Finisher",
-      "classType": "All Classes",
-      "icon": "https://www.bungie.net/common/destiny2_content/icons/3dc8b83262bba787af2d393c1b0b1640.jpg",
-      "description": "[Finisher]  : Finish critically wounded combatants.",
-      "category": "Featured",
-      "currency": "Silver",
-      "cost": 800,
-      "owned": false
-    },
-    {
       "hash": 1689076488,
       "name": "Technocracy Skimmer Pack",
       "itemType": "Eververse Item",
@@ -4003,6 +3943,18 @@
       "category": "Featured",
       "currency": "Free",
       "cost": 0,
+      "owned": false
+    },
+    {
+      "hash": 3587167050,
+      "name": "Undefeated",
+      "itemType": "Vehicle",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/80a8dc19e04621121da4c7eed3858ffc.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 800,
       "owned": false
     },
     {
@@ -4051,6 +4003,18 @@
       "category": "Featured",
       "currency": "Silver",
       "cost": 600,
+      "owned": false
+    },
+    {
+      "hash": 1966562415,
+      "name": "Wings of the Firebird",
+      "itemType": "Ship",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3e7b3feb4f77900c13e990476281fa79.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 800,
       "owned": false
     },
     {
@@ -8266,6 +8230,18 @@
       "owned": true
     },
     {
+      "hash": 3705925878,
+      "name": "Aoki/Faas Shell",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/586620cc138ccaaed2f1abc7358cc49b.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 0,
+      "owned": true
+    },
+    {
       "hash": 873063440,
       "name": "Beautiful Delivery",
       "itemType": "Titan Ornament",
@@ -8275,6 +8251,30 @@
       "category": "Featured",
       "currency": "Silver",
       "cost": 600,
+      "owned": true
+    },
+    {
+      "hash": 1349950529,
+      "name": "Hatchling Huddle",
+      "itemType": "Emote",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7e07ee561ea13f8620b11db6f1a19474.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 0,
+      "owned": true
+    },
+    {
+      "hash": 1927858591,
+      "name": "Persevering Dance",
+      "itemType": "Emote",
+      "classType": "All Classes",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/df82da855be21a52e39175ea99d685ff.jpg",
+      "description": "",
+      "category": "Featured",
+      "currency": "Silver",
+      "cost": 0,
       "owned": true
     },
     {

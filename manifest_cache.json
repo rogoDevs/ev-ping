@@ -4731,6 +4731,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/81e9edbf2b5094bf9573eadf2b40f02f.jpg",
       "itemType": "Warlock Ornament",
       "classType": "Warlock"
+    },
+    "1349950529": {
+      "name": "Hatchling Huddle",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7e07ee561ea13f8620b11db6f1a19474.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "928070392": {
+      "name": "Give Me a \"G\"",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/005cacbf8c5eb641ddb8db3fd42b9482.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3705925878": {
+      "name": "Aoki/Faas Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/586620cc138ccaaed2f1abc7358cc49b.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1966562415": {
+      "name": "Wings of the Firebird",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3e7b3feb4f77900c13e990476281fa79.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3587167050": {
+      "name": "Undefeated",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/80a8dc19e04621121da4c7eed3858ffc.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "695820638": {
+      "name": "In the Bag",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/67f887a52a0e64922b57bec28d663d33.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1927858591": {
+      "name": "Persevering Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/df82da855be21a52e39175ea99d685ff.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1395929128": {
+      "name": "Clock Cleaner",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f9f1a8d9556bce10e52d69c701eac32f.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1412750098": {
+      "name": "Friendly Flowers",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/472e8f37cc87ab3a2532ca1c69d07bc2.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3161505825": {
+      "name": "Dreamer's Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1c059b9f2230020c3f1ad812636cbfad.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1966562412": {
+      "name": "Retrofitted Roadster",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d1f5af579be1ba992b7ea13ddf286006.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4087530287": {
+      "name": "The Necrobeast",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0c070da2f37c74fb18d633fe1fc18b47.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "30703745": {
+      "name": "Lantern of Remembrance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fd061743a9ed3a1ed9c21e1146c99729.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "991204036": {
+      "name": "Make It Stop",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3bfa8a5971739cc0a3cbbfc42374c394.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1821549984": {
+      "name": "Sand Castle Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e9cccaafcaa5cfb835b30699987f3794.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "2857291464": {
+      "name": "Roller Rink",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0aa685d63b2b6d8872c48933de7540a0.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2752635126": {
+      "name": "Lustrous Allure",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1eb45e9bbf49ca698510d31b1af62575.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2721907667": {
+      "name": "Noble Rime",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f57669713a7992fc5d2b53105ce59d67.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3818755495": {
+      "name": "Chitin Slate",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a340ca66aa13929f79aa3edb11e89305.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2493836485": {
+      "name": "Highly Commendable",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7de6844528da2947b6b267465fa4808d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3592198503": {
+      "name": "Baroque Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f7ed83585e61cdf7cec28ec7c20f936c.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3351378133": {
+      "name": "Guardian Green",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3cec739c4cbc5fc1828ace28bdf9a24d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
