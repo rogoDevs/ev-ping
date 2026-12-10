@@ -4885,6 +4885,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/3cec739c4cbc5fc1828ace28bdf9a24d.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "1332836182": {
+      "name": "Unbridled Enthusiasm",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bfea05142d4121c9bd2d01988556351a.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "286098607": {
+      "name": "Ladylike Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/eda61ce4616ce569bacbd63270418053.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1721185807": {
+      "name": "Infected Seeker",
+      "description": "By the time you've seen it, it's already too late.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e8a43fb58acf49b3f654c7d45ff1eb30.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "8364900": {
+      "name": "BST-77 Containment Transport",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/50e042fd0ea9f1be4685bf556652d2c9.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "4140529506": {
+      "name": "Water Balloon",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/35f17aaff3e6e44ad897aa8d222dd5b8.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1482931023": {
+      "name": "Hip Bump",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b27b440507c6bb1532899c28d58d2986.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2842683239": {
+      "name": "Snow Throw",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b43b8da6c288fb1ae0c08960131547f3.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "4115107119": {
+      "name": "Packmaster's Command",
+      "description": "Equip this weapon ornament to change the appearance of Lord of Wolves. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0788f130f6eca2ee81fc832b79617935.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1863732222": {
+      "name": "Trick or Trio",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0e8a0470692e20e956180ba154d3a771.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3806521911": {
+      "name": "Lunar Lagomorph Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4b8c2ca6c23749102f40f630c1bf7f0d.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1961738951": {
+      "name": "The Racehorse",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b58189f99220e97f89151445253f72ee.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "1439378679": {
+      "name": "Atlas Runner",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cd5ac0cf364e25714667c533b7a51b9b.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2319580354": {
+      "name": "Puck Drill",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7ce8f6c55f1f14beac667e74f1e12055.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3696163951": {
+      "name": "Bashing Pumpkins",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/40e461c774e62c3a409f977f160f4fba.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2062815066": {
+      "name": "Daito Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ffadc16a5114839faa5588c83742de42.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3078369201": {
+      "name": "Bioluminesce",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/58be916f4567cd919eecad7a04108ee4.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3097902843": {
+      "name": "Shifting Crossphase",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/41627c8b50852a41b26a2e116303747d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "418753773": {
+      "name": "Reanimated Verve",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/453df4dbb3cc9b39ab976af83fe09a96.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2815102892": {
+      "name": "Forty-Four Steel",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3904b517642565236ed6e3cba4575476.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2353828567": {
+      "name": "Chrysallis Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1b4cfcabf0570637894ae77267576d3e.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3951356827": {
+      "name": "Blind Clutch",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7fb1767d1467234a88502a3afa3f622d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2774782768": {
+      "name": "Shower of Gifts",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5e3469d2d031aa9bfc0089d169a0197d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
