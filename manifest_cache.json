@@ -5039,6 +5039,167 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/5e3469d2d031aa9bfc0089d169a0197d.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "1899449533": {
+      "name": "Good Computing",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d026ba93a582572682831b857705c569.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4210150840": {
+      "name": "Let Me Investigate",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/262a508a2487118a886f78181a4ba6a0.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2990668488": {
+      "name": "Nutcracker Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/037760747cca83cde59c0553c0f4f928.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "489224278": {
+      "name": "Aoki/Faas SL-65",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/77ceec22f09f57ad8b37511980c7103f.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3725889198": {
+      "name": "Sweeper Simulant",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8f0a10019cade75d8ae0bcc9a0f21658.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2651704748": {
+      "name": "Flight Feet",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/be4aaf841d7acc290ff3a86485e194ca.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "171748061": {
+      "name": "Summoning Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bec836e7d720de67776088f6de8e25c0.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2167929971": {
+      "name": "Set and Spike",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/266e206f82bca204cff66e7d9084c406.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2760478958": {
+      "name": "Book of the Dead",
+      "description": "Equip this Weapon Ornament to change the appearance of Vigilance Wing.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ef62a91c3048052a2421938595d4fdf8.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3771412616": {
+      "name": "Ferry Me, Kharon",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/313ed8e771fdb841dbfc974374d61031.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "217626591": {
+      "name": "Cabana Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ecaedb987108aed0d68ef2f6084b7a67.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "965145933": {
+      "name": "Partition Recoil",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e31edf853ce0b8539ec4ed4424dcab30.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "807458181": {
+      "name": "Hastilude",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b066804500d0f53d4d6a1e631763ee16.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3470431947": {
+      "name": "Weightlifter",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/491909b0094dba57e194f2e76386cae4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2629907242": {
+      "name": "Swagger March",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f41abb297f485e55bad19908b8fdaae3.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3957254719": {
+      "name": "Mouthwatering Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a321595953f53f9a2ac67c8b43f9c2c0.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "2857291469": {
+      "name": "Solid Slate",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/57a5aaa7e06a550b88d0a3834a78dc68.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3097902842": {
+      "name": "Crown of Vermin",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/02e3eda61317a5db6fe189ce572cd775.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "557384115": {
+      "name": "Mystophosphor",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a2fc9b32f7e8fbc4a7b6df74e6bb8a2.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1363705639": {
+      "name": "Royal Welcome",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e520a143e114c1ca8eb5a3c8f105fadf.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1367348577": {
+      "name": "Elemental Contestant Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/32c533d3f98ea1640d49ff3ef5e77f5e.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "971728597": {
+      "name": "Spring Fountain Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/436eae0e6b0500ba0ba881551ea92709.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2574262860": {
+      "name": "Arachnophile",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6cf65cf10083e5e41295e460d415f6d3.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
@@ -8302,6 +8463,45 @@
         "",
         "Abandoned Quests",
         "Lost Ghosts"
+      ]
+    },
+    "2190858386": {
+      "name": "X\u00fbr",
+      "subtitle": "Agent of the Nine",
+      "failureStrings": [
+        "Already Acquired",
+        "",
+        "Requires Destiny 2: Shadowkeep",
+        "Already Claimed This Week",
+        "Requires Destiny 2: Forsaken Pack",
+        "Requires Destiny 2: Beyond Light",
+        "Requires Destiny 2: The Witch Queen",
+        "Requires Destiny 2: Lightfall",
+        "Requires Destiny 2: The Final Shape",
+        "Unlock this item in Collections to purchase",
+        "Requires Next Rank",
+        "Requires Next Major Rank",
+        "Requires Rank 4",
+        "Requires Rank 7",
+        "Requires Rank 10",
+        "Requires Rank 13",
+        "Requires Rank 16",
+        "Requires Rank 16 Completed",
+        "Requires all previous rewards to be claimed",
+        "Not Enough Space",
+        "You already have an Exotic Cipher."
+      ],
+      "displayCategories": [
+        "Multivarious Strange Offers",
+        "Consumables",
+        "Exotic Weapons",
+        "More Strange Offers",
+        "Rank Rewards",
+        "X\u00fbr",
+        "An Old Friend",
+        "",
+        "Abandoned Quests",
+        "Exotic Ciphers"
       ]
     }
   }
