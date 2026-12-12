@@ -5200,6 +5200,188 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/6cf65cf10083e5e41295e460d415f6d3.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "852886749": {
+      "name": "Peace by the Water",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7c0fb8c3067a6c555fceec6d11f3d06e.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2054283378": {
+      "name": "Splish Splash",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fdb754a7c7a7950a7f9035444445230f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1106697451": {
+      "name": "Tyrant Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2ac2ea0dce6c70a3e8d454603b280b46.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3528646493": {
+      "name": "NS81 Reprisal Sprint",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ab9271f5d261498b26b3f4cc9139bb87.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2552460293": {
+      "name": "Joy of Dawning",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d56ca5863367a1c3f5ab3e28dfd6080d.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "695820637": {
+      "name": "Keep Up",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6f7ab2df6f3b83dd8a2df9431d6c9d7c.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "595406727": {
+      "name": "Something to Say",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/950891a33635efe1060f028b761e4666.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3263694991": {
+      "name": "Beam of Light",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c22eb2deb6c52fc71096dfea8c7aa1c4.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1021939295": {
+      "name": "Hypervelocity",
+      "description": "Equip this weapon ornament to change the appearance of Thunderlord. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2df9219e2c8dea2c0d39db5749abd3a5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1974045428": {
+      "name": "Thanatonaut's Peril",
+      "description": "Equip this ornament to change the appearance of Mask of the Quiet One. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8519b46254645aa5465711406d573eab.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "555593932": {
+      "name": "Sweetheart Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c809cf5ce95903c217d7a10745e1c0d1.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1649523398": {
+      "name": "Decadent Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/579f8366261f12d94f0aac40ddc0d66f.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2043847337": {
+      "name": "Cyclogenesis",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2dd349383c2818b5722db9006bac93d6.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2803630129": {
+      "name": "Wanderer's Wagon",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2278355722288916f08cb1cd5cf6a78e.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "392504592": {
+      "name": "Touchdown Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/26104846f2683a79a5c5273f7bdaa3b5.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "147146226": {
+      "name": "Dramatic Faint",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4fd157a6c0f27e68bde3baeba92629a3.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4149534916": {
+      "name": "Rasputin Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c3eeb64c5ecd935cbdc055071079889b.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "919688653": {
+      "name": "Archimedes Pine",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/327808ebe8987a28f0ab2dc7aed55897.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3214073080": {
+      "name": "Dawning \u00c9lan",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e1e340be1296e1482edb4b6a3657bb76.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1091411797": {
+      "name": "Justified Cobalt",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4eaaa5e843095fd33379a4217fae3600.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3328839467": {
+      "name": "Aniline Shock",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1a93e3516ed5c1359b8be9169dc02dec.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2420432880": {
+      "name": "Festive Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/83722ff76d0599399dce47b658d71120.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3951356825": {
+      "name": "Shattered Shrieker",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/18f1c5333c4ca4cf8b4e6ea2b4ebe2a4.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "4258704673": {
+      "name": "Vex Arrival",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/71a67991d2d1bbfd925f4d5551fef86d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "4192295468": {
+      "name": "Rigel Crossroads",
+      "description": "Equip this ornament to change the appearance of Graviton Forfeit. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cb668879564eb992c9ccb108f234bdc0.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "683894655": {
+      "name": "Matterflare",
+      "description": "Equip this ornament to change the appearance of Lunafaction Boots. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/604ff63e45b4fe4135a9e732b302e29e.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
