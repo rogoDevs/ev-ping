@@ -5536,6 +5536,181 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/cefadfd8dca65ca3dc0c68ab26e309a6.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "4025877490": {
+      "name": "I'm a Lumberjack",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5476d5bacfcfd5424e681c26dfa8ccc2.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1652440677": {
+      "name": "Cup of Tea",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9e616e989e8423cf4776741316c68a4e.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2991116200": {
+      "name": "Plush Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9d43bc0407cfa99ff968cd367f6a32d8.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2266588630": {
+      "name": "Rimskipper Sling",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8cc164dad12c3efc36fb1fcca9734ca7.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "968669762": {
+      "name": "Peppermint Condition",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/563a6e05c6006a912f71712d9d5804d8.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "86755843": {
+      "name": "Boulder Chase",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/709f74c8f67bad962e14f0b40178373f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2214129016": {
+      "name": "Future Hi-5",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/630e5ef5bfe5e906faf34666a2d61ccd.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "4184628733": {
+      "name": "Outlaw Diplomacy",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dfefebe9de943fa220776b1a80ca5b86.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "4074521886": {
+      "name": "Worldshaper",
+      "description": "Equip this weapon ornament to change the appearance of Izanagi's Burden. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0d996a58c6b9c4fe3ad26e77924829d1.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1180014202": {
+      "name": "Endless Loop",
+      "description": "Equip this ornament to change the appearance of ACD/0 Feedback Fence. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/46de288006bdeda6e310339eeb3615a8.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "2193035130": {
+      "name": "Titan's Command Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4a2a54704c84221a41941d2c84f6efe6.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3866405759": {
+      "name": "Impermeable Tanker",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/da821c00fa6ae43dcca364ecc7f61a28.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2803630134": {
+      "name": "Pragmat Powerhouse",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/21a74dc373e85dc8267b769e3db19f0f.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "225456309": {
+      "name": "Cool Down",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9f75394d9c0c93ea2ff32b092fbaa623.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1426914281": {
+      "name": "Aim and Fire",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/76dedfd7d30bea3383a22830574e56a4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1753939277": {
+      "name": "Splicer Gauntlet Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e85c51d7e89c321e6135aa118b1fe419.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3786806432": {
+      "name": "Inkblotter",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/879d7a6bd00e02c662be66fedae88ac6.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1930161381": {
+      "name": "Refined Revels",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2cfbe288725a73d21d12f7d4ff30ae76.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1869315389": {
+      "name": "Cursed Azure",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0d8c6fba6eeac8a015e9a7b68161d1e9.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1052553863": {
+      "name": "Crimson Passion",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d385599f6dabb91dfa4799022e173964.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1377026845": {
+      "name": "Phosphene Stimulus",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8684d6001f578973c6781e012f2d4426.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1556665148": {
+      "name": "Twin Snake Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/38337e89f23725885db287ff0330cfde.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013970": {
+      "name": "Ghost Green",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91ab8e60dba25953d92daeeb1cffa182.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3628276006": {
+      "name": "Thundergod",
+      "description": "Equip this ornament to change the appearance of Raiden Flux. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/489a65313bd2a61be8d9b290c31d56e5.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2140296014": {
+      "name": "Crown Joules",
+      "description": "Equip this ornament to change the appearance of Crown of Tempests. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/beb438abc66ff8396b94140326df7e20.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
