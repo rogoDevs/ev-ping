@@ -5711,6 +5711,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/beb438abc66ff8396b94140326df7e20.jpg",
       "itemType": "Warlock Ornament",
       "classType": "Warlock"
+    },
+    "1427413670": {
+      "name": "Kiddie Pool",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5958914c5e120c3c212966cf4584e1b8.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "28673365": {
+      "name": "Poultry Petting",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/05d1a2db031f9881361c58cf9b63f2d2.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3645474286": {
+      "name": "Interstellar Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b27d0109586d9d6e311397ff39a1ae29.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "249784434": {
+      "name": "Silverwing Kestrel",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/54ca470a1b7ba25843a16345b5083689.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2862488836": {
+      "name": "Unknown Lands Explorer",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c21f3f5ecaf0e2f166058eb7890b41cd.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1967918626": {
+      "name": "Scary Feet",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/33dfe9c97ecf6807f40b0c353cdbeba1.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3245326556": {
+      "name": "Infinity Cubes",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5c7f006d3e3f422d93724331a2834f82.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3137705395": {
+      "name": "Completely Trashed",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bda13a46ca75e61428c9e64749deef47.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2822855549": {
+      "name": "Quadcopter Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f863424d17b7ba29b1c817358a79e2d4.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "156845153": {
+      "name": "The Frontrunner",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e728c082536a471700ee3979ee53f3ee.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "8364898": {
+      "name": "Neon Scratch",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3ce3d67d3cef727561542e433b668794.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3578508560": {
+      "name": "Slow Jam",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8f3efea83e48239e1e694802c874bfdf.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "615678437": {
+      "name": "Improvised Hammer",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cf681e8894cf7bc018259c15cdfd3376.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2191694032": {
+      "name": "Snowfolk Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f731c6feb520a78c01ce7085720b404b.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "2857291465": {
+      "name": "Sakura",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8bb19f91f784991e1f03a0f2ef3fa353.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2355278665": {
+      "name": "Clinging Cobweb",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7fa795c52f80458c5db4c8132c23b6bb.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "261886690": {
+      "name": "Oiled Algae",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f4c6d78fd5d4df57b9114fdbaa03dbf9.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3906243543": {
+      "name": "Circadian Chill",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f3f334f221c3180cc076eaf8b619da8d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "707118595": {
+      "name": "Piled High",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/af5fe3e7872f918c8b741258a2998f6d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3403347111": {
+      "name": "Snowy Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8a559b128ff855310a52c07bd36f682e.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1311389415": {
+      "name": "AI-COM/RSPN: REBOOT",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f2e03a9b6ca7c9c072a59d48c95c0973.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
@@ -9013,6 +9160,49 @@
         "",
         "Abandoned Quests",
         "Exotic Ciphers"
+      ]
+    },
+    "895295461": {
+      "name": "Valus Saladin",
+      "subtitle": "Iron Banner",
+      "failureStrings": [],
+      "displayCategories": [
+        "Featured Armor",
+        "Previous Seasons' Armor",
+        "Quests",
+        "Focused Decoding",
+        "Legacy Focused Decoding",
+        "",
+        "Abandoned Quests"
+      ]
+    },
+    "1939805579": {
+      "name": "",
+      "subtitle": "",
+      "failureStrings": [
+        "Not Enough Space",
+        "Weekly Purchase Limit Reached",
+        "Requires Guardian Rank 5",
+        "Not Yet Acquired",
+        "Already Owned",
+        "Requires Upgraded Event Card",
+        "Event Purchase Limit Reached",
+        ""
+      ],
+      "displayCategories": [
+        "Solstice",
+        "Festival of the Lost",
+        "Festival of the Lost",
+        "",
+        "Guardian Games",
+        "Guardian Games",
+        "Heavy Metal",
+        "Arms Week",
+        "Arms Week",
+        "",
+        "New Territories: Reclaim",
+        "Iron Banner",
+        "Call to Arms"
       ]
     }
   }
