@@ -5858,6 +5858,146 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/f2e03a9b6ca7c9c072a59d48c95c0973.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "571415409": {
+      "name": "Birthday Cake",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/093bcc30e77e09e388f920fa04ae370a.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3194926263": {
+      "name": "Eliksni Hatchling",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4dd0bf133b7acb7a4469edcdc213bf02.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1533314823": {
+      "name": "Slipstream i.3",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c6eb924cf25a0e162c940c59b59ee0c3.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3085024169": {
+      "name": "Heniokhos Anew",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fa8a2589e19c39dfb37081b975f1fe81.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "391087589": {
+      "name": "Elegant Twirl",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1463b47eb4de8bfe2c9a9d4f10d93f58.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2775242452": {
+      "name": "The Devil's Work",
+      "description": "Equip this weapon ornament to change the appearance of the Huckleberry. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d837612d4336e32eef0efbf6581bd791.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3703169394": {
+      "name": "Second Line",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3883e28b8fd290bbb0de4f319411e219.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2222909943": {
+      "name": "Belle Air Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36017cf2fbd60cbe037255900ba6c0a9.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1147673599": {
+      "name": "Stygian Courser",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/267d5f6aab3a62c4d61559f5c6e17da2.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "1522633037": {
+      "name": "Lucent Seeker",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/61241b6c85d043ac35300022d7ce3e7c.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3986847739": {
+      "name": "Quick Cardio",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f6ee2abb6755b10bdcaa3e2228e412d0.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3569428060": {
+      "name": "Force Damage",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/763c887d18c6279a6f9def55ce813d03.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2182283517": {
+      "name": "Attack! Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1a857a5dc600c746d7ce55b2c013a9a8.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3786806435": {
+      "name": "Pixel Imperfect",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7277fa8daffbaefadbb56e0db6e789f0.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1930161380": {
+      "name": "Arboreal Refuge",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bbd41eaeac69c99bd616c7721e27b59d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2838582257": {
+      "name": "Flower Child",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ba6d66f125909e98dccf5a6b43763785.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1914989541": {
+      "name": "Verdant Chrome",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8d659d86283c6fda747937b3c071239f.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1373960923": {
+      "name": "Dreaming Shimmer",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b2584af357c2d8169e5f6ab76b996d84.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1378231106": {
+      "name": "Up in Smoke",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/20a4fd7c98caf8b3b6e3ff316bc5ddcf.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013978": {
+      "name": "Amethyst Rabbit",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/add4d42c386e0c6cf106667f05b70998.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
