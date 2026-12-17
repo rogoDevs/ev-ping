@@ -5998,6 +5998,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/add4d42c386e0c6cf106667f05b70998.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "932194044": {
+      "name": "Building Castles",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2c3f3246785f4799d045ec636f9efeb8.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2847079604": {
+      "name": "Frosty Friend",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4efb63d99e46196523983d3912a4ea16.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3850767904": {
+      "name": "Beanie Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/488b26f1951661b30e97f1c2e0037069.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1018723386": {
+      "name": "Synchrotron Advancer",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/939464d6401f5096673833756e86c3e7.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "523189762": {
+      "name": "Warrior's Steed",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0b079e1124b5c3d7315246d07109d198.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "153780217": {
+      "name": "Stargazer",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/214c5a7916f0fa722d270887bcc40641.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1552953172": {
+      "name": "Explosive Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9453eccdfedb0f1538ea2c6f19c2a5f1.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2581389132": {
+      "name": "Spare Bowl",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/89cfa9ac6ec250d818a23a8eae043d33.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "3201469151": {
+      "name": "Cerebral Explosion",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7efe73ecb1e91f21789062a32fa98f8f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1090082587": {
+      "name": "Orbweaver Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c6902790926661bb4a1074187c815116.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3343094235": {
+      "name": "Nemean Galley",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ecd5680d53221705b467efe5a3beeedd.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2801372704": {
+      "name": "Lion Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/14b8b4ba7546040e335701d72bdbe5ec.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2290991653": {
+      "name": "Straw Dog Standoff",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0d9993e0f70b8b420633a496348c7c3.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "924779391": {
+      "name": "Sick",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1d1fea60306747b9cb9ddef6e3fa873d.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3148574213": {
+      "name": "Horned Horse Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fae32a3cb81a7894d0ce8aab1e4bcb53.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "2689748171": {
+      "name": "Vestments of Stheno",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cacc28982d94020f0c25c6f487dce570.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1087971718": {
+      "name": "Vicious Alloy",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/21f0a466e0e71067fdc9a54e063f4e24.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "208045061": {
+      "name": "Omnichronia",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a8bae8a6c41a05f576e63c5bafec07d2.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2644588990": {
+      "name": "Chalco's Finery",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a683764f4c992abaf94d68026759044.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2214469173": {
+      "name": "Peach Spotlight Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0d0402ff269c8ae207e9b5f52d3207be.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1378231107": {
+      "name": "Vex Gate Arrival",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/26f141ccb7a76e63d25655e0e9401b36.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1866581848": {
+      "name": "The Past Unearthed",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1988c5e6671b7eee47ddaf3b5a892dd4.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
