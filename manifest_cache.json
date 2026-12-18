@@ -6152,6 +6152,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/1988c5e6671b7eee47ddaf3b5a892dd4.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "2337196620": {
+      "name": "Buster Ray",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/99a93359af010d7cc643aed74a08bad4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1706261957": {
+      "name": "ANOTHER!",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8afe3149381232010aed630d58890938.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3806521908": {
+      "name": "Repulsor Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/138e38d4013295959737d69ac4a98baf.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1104161649": {
+      "name": "Rose and Bone",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/703755171f537e76ba9ea2ad76963441.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "928095171": {
+      "name": "Zambezi-00",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/43831848e6ca344cfadf48cd2faa609e.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "472303353": {
+      "name": "Cat Ear Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d7131142666edcfbce17e1d5ffbfb90f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "838156448": {
+      "name": "Flip and Flex",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/07d48114775d6f6cd7d65c55dc382ea5.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2549951962": {
+      "name": "Rocket Punch",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/911c76f69ec416ebceed420e26f07eb8.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1647410496": {
+      "name": "Spray and Pray",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7b034817d29fa665b59916700059a9fe.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2798209985": {
+      "name": "Ghastly Flight Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ec221d2ab2ba0641540ee1457ef8f9b2.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1750509742": {
+      "name": "Old Faithful",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1644edb935d6259b7c80025488aefe12.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2803630130": {
+      "name": "Junkyard Steed",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0628d4c827a41543442b62a6b23d679.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1758773207": {
+      "name": "Dressing Fancy",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f3e9c5bbb99caa7813dbf5df92c1fc06.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2442710343": {
+      "name": "Calming Down",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7b769ec78bc3158feb6f68c98b31c815.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4127241662": {
+      "name": "Astral Stasis Drake",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6391f985eea622dd24e8b8b9518fcc77.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "2857291467": {
+      "name": "Rubellite",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/883a2b158f9b539f9267847c1fc4a786.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3236196107": {
+      "name": "Coleoptera",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5d4c4e82c45934661775845b08a688eb.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1371145735": {
+      "name": "Rustberry",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ac1444d40182257449629772b07104b6.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2644588987": {
+      "name": "Temperature Wash",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/95a8a13ca937fc9260e53c910b4390c7.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2113350277": {
+      "name": "Stalwart Sigil",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/65dfbb0191ac50601309e590ee54df08.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "971728596": {
+      "name": "Spring Breeze Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/453d303f2a0bd4c44cc439658b7e0bc5.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013968": {
+      "name": "Ghost Blue",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/19117eadb4f1ffa74f1392094862f0c1.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
