@@ -6306,6 +6306,167 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/19117eadb4f1ffa74f1392094862f0c1.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "4025877492": {
+      "name": "Supreme Slider",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2462983defb6a5cdbc41e924e82ce80.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "801509177": {
+      "name": "Power Rising",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a408de22a03d9118d781543e9068c950.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3161505830": {
+      "name": "Junkyard Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3dbea85e41ace6c517083e76424c3167.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1305141224": {
+      "name": "Nevermore",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ec85db6ada4c197d5a8162500c88a027.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2067296771": {
+      "name": "The Regal Howl",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/47f5bf6d5c68fe399af573c0186274f5.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3485775922": {
+      "name": "Robot Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/088846635b7c7a0e77edc3f3bf78c970.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2259361757": {
+      "name": "Keeping Score",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/943eae90f1bf9b03304c4464009de469.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "599777086": {
+      "name": "Ether Cane Pain",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b185bc09cb772ac537219bf8ed6d6d4f.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "116193775": {
+      "name": "Ashen Icon",
+      "description": "Equip this weapon ornament to change the appearance of Ruinous Effigy. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/77da267a0754473e54b063259a019829.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "4145541360": {
+      "name": "Cozy Cat",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6e25380d24bbba6c3970541c20bedcd8.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1944917700": {
+      "name": "Auspicious Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d011c15a9fee4696741a0f9f29e281b3.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2110175470": {
+      "name": "Laser Cutter",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b4678263e3c9dfb21272b053768a2dd9.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2094466371": {
+      "name": "Frostflower",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/66c23ded8f70617250711321d75bdaed.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3412122772": {
+      "name": "Mechanically Minded",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8587899e191873b1dce23f3d2d3cce1d.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3809722908": {
+      "name": "Amour Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cd89401ba09c68ac30d28256bdb820bb.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1553560936": {
+      "name": "Ahamkara Skull Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d743d4e1f4af79630c7f45f61df7c0d.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "1087971715": {
+      "name": "Ceramic Alloy",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9b401b73fe64b523e5d89193c8d0e7e4.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2132252935": {
+      "name": "Coronal Bloom",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4f32b08153738cd1789de42375a0db4b.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "4103741403": {
+      "name": "Irradiant Charoite",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fd613f0b01c49906b3a04410fb995173.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "915277993": {
+      "name": "Reefmade",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9cbcb097651db9a5f5757dd1b900a458.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2218066867": {
+      "name": "Vex Incursion Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0689c83c27d993726230524d0539a1b6.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2527044464": {
+      "name": "Stasis Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/820227c3e960390d615edabe9f4d8770.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3351378131": {
+      "name": "Guardian Blue",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b5f477e2f5ccbf9193c4707c8e191ed4.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
