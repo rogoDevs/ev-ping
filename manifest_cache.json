@@ -6467,6 +6467,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/b5f477e2f5ccbf9193c4707c8e191ed4.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "1007524098": {
+      "name": "Mystical Reading",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/88060c2b736f6a1fa21f50dca20d206a.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3244569127": {
+      "name": "Festival Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ba7933f814780a561751cb11f2fd1a6c.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1652641563": {
+      "name": "Halfpipe Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0c727148f900091703e04ee3bb0350c5.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2811521173": {
+      "name": "Manse Macabre",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/59df8679a3c08ec7ecf92ccd449c11ed.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "258623690": {
+      "name": "Expedition-JT",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/af1adea2b77a69bef5e0e8eb8f48a269.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1577190509": {
+      "name": "Darts",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d2b0c15368df1479e4b29c20107ebb2c.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "28833378": {
+      "name": "Static Shock",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9bfa265982c67f11cf9d5dcd224766f3.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3137705392": {
+      "name": "Crossfaded",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/eb2df850452c4eceea3f06ebff30186d.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "204467717": {
+      "name": "The Queensguard",
+      "description": "Equip this weapon ornament to change the appearance of The Chaperone. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f5b165c522b7e4d0d016a3d837a25cef.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2394501953": {
+      "name": "Dance Off",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5f242d76f1eb43bb8cfb1c69002ef737.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "537036425": {
+      "name": "Shaded Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6b52a04679690d542c9382643f9bfa86.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1721185806": {
+      "name": "Aerial Shroud",
+      "description": "A reminder of our mortality, streaking through the cosmos.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9cd745542fa4353cf3533ba6a9b60585.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2357026179": {
+      "name": "Terran Sidecar",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3633bf130b8c0dac29506a5af199dd2d.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "857014233": {
+      "name": "Unblockable",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/04867bda93a7cf29b4ac22d02774771d.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "3957254714": {
+      "name": "Platonic Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6142f6acbb644c9a32592e00eec8e64f.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3579036045": {
+      "name": "Snowbound",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e424aee193850977d7f6775e89e9bebc.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3236196106": {
+      "name": "Gamekeeper",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36886e36568233216c9b38446ea12e11.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2776737694": {
+      "name": "Meditator",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bcc575e759bab0b3bdc4d1df0128e91d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2815102895": {
+      "name": "Celestial Dome",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/55f9eca0e4d109bafd1ea4e0c4e7e5b8.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2218066866": {
+      "name": "Swirling Leaf Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b11ced1e876a9b8b6d7f75554b9e10f0.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3393212813": {
+      "name": "Cherry Blossom Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e0b5f1fad505793132e6d9eb52baab3a.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3351378129": {
+      "name": "Solar Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b1cd1136de08c750689a3d18ad2b6690.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
