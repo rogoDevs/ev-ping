@@ -6621,6 +6621,181 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/b1cd1136de08c750689a3d18ad2b6690.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "4025877493": {
+      "name": "Fort Me-Time",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c908eff365943f3d677b78be299e8f86.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2480779718": {
+      "name": "Pyrrhic Victory",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/538d9b356b8646b784e1755d43fb6816.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1652641561": {
+      "name": "Hoplite Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2e1fc523a3151e26d0f8d50b652a9f17.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2531130673": {
+      "name": "Filigree Rover",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b8ce9ed14a8c2b0762a2218174f09a2b.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4205434516": {
+      "name": "Bright Nostalgia",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e29231f0bc7ad9a471edd61f6a43c8eb.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1971006829": {
+      "name": "Show Off",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/195bf3fb32f721456551338e1a5fa3e3.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1327630195": {
+      "name": "Low Score",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/29fc62eea58a6036f6a0d512ca93e8bc.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4039153625": {
+      "name": "All Four Barrels",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/84409bec21137dfb3753c03b52b876de.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1672094182": {
+      "name": "SUROS Chrome",
+      "description": "Equip this weapon ornament to change the appearance of SUROS Regime. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/da1d97ab73e1564925ef7ffd026f855f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "2365935989": {
+      "name": "Ursus Maritimus",
+      "description": "Equip this armor ornament to change the appearance of Ursa Furiosa.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b13e1cee3cd0dc8db989131900bcb181.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "833814918": {
+      "name": "Touch Grass",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ada712a51b524b83661d63b8dc1bd73c.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "779216200": {
+      "name": "Propheteer Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a8a1187ea80ef34772f1ff04d8a9c46f.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1810171917": {
+      "name": "Rapid Response",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4596b77b8090784ae9a46f5d54ac3c9e.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "151208506": {
+      "name": "Cordyception",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b7bae760f095a83f328cb23d506d0e90.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1188569234": {
+      "name": "Ding",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a6c98fb785719c446440738b4c835c40.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1553560941": {
+      "name": "Magic Trick Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/93268dd89b7e3a0e1e680eb8330a6942.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "919688648": {
+      "name": "New Growth",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e974e74ef3ad4587f30740cab662fd5a.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3097902845": {
+      "name": "Shards of Stillness",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7382baee0e4e758c9cc82866ff31dba1.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "557384112": {
+      "name": "Shattered Sinew",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f7ca7abc892b51ecb6f6a6a06f43f72d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1363705633": {
+      "name": "Atmospheric Glow",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/925f856a8549e246155fc1cba5cc345b.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1091850349": {
+      "name": "Signal Intercept",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/31e7c631b901cc1776993eaa8b0c7419.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "515071965": {
+      "name": "Darkblade Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/84b9b0c8ae0d1be474a19b37c25e7301.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013974": {
+      "name": "Crucible Gold",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f4d22fc44b0956180c53ed20ddc9e6b3.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1397707366": {
+      "name": "Unyielding",
+      "description": "Equip this armor ornament to change the appearance of Oathkeeper.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d9c4f5f7bc36feef33e832348e170dd5.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "164776724": {
+      "name": "The Hateful Wish",
+      "description": "Equip this armor ornament to change the appearance of Skull of Dire Ahamkara.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2932091d1b296176c4a4234287cee4fa.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
