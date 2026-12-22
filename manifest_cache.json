@@ -6796,6 +6796,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/2932091d1b296176c4a4234287cee4fa.jpg",
       "itemType": "Warlock Ornament",
       "classType": "Warlock"
+    },
+    "314204143": {
+      "name": "Incor-purr-ial Cat",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/628378698e9a2aae23cef5306073aa44.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "704532774": {
+      "name": "Sad Trombone",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b7bc890182d67b309a37b9db674ea5ff.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3626242164": {
+      "name": "Sunny Vacation Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/034a1e7754410f0641486b78b8ba77bb.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1454610995": {
+      "name": "Summertide Kite",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9efc86faccd3106070a800f352693689.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "777818278": {
+      "name": "Eon Drive",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92178b6cc16489aaaca351ee3a430b7d.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "4029442307": {
+      "name": "VR Exploration",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/82695f2c111e9e41c36e85f42e396190.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1711459689": {
+      "name": "Dancehall",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/95c4450980ea512e783fee56d79403c0.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3034617041": {
+      "name": "Jade Countenance",
+      "description": "Equip this Weapon Ornament to change the appearance of Fighting Lion.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/499a85c4dcf7e0ed60ffafb2d59102c5.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3834005436": {
+      "name": "Safety Monitor Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/458c83d8a7254840dd4c4880219c1718.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "48058296": {
+      "name": "Purrfect Splice",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/62820e09a48709dd2fdb16235e28f759.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "1522633032": {
+      "name": "Chemical Burn",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1b9d892338cd189957587337414d2c65.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "182537383": {
+      "name": "Holiday Caroling",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/43bb07d5b18c003d4d7f591e88f8eb86.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3830186047": {
+      "name": "Shoulder Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/218cb63d9d7123077ccd32982213bb54.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1425631487": {
+      "name": "Ether Engine Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/89dfab22cce6a3e0cb302195de36be44.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3579036044": {
+      "name": "The North",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/47a70cc670277bf83107695293b447f9.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "343789489": {
+      "name": "Raising Seafoam",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2e6d95d339ece07b25f21d4718b7dd1e.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2721907666": {
+      "name": "Beneficence",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d37a7415f65123e1c5503fada4a60d40.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1005594230": {
+      "name": "Skele-Ghaul",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c3659c497f2bed525afc8cb85a3f2278.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3809728843": {
+      "name": "Resurrected Shadow",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c734e82ebf0984bbd5bc4cd1366632c4.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1729618707": {
+      "name": "Daito Capsule Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d802fc0b71b1edf18d79c5760c083083.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1556665151": {
+      "name": "Illicit Transmat Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6fa06299c80d9afe2329fcab579de031.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
