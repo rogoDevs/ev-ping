@@ -6943,6 +6943,146 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/6fa06299c80d9afe2329fcab579de031.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "3559259728": {
+      "name": "Rock Out",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bc285829fb70215be8e2e10de85dd03f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1090082591": {
+      "name": "Constricting Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92ba8e946c7944fd6b71a954d9d60b6e.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "48058302": {
+      "name": "Unleashed",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/00055d430dc0617d2e734e22cd4d918c.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3085024171": {
+      "name": "Beloved Antique",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7fc72e5dba85446d495bd743f6f8f8f7.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "930064526": {
+      "name": "Bureaucratic Walk",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1f2e7406c4c1c3bc659d85d861b19ab4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3556728490": {
+      "name": "Dread from Below",
+      "description": "Equip this weapon ornament to change the appearance of Telesto. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/223384c33251bafbc9fbbf2a552f8495.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "753547630": {
+      "name": "Boosted Backflip",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/09d260b8e7d79dbbf166260c941382de.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3116258570": {
+      "name": "Ghoyster",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3d6bb046424d78c266857de4e33d2e84.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "61740555": {
+      "name": "Extra-Terrestrial Vehicle",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/71976a799bf7ee1b29c0d835a1c36d4f.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4248884705": {
+      "name": "Spur of the Moment",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ce5d89ac078f9f0eae9448da3093bf86.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "644942096": {
+      "name": "Buzz Off",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dbac9d59165526d92190b37ba8079ced.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2902950991": {
+      "name": "Aerial Snap Kick",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92b8252f2c9c5d6305bdaf819c8a597b.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1771869772": {
+      "name": "Remembrance Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/30ebe0c3e6470a386bc172014f0ed490.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "919688647": {
+      "name": "Careful Careful",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d15f5d69fcf79f2f9f66a5166489a3ab.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "965288073": {
+      "name": "Spark of Joy",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/00fdddfc921caaf3ed679b6a7097c6e2.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2179339273": {
+      "name": "Hazard Pay",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/02a5f24593ff02c40a7ceefdd79966ed.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3906243542": {
+      "name": "Byzantium Lotus",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/149e14aa193bf645b3a2654b6c1d49e3.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "957900358": {
+      "name": "Orrery Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5a6f916a3370cae8d02bfcb7b6dbced9.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3393212812": {
+      "name": "Cyber Class Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2d6bc837aba2e6b745a6212b3355707f.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "4258704672": {
+      "name": "Cabal Arrival",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9d68b46d9f34eee4b15b53cc238cac91.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
