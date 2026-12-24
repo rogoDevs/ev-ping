@@ -7083,6 +7083,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/9d68b46d9f34eee4b15b53cc238cac91.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "2449520393": {
+      "name": "Grasping Thoughts",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b58de3037f027e31821898e427a1f5ca.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "510898034": {
+      "name": "Flotation Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/60fde0bd9394b082e79465f6c0283d05.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "292872936": {
+      "name": "Sails of Osiris",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9bfb5c45533a1442eddd42b0f05f7eac.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2089383936": {
+      "name": "Messenger-IX",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3542aa60a598b5bd933a67895fef7320.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3825460361": {
+      "name": "Too Cool Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/532e7e2ef4f224a59d976f37dfff921a.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "985639543": {
+      "name": "Duel",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f8c7182c9d608ab0a3efcce4706384c3.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "637391773": {
+      "name": "Give 'Em the Chair",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/49008da6c0986441b31626ee0bd4dba9.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "3520552272": {
+      "name": "Summer Storm",
+      "description": "Equip this Weapon Ornament to change the appearance of Riskrunner.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b9afdd6732b33aafb3ab7b74d764614d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1659826773": {
+      "name": "Gardening Guardian",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7c5066dc2a6b4412de9961c057cebfaa.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2001163203": {
+      "name": "Avuncular Vagrant Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3f7892f6cff8c9ea7b1d3ace37eea665.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "430387803": {
+      "name": "Tachyon-4",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c231cb4421d6da80e950025afe89ac04.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3587167051": {
+      "name": "Undeterred",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/84cafd29b4ecb1a419804b2c1e7ddc17.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "4057072771": {
+      "name": "Sleek Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/227a6d51c006f0c06befaf4dcfc3f5aa.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "859004027": {
+      "name": "XIV Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c0ed0a45d2852262804037ab45f47daf.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3579036046": {
+      "name": "Deco Curve",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/20d7c2c32a11b62eaa9e05775048801b.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "965288077": {
+      "name": "Ablaze",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/732e1a4dece262bab33224235bc13620.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1869315391": {
+      "name": "Breezy Clear",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/73d4daefee2f65d973fd8ffbae437606.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "915277996": {
+      "name": "Atlantic Rush",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2501d4b379774c16b60b2f9f8fc2e650.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3879162082": {
+      "name": "Lattice Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/25345e0a85d8ff5ede479ae167bc3a57.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "515071964": {
+      "name": "Eldritch Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6845e0ce5e3c9de2cea2e6a383e8226b.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013975": {
+      "name": "Crucible Green",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/aa0edd9434fe80e9b3c639119732c38d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
