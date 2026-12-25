@@ -7230,6 +7230,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/aa0edd9434fe80e9b3c639119732c38d.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "1221462631": {
+      "name": "Bobbing for Apples",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/350eda256d75478d24a2196331a95903.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4247137339": {
+      "name": "Hacker Time",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/41b410dbf888f3256867c011a4e955e5.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2505678742": {
+      "name": "Cocoa Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2602b1a118d9e19a0a2fbbc922d6a6e6.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2266588631": {
+      "name": "The Pallbearer",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/49c9c1333c23c32e6012d88f698a2ee7.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "39786810": {
+      "name": "Speedbeast",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0ccf5246aeacda4b6727440e210e2a6e.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3103707650": {
+      "name": "Dropped Call",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f2dc92ca7e5a404f9981af60e4e95699.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2427328578": {
+      "name": "Alliterative Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a26ace4bd60760e95719386cf0447b1f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1150304053": {
+      "name": "Happy Trails",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/07e240f763602eaa64b8078f92861909.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "596833222": {
+      "name": "Heart Sign",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/74fe3f2ce28d8442c767449060995370.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1490733292": {
+      "name": "Souped-Up Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/91fd29dba9c4ea3c1a6e8e12dd9cc605.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3213307847": {
+      "name": "The Bandwagon",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d84f8b01e3e8586d4727bd643c8436c8.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2818858337": {
+      "name": "Gatecrasher",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2b1daa50fedede89d64aebdf8fd5cb4f.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "1181305814": {
+      "name": "Canned Rage",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0520605046dc35772f24a98bce0de2ed.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "265428940": {
+      "name": "Funky Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/68bbac7c5d592b993fbd702edf74beec.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2155593793": {
+      "name": "Aeronautics of China Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f06d367a815b36d91db1e72a26af818c.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3078369205": {
+      "name": "Reefwatcher",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4ef353ef3b98162150344933a2590998.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1364828726": {
+      "name": "Necrostatic",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5691ec78d4183583f5e25be92c0eaf9b.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "208045062": {
+      "name": "Aposematism",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2ea80e60904fb10f7c3920086221985d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2644588989": {
+      "name": "Vibrant Beach",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/281987e418419e468570bd3657713177.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1015658233": {
+      "name": "Confetti Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a420670435ce1cc62e5d146dae0c4717.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "810321696": {
+      "name": "Reanimated Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a06285fa0f95922013dd0274ae6d80d0.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013971": {
+      "name": "Ghost Pink",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/92f66151d4e34eaa3bf8b4c6f53b4ddf.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
