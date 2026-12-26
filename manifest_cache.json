@@ -7384,6 +7384,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/92f66151d4e34eaa3bf8b4c6f53b4ddf.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "363485652": {
+      "name": "Fairy Godmother",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/56c3d9842282bbe3f75098ff40f9093f.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "1948636808": {
+      "name": "Bug Catching",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1db92ccd72d4967dc524090130fdaf92.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1490733293": {
+      "name": "Battle-Worn Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3c23caf67a6814f988558ba89f7e2df1.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1961738947": {
+      "name": "Baroque Pearl",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2012c30c463ae9976589e8c15da105bf.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3983534174": {
+      "name": "Sandrail",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f264522834402d3e056b190dadd61e55.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "962014544": {
+      "name": "Jaunty Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4705daee0fb65e7a7b95131f2a953516.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2967915798": {
+      "name": "Joke Bang",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/74ad91d441d810ff7f9adcb2fb589d56.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1429730445": {
+      "name": "I Am the Boss Now",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b05e4eb45dd04e6604fac5dfd9482cee.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1014060907": {
+      "name": "Break the Dawn",
+      "description": "Equip this Weapon Ornament to change the appearance of Merciless.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/999ec560cec8fbbfde5ddb64ea84714d.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "1750041401": {
+      "name": "Pointed Offering",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c952c973f29aa3f073baf04751672767.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "4079130217": {
+      "name": "Quality Cut",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6e537f585ae8a194de849aa77a50ee31.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2801372707": {
+      "name": "Dread Rover",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b05d0298e5120852906889002a2217c2.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "588138826": {
+      "name": "Falling Flurries",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/69a54cab194e0afe34f82a716d9a5df7.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2788754597": {
+      "name": "Ship Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/88217b6e42ee00e1d36e6952744972a3.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "1087971714": {
+      "name": "Mogul of Paint",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ad8d984281fecf438627242e8618f6c7.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "965288076": {
+      "name": "Cloudstriding Couture",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/76e55769b08eb62708aed53330f7be46.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1854244374": {
+      "name": "Seven Sisters",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e7652b4e4754179a887308f1ddbc044d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "915277995": {
+      "name": "Chrome Stock",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/048228ba42d804138764434b25298bff.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3809728842": {
+      "name": "Unspun Fate",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/14b9e09718b07ee5b119a2868d147622.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2671075344": {
+      "name": "Contender's Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fad919cacaa628b38d6c185fe0c5f9c3.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1311389414": {
+      "name": "Celebrate Newness",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f30a9a9ce712e837e809c10a59c7f798.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
