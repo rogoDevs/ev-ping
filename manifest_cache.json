@@ -7531,6 +7531,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/f30a9a9ce712e837e809c10a59c7f798.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "133558437": {
+      "name": "Championship Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/11d5c7337c46a37d3f9694f40aa18f50.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3574066955": {
+      "name": "Catching Rays",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/789b7a312f48a9f39e5a9eee390632d4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "682455836": {
+      "name": "Padded Armor Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/59fe63d8dfe5c56d730dcf5d3d0ab216.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1205148160": {
+      "name": "The Underdog",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1e45de6e17459c207cb5362d3934f640.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2803630128": {
+      "name": "Andromeda Racer",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dfe1f6f072bb96224a729d91a4c7216a.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3146635512": {
+      "name": "Rolling Rulebook",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8906b6422fd1057190eec5dd81b6b60f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4097227155": {
+      "name": "Vengeful Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e5f4b19ecd901803bdace00453d15d99.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1785547370": {
+      "name": "Knockout Punch",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ecf36e9ccdf4b5ecfcae158a526d0f87.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1319111096": {
+      "name": "Experimental Mishap",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4957b0c67c5ca696ad1f194a60ef6731.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "217626590": {
+      "name": "Spelunking Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a773efceb92dfbda1a4cf9ba64019bdd.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "838210459": {
+      "name": "Symmetry Flight",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/79daf9307d6c498a7269e1c68016ec60.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4002999939": {
+      "name": "Omen of Saturn",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/b81fc6efb69e1232b562fbf4e1c37f32.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2604685098": {
+      "name": "Linear Fusion Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cc44a261ac5cab058d71077203996409.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3958460049": {
+      "name": "Don the Hat",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f6ff92909c097f1f4bdc39b4ad12ecd8.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "143766267": {
+      "name": "Secure Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8f7292636d53d4175b21af34e05f292a.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3579036040": {
+      "name": "Old Agate",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/aa7c76b2abad1474aae96c844fb1b3cc.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2980357723": {
+      "name": "Erebos Glance",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/749ffd66cfc4dae41782167eab20e08d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2885393054": {
+      "name": "Coppertone Patina",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c83312bcd97676074d17bbd621d34420.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3859483818": {
+      "name": "Blazing Virtue",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cc868c0e5501e397e6b5054a1debc4d6.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2853747581": {
+      "name": "Gift Stack Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bdbd1a8cfc4fb63355ff4270b1da6394.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "51305742": {
+      "name": "Harpy Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/446136e0cebbd1f922d2fbede35b1a98.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013972": {
+      "name": "Crucible Pink",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cc9c6c2293a8161730f1d3161bd29829.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
