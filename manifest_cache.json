@@ -7685,6 +7685,160 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/cc9c6c2293a8161730f1d3161bd29829.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "363485653": {
+      "name": "Saw What?",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/81902dfe8aa5c8a274461c5b7515abff.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3269282583": {
+      "name": "Turbulent Weather",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/07da06dce01820adc08a42e03d776e2e.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1317763552": {
+      "name": "Papercraft Aranea Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0b247e785d9b0edba756e2a7dcc350e2.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2762201087": {
+      "name": "Exoplanet Harvester",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7fb65c819808436a2ee94c3eb80a7385.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "1822839834": {
+      "name": "Surging Current",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/25343b0985ce18ebe092509906358866.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2693103582": {
+      "name": "Guardian Pride",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/320839161921b002d779a20553b5997f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "396134792": {
+      "name": "Sassy Taunt",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f7f89a7ba608636ebda162a6c7afae58.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3160643158": {
+      "name": "Colony Crush",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/98234d570b17ff5b35e9acaa5883e7f0.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "2626902095": {
+      "name": "Thinking with Portals",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3296089a64c146acb9381cddd46e25f1.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2200729532": {
+      "name": "Champion Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/fee603653868e7e087f45516036c4208.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2110175469": {
+      "name": "Abominable Insignia",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/86a250dcb7ee3f464a8e91e4183dd6fb.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2801372709": {
+      "name": "Jade Weft",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/580117967990612c3964effc9544c491.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "723006641": {
+      "name": "Petrified",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/be46999ffac1d96c57ed3b02581ae145.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2105396169": {
+      "name": "Jump Scare",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/59b267966568fafa4f91fb3d9edde469.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3390110524": {
+      "name": "Snowflake Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8eb1c904dc027b3100b5adfcce933946.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "1694958156": {
+      "name": "Sparkle and Scatter",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/81ec954c54b3e86d6e0e4cdf3050d586.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3236196105": {
+      "name": "Highlander",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dfa61f71b7eaf1bddc61d0edf3d8cf64.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1126354272": {
+      "name": "Iris Gossamer",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/36d123fa3b837acdb24f86dfb156f83f.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3859483819": {
+      "name": "Malachite Gold",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ee4f0a3a9ef1a6d08467719b28e08fac.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1373960922": {
+      "name": "Cannon Fodder",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/26a408822cefa244064c877be6452b96.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "2957044930": {
+      "name": "Beach Ball Effects",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3a5fd4ce66b913924331915466bf7194.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3351378142": {
+      "name": "Ghost Gold",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/767c57c3ef6c1e41f91e090ca64cf617.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
