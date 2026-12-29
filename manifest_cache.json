@@ -7839,6 +7839,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/767c57c3ef6c1e41f91e090ca64cf617.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "2054709461": {
+      "name": "Heads-Up Buddies",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/01ad92f8e3763b2931c077f01d5e2408.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3834005439": {
+      "name": "Skidder Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a25c9e8df3b7c140f82e24c5f1005404.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "3528646490": {
+      "name": "Knucklebug",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/bc94aca428413420697c4120fdce2b22.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "4248884710": {
+      "name": "The Ram",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7ceaf5bd4bb476027e48d8f268612e06.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "3159426227": {
+      "name": "High-Energy Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5c7a6bc7ddc3b20050df927224c452e5.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1546934407": {
+      "name": "Trendy Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7295aa17297a8157a5facbdad49cf499.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "515823699": {
+      "name": "Resonant Lunge",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2ad27c1252734d7b281120c40ef8356f.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "4025684881": {
+      "name": "S'mores",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a250113c542a8e6901fc6155c382e1d4.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1090082586": {
+      "name": "Seraph Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/44ae733c70d8d8dbe6dec0e6192dd997.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "965145928": {
+      "name": "Diesel Maximal",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/40bea1534e95d39f19eae44721ae95af.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2357026181": {
+      "name": "Frictionless Roadrocket",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9d591fa8421703dd7620c7d92497f0be.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2335022422": {
+      "name": "Tacky Sweater",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/f761c15b47d43aa9e464fd413d35abef.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3470033292": {
+      "name": "It's Over",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ac25e74d88c07a488bf814cd13874d1b.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1771869768": {
+      "name": "Spectral Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9ac68e1700e46dbd40fc28f0c1af22be.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "3078369200": {
+      "name": "Magmatic",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/53725260094c743953f42e389e4993dc.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3236196104": {
+      "name": "Luminous Void",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/5848433a344d8fa08ca221638747cb78.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2776737689": {
+      "name": "Trinity",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/872b7fcd93c243c7f8335a7303571dc7.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2644588988": {
+      "name": "Lilac Bombast",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/edf617d1787e292dc10c4981eaab7190.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1781585292": {
+      "name": "Luminous Cocoon",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4d02ca1c8a01bef85cbf2541b45c1e51.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1729618706": {
+      "name": "Champion Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/26585c4c068ba92c9c74a2f48444adc4.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "4258704675": {
+      "name": "Hive Arrival",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/95686714324b89222cf79b9eebd0624d.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
