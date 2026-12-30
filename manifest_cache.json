@@ -7986,6 +7986,153 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/95686714324b89222cf79b9eebd0624d.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "3105506741": {
+      "name": "High Seas Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cebcd1b80d21d6e88f829fafc14b78d6.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1983275378": {
+      "name": "Ice Carving",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ae37325e04a05533e927649951e22a19.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2762201081": {
+      "name": "Bipectinate Craft",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/89c87fffa86db37f35a6c6fb85526d5a.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3725889199": {
+      "name": "Lucid Dream",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7d5f88360e80b6aed9005859a1982cc2.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "2799886702": {
+      "name": "Comfort Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1a1356981a173c232b377a8574e842cf.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1591188458": {
+      "name": "Ding!",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3e949d1d5af0655c1c6eacda673eb55c.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1522454198": {
+      "name": "Unyielding Grasp",
+      "description": "Equip this weapon ornament to change the appearance of Salvation's Grip. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ae61c227de81bf392f46907e54f7d19f.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "421712807": {
+      "name": "Mic Drop",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1fb576fba4ebacad823174fb5bb531bc.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3161505827": {
+      "name": "Archangel's Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9a45ddc4b4fdec9d087d95cd54a9f14b.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2964059914": {
+      "name": "Aeshnidae Fixed-Wing",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9dbbd9a168c43b8580ee9d500a00a4b3.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "8364902": {
+      "name": "Face of the Lion",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/742612b8f1d16d208e0d490455a74b26.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "4027855847": {
+      "name": "You Say Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d552037a20d712af2f5339546d3a6f45.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "530968313": {
+      "name": "Cool, Dude",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a19678a7567ea97bf3833b62dabc03a0.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3065522226": {
+      "name": "Thumbs-Up Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/735fba35469794f5982051e6742d4757.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "1694958154": {
+      "name": "Loyal Scales",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d98476188d8ea36e9041457473777a26.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "4279097964": {
+      "name": "Solar Shrapnel",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3aaea4f40652c9a12a88add9babfea10.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1046971211": {
+      "name": "Butterbark",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/87b019acbe77ea147ffe7ebcc6f478e4.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3800267415": {
+      "name": "Dawning Hope",
+      "description": "Apply this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6a2cdda41a07440216aed6e8b050e738.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2827976013": {
+      "name": "Paraversal Singularity",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4628daedae047e98cd8fdee9e3e31acb.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3545885625": {
+      "name": "SIVA Emergence",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/dfef970655427e180c7089dd651ef235.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1281013979": {
+      "name": "Coral Rabbit",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/875bab62de13febc20c9948e5ffd81bc.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
     }
   },
   "vendor": {
