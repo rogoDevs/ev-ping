@@ -8133,6 +8133,167 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/875bab62de13febc20c9948e5ffd81bc.jpg",
       "itemType": "Transmat Effect",
       "classType": "All Classes"
+    },
+    "4266295281": {
+      "name": "Angelic Wings",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/88df195b419169ad584f48dcc78421bf.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "3470992439": {
+      "name": "Guitar Solo",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a4c4ac15f68ffe3868e7349847a75704.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1944917698": {
+      "name": "Photoelectric Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4d8b004c8bdd32b3bff0c1a5e0861637.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1099926165": {
+      "name": "Championship Advantage",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/c54810261cc3f943ad3164e5b6f9d345.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "3105953707": {
+      "name": "Chill of Winter",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ae5bf09f8f2d820fd0e2ba40ce4dc619.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "4157484206": {
+      "name": "Conga Line",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0711ce2aaeef4d9d17ab3e4eb09cb15d.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "4772275": {
+      "name": "Jubilant Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e8da53a4b0b77fba42849366f35c5255.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "130305507": {
+      "name": "Grand Slam",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9fe11c792523d547feeb81468ca0c3f6.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1011994721": {
+      "name": "Ji\u0101n",
+      "description": "Equip this ornament to change the appearance of One-Eyed Mask. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/d8a581c6be2d3173f5ac0dc46bbb3381.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "4009267290": {
+      "name": "Consult the Archives",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/553098ad35283c85c51e50bce6441e7d.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "4088827200": {
+      "name": "Emberwick Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/65e8ec77e98b25951b209d73a26ee326.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "2988472426": {
+      "name": "Aureate Dawn",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9d82ebc8df3ec71daa2c21d813716513.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "2466147587": {
+      "name": "Unyielding March",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/78375771b3a7e22aa2fe37072d595d09.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "2314189926": {
+      "name": "Incantation Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/be3726df06da2b0b0a6645058f6dda8a.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "4086371998": {
+      "name": "Circuitfreak",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/665ec54cbb81d18f66bf03949582977f.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3097902844": {
+      "name": "Twisting Strands",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/eaaae05e4377ea86318362465f2cd189.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2179339274": {
+      "name": "Reef Regalia",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/65c4fccbff62bf8d921e86899aea14f3.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "2171727443": {
+      "name": "Rivalry Whitesand",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4b3ef08c559bab4ab866113d6858b9b2.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1377026844": {
+      "name": "Inflorescence",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/ded19dcb607c78e03639e4cddcd3a363.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3182550857": {
+      "name": "Ossified Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3e34b9cab11b10ff9dd05cb7f21e2330.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3351378143": {
+      "name": "Ghost White",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/6f783d4cce79253b998d95b636487097.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "3211076406": {
+      "name": "Blued Steel",
+      "description": "Equip this ornament to change the appearance of Shards of Galanor. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/2c1fb8e282e9df6457a992c0b4ecb3bf.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "2986573526": {
+      "name": "Electromag Stabilizers",
+      "description": "Equip this ornament to change the appearance of Geomag Stabilizers. Once you get an ornament, it's unlocked for all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/9accfa77861d9ef44f4eb2ffae5c2ab5.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
