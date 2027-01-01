@@ -8294,6 +8294,181 @@
       "icon": "https://www.bungie.net/common/destiny2_content/icons/9accfa77861d9ef44f4eb2ffae5c2ab5.jpg",
       "itemType": "Warlock Ornament",
       "classType": "Warlock"
+    },
+    "1219436313": {
+      "name": "Armed and Ready",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0d0660be46c68b00ff697f810277b704.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "1733358878": {
+      "name": "Unchained",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/773d9d1088dea32b88be67a396669022.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2012043036": {
+      "name": "Gigantes Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/1ea22492af0826d03a327f55654c8c10.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "1099926164": {
+      "name": "Para Bellum IV",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/66bf86c7b67d8948615861c89fc9b6fe.jpg",
+      "itemType": "Ship",
+      "classType": "All Classes"
+    },
+    "968669761": {
+      "name": "Gift Wrapped",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/84e5f2bd79611df29d8734c1e4430943.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "995900888": {
+      "name": "Slippery Patch",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/86f380e4e278a239b7d12647838d2975.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2760383682": {
+      "name": "Ska Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/65486e2c0027b21639251dbe080bd576.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2163010787": {
+      "name": "Birthday Blade",
+      "description": "[Finisher]  : Finish critically wounded combatants.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/319e0b0bb13b5a9a3739cbdcce09a089.jpg",
+      "itemType": "Finisher",
+      "classType": "All Classes"
+    },
+    "1135501644": {
+      "name": "Titanium Alloy",
+      "description": "Equip this weapon ornament to change the appearance of MIDA Multi-Tool.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/05c694de68c3f1267d4f03c5f7b674eb.jpg",
+      "itemType": "Weapon Ornament",
+      "classType": "All Classes"
+    },
+    "3002642194": {
+      "name": "Vulcan's Heart",
+      "description": "Equip this ornament to change the appearance of Hallowfire Heart. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/0eefeb587143c6882f5df7b152e8c2e0.jpg",
+      "itemType": "Titan Ornament",
+      "classType": "Titan"
+    },
+    "1749473785": {
+      "name": "Galloping Knight",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/06350b2acd3be65fce4c0a8b1407b7f2.jpg",
+      "itemType": "Multiplayer Emote",
+      "classType": "All Classes"
+    },
+    "3398078483": {
+      "name": "Multiband Shell",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/314e71ecfe5b4cee34fd27944af06d26.jpg",
+      "itemType": "Ghost Shell",
+      "classType": "All Classes"
+    },
+    "4002999938": {
+      "name": "Skiffscooter",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/3ccbc7367d275d206bba53645581c9e8.jpg",
+      "itemType": "Vehicle",
+      "classType": "All Classes"
+    },
+    "804309451": {
+      "name": "Necromance Dance",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e3ffca84f25915e62457a38accaa0210.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "1073496778": {
+      "name": "Opulent Clap",
+      "description": "",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/69400dbbcd73aea5ce690ddc96d66d3f.jpg",
+      "itemType": "Emote",
+      "classType": "All Classes"
+    },
+    "2186595191": {
+      "name": "Contestant Projection",
+      "description": "Equip this item to change your Ghost's projection.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/8b35dd1c7ff7bef6d79756ea038d1583.jpg",
+      "itemType": "Ghost Projection",
+      "classType": "All Classes"
+    },
+    "1087971717": {
+      "name": "Zeroes and Ones",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/7710c926edda4b515d5d1e5136117d76.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1364828725": {
+      "name": "Hapalochlaena",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/328847c3dedf57ce778718e17e6fa089.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1854244375": {
+      "name": "Abyssinian Gold",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/77ef305b8f63b25dba709ac062d9c66a.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "3818755491": {
+      "name": "Polished Sea Stone",
+      "description": "Equip this shader to change the color of your gear.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/a2bf6a349c3ee7bf74afa1469f08ec8d.jpg",
+      "itemType": "Shader",
+      "classType": "All Classes"
+    },
+    "1091850348": {
+      "name": "Capsule Gang Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/22d6df13c925740bd4b470dd8b6f94bb.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "147998763": {
+      "name": "Shocking Entrance",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/e32b7e7155aa8debe711ce3c438430a5.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "1836879401": {
+      "name": "Corrupt Ether",
+      "description": "Modifications for your ship's transmat systems, so you'll always arrive in style.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/cd1866ec1d3c6fe93499328b1d8d86ce.jpg",
+      "itemType": "Transmat Effect",
+      "classType": "All Classes"
+    },
+    "848193348": {
+      "name": "Tiamat",
+      "description": "Equip this ornament to change the appearance of The Dragon's Shadow. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/4dc5023a0926ef7c0e36521d86081514.jpg",
+      "itemType": "Hunter Ornament",
+      "classType": "Hunter"
+    },
+    "1064781608": {
+      "name": "Gothic Horror",
+      "description": "Equip this ornament to change the appearance of Karnstein Armlets. Once you get an ornament, it's unlocked on all characters on your account.",
+      "icon": "https://www.bungie.net/common/destiny2_content/icons/23266ccdd47cd11e59b772536f5488bd.jpg",
+      "itemType": "Warlock Ornament",
+      "classType": "Warlock"
     }
   },
   "vendor": {
